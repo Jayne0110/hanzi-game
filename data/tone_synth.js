@@ -19,10 +19,9 @@ const CURVES = {
   4: [[0, 5], [0.15, 5.2], [1, -4.5]],
 };
 const VOWEL_LEN = { 1: 0.5, 2: 0.5, 3: 0.72, 4: 0.4 };       // 单独元音的长度（秒）
-const VOWELS = {                                              // 元音 → [来源录音, 长度倍数]
-  a: ["audio/py/a1.mp3", 1], o: ["audio/py/o1.mp3", 1], e: ["audio/py/e1.mp3", 1],
-  yi: ["audio/py/yi3.mp3", 0.65], wu: ["audio/py/wu3.mp3", 0.85], yu: ["audio/py/yu3.mp3", 0.85],   // i 读短一点
-};
+// 单独的 a o e：第一声直接用自然录音剪好的 audio/letter/a.wav（见 trimNatural），二三四声从它合成。
+// 来源越平稳，合成出来越不颤。yi wu yu 的一二四声本来就读得对，用原来的录音，只改第三声。
+const VOWELS = { a: ["audio/letter/a.wav", 1], o: ["audio/letter/o.wav", 1], e: ["audio/letter/e.wav", 1] };
 const TONE3_STRETCH = 1.35;
 const RECEIVER = "http://127.0.0.1:8766/";
 
@@ -98,6 +97,31 @@ function wav(y, gain) {
   for (let i = 0; i < n; i++) dv.setInt16(44 + i * 2, Math.max(-1, Math.min(1, y[i] * gain)) * 32767, true);
   return new Blob([buf], { type: "audio/wav" });
 }
+/* 字母的读音（闪卡等）：自然录音只剪、不改音高，所以不会颤。
+   从开始发声剪到音高开始往下掉之前（语音合成单念时结尾会往下滑，u 听起来像 wo），最长 maxLen 秒。 */
+const LETTER_TRIM = [["a", "audio/py/a1.mp3", 0.45], ["o", "audio/py/o1.mp3", 0.45], ["e", "audio/py/e1.mp3", 0.45],
+  ["i", "audio/py/yi1.mp3", 0.24], ["u", "audio/py/wu1.mp3", 0.42], ["v", "audio/py/yu1.mp3", 0.42]];   // i 读短一点；v 是 ü
+async function trimNatural(url, maxLen) {
+  const x = await decode(url), H = Math.round(SR * 0.005); let mx = 0; for (const v of x) mx = Math.max(mx, Math.abs(v));
+  const fr = [];
+  for (let c = SR * 0.03 | 0; c < x.length - SR * 0.03; c += H) {
+    let e = 0; for (let i = -60; i < 60; i++) e += x[c + i] ** 2;
+    const [T, q] = period(x, c);
+    fr.push({ c, loud: Math.sqrt(e / 120) > mx * 0.06, st: q > 0.6 ? 12 * Math.log2(SR / T / 250) : null });
+  }
+  const v = fr.filter(f => f.loud), start = v[0].c - Math.round(SR * 0.015), last = v[v.length - 1].c;
+  const all = v.map(f => f.st).filter(s => s !== null).sort((a, b) => a - b), med = all[all.length >> 1];
+  const raw = v.map(f => f.st === null || Math.abs(f.st - med) > 5 ? null : f.st);          // 去掉八度错误
+  const sm = raw.map((_, i) => { const w = raw.slice(Math.max(0, i - 3), i + 4).filter(s => s !== null).sort((a, b) => a - b); return w.length ? w[w.length >> 1] : null; });
+  const early = sm.slice(0, Math.ceil(sm.length * 0.4)).filter(s => s !== null).sort((a, b) => a - b), lvl = early[early.length >> 1];
+  let end = last;
+  for (let i = 0; i + 2 < v.length; i++)
+    if (v[i].c > start + (last - start) * 0.35 && [0, 1, 2].every(k => sm[i + k] !== null && sm[i + k] < lvl - 1.5)) { end = v[i].c; break; }
+  end = Math.min(end, start + Math.round(SR * maxLen));
+  const F = Math.round(SR * 0.05), pad = Math.round(SR * 0.06), y = new Float32Array(end - start + 2 * pad);
+  for (let i = start; i < end; i++) { let g = 1; if (i - start < SR * 0.01) g = (i - start) / (SR * 0.01); if (end - i < F) g = Math.min(g, (end - i) / F); y[pad + i - start] = x[i] * g; }
+  return wav(y, 1);
+}
 const post = (name, blob) => fetch(RECEIVER + name, { method: "POST", body: blob });
 // 元音：去掉前后静音，只留有声段，再按目标长度合成
 async function makeVowel(v, t) {
@@ -112,7 +136,8 @@ async function makeTone3(key) {
   return retune(x, 3, Math.round(Math.max(s1 - s0, SR * 0.4) * TONE3_STRETCH));
 }
 async function makeAll(tone3Keys) {
-  for (const v of Object.keys(VOWELS)) for (const t of [1, 2, 3, 4]) await post(`py/${v}${t}.wav`, await makeVowel(v, t));
-  for (const k of tone3Keys) if (!/^(a|o|e|yi|wu|yu)3$/.test(k)) await post(`py/${k}.wav`, await makeTone3(k));
+  for (const [name, src, len] of LETTER_TRIM) await post(`letter/${name}.wav`, await trimNatural(src, len));
+  for (const v of Object.keys(VOWELS)) for (const t of [2, 3, 4]) await post(`py/${v}${t}.wav`, await makeVowel(v, t));
+  for (const k of tone3Keys) if (!/^(a|o|e)3$/.test(k)) await post(`py/${k}.wav`, await makeTone3(k));
   return "done";
 }

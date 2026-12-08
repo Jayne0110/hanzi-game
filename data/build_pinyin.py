@@ -20,8 +20,11 @@ syl = {k: plan.get(k, "") for k in have if not k.endswith("5")}   # 轻声不用
 # 单独的 a o e 的四个声调：语音合成读不准，用 data/tone_synth.js 按声调曲线合成的 wav，优先用
 file = {k: f"py/{k}.wav" for k in have if (PY / f"{k}.wav").exists()}
 VOWEL = {"a": "啊", "o": "噢", "e": "婀"}     # 没有录音时电脑语音读的字（只是备用）
+# 第一声直接用剪好的自然录音（data/tone_synth.js 的 trimNatural）：a o e 单念时音高会往下滑，wu 会滑成 wo
+for k, f in {"a1": "letter/a.wav", "o1": "letter/o.wav", "e1": "letter/e.wav", "wu1": "letter/u.wav"}.items():
+    file[k] = f
 for k in file:
-    syl[k] = VOWEL.get(k[0], syl.get(k, ""))
+    syl[k] = VOWEL.get(k[0], syl.get(k, "")) if k[0] in VOWEL and len(k) == 2 else syl.get(k, "")
 out = "window.PINYIN = " + json.dumps({"syl": syl, "file": file}, ensure_ascii=False, separators=(",", ":")) + ";\n"
 (ROOT / "game" / "pinyin.js").write_text(out, encoding="utf-8")
 print(len(syl), "个音节")
