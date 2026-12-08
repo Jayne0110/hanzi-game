@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>认汉字 · 课堂游戏</title>
+<!-- 拼音字体 Andika（SIL，开源）：单层的 ɑ、g，带小尾巴的 t，和课本一样；没网时用 Comic Sans -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --sky1:#BDE5FF; --sky2:#FFF5DD;
@@ -295,7 +298,7 @@ button{font-family:inherit;cursor:pointer}
 .appbig.pyt{font-size:96px;border:6px solid var(--blue);color:var(--blue)}
 
 /* ---------- 拼音 ---------- */
-:root{--pyf:"Comic Sans MS","Century Gothic","Segoe UI",sans-serif}
+:root{--pyf:"Andika","Comic Sans MS","Century Gothic","Segoe UI",sans-serif}
 .pyt{font-family:var(--pyf);font-weight:700;font-style:normal}
 #pysetup{max-width:1120px;margin:0 auto;padding:22px 28px 130px}
 #pysetup .grp .chars{font-size:22px;letter-spacing:0}
@@ -1534,20 +1537,20 @@ const PY_LESSONS = [
 const PY_TYPE = { ini: "声母", fin: "韵母", whole: "整体认读音节" };
 const TONE_NAME = ["", "第一声", "第二声", "第三声", "第四声"];
 // 声母按课本的呼读音读（b 读 bō，f 读 fó…）；韵母 i u ü 读 yī wū yū；ong 没有对应的字，用单独录的音
-const LETTER_SAY = { b: "bo1", p: "po1", m: "mo1", f: "fo2", d: "de2", t: "te4", n: "ne4", l: "le4", g: "ge1", k: "ke1", h: "he1",
+const LETTER_SAY = { b: "bo1", p: "po1", m: "mo1", f: "fo2", d: "de2", t: "te4", n: "ne4", l: "le4",   // 只用来找备用字（没有录音时电脑读） g: "ge1", k: "ke1", h: "he1",
   j: "ji1", q: "qi1", x: "xi1", zh: "zhi1", ch: "chi1", sh: "shi1", r: "ri4", z: "zi1", c: "ci1", s: "si1", y: "yi1", w: "wu1",
   a: "a1", o: "o1", e: "e1", i: "yi1", u: "wu1", "ü": "yu1", ai: "ai1", ei: "ei1", ui: "wei1", ao: "ao1", ou: "ou1", iu: "you1",
   ie: "ye1", "üe": "yue1", er: "er2", an: "an1", en: "en1", in: "yin1", un: "wen1", "ün": "yun1", ang: "ang1", eng: "eng1", ing: "ying1" };
-// 单念的元音：用自然录音剪好的文件（只剪掉结尾往下滑的部分，不改音高，所以不颤）；ong 没有字可借，用「嗡」代替，建议老师自己录
-const LETTER_FILE = { a: "letter/a.wav", o: "letter/o.wav", e: "letter/e.wav", i: "letter/i.wav", y: "letter/i.wav",
-  u: "letter/u.wav", w: "letter/u.wav", "ü": "letter/v.wav", ong: "letter/ong.mp3" };
+// 每个字母单念都读第一声（b 读 bō，f 读 fō，d 读 dē，t 读 tē…），用 data/letter_sounds.js 从自然录音剪好的 audio/letter/*.wav
+// （只剪接、不改音高，所以不颤）；y 读 yī、w 读 wū；ong 没有字可借，用「嗡」代替，建议老师自己录
+const LETTER_FILE = w => "letter/" + ({ y: "i", w: "u" }[w] || w.replace(/ü/g, "v")) + ".wav";
 const PY_LETTERS = new Map();      // 字母 → { word, type, lesson, say }
 const pyFileOf = k => "audio/" + (PYD.file?.[k] || "py/" + k + ".mp3");
 const sylSay = k => ({ text: PYD.syl[k] || "", url: pyFileOf(k) });
 for (const l of PY_LESSONS) for (const type of ["ini", "fin", "whole"]) for (const w of l[type]) {
   let k = LETTER_SAY[w];
   if (type === "whole") k = [1, 2, 3, 4].map(t => w.replace(/ü/g, "v") + t).find(x => PYD.syl[x]);
-  const say = LETTER_FILE[w] ? { text: PYD.syl[k] || "", url: "audio/" + LETTER_FILE[w] } : sylSay(k);
+  const say = { text: PYD.syl[k] || "", url: "audio/" + LETTER_FILE(w) };
   say.rec = "L:" + w;               // 老师自己录了这个字母，就放老师的
   PY_LETTERS.set(w, { word: w, type, lesson: l.n, say, py: true });
 }
@@ -1787,6 +1790,10 @@ function flMetrics() {
   const c = document.createElement("canvas").getContext("2d");
   c.font = `700 100px ${getComputedStyle(document.documentElement).getPropertyValue("--pyf")}`;
   const asc = t => c.measureText(t).actualBoundingBoxAscent, desc = t => c.measureText(t).actualBoundingBoxDescent;
+  if (document.fonts?.check && !document.fonts.check("700 100px Andika")) {      // 字体还没下载好：先用备用字体量，下好后重量、重画
+    document.fonts.load("700 100px Andika").then(() => { if (FL?.fallback) { FL = null; if (G && G.app === "pinyin") render(); } }).catch(() => {});
+    return { ...(FL = { c, x: asc("xacemnorsuvwz"), top: Math.max(asc("bdfhklt"), asc("ǎǐǘ")), bot: Math.max(desc("gjpqy"), 20), fallback: true }) };
+  }
   return FL = { c, x: asc("xacemnorsuvwz"), top: Math.max(asc("bdfhklt"), asc("ǎǐǘ")), bot: Math.max(desc("gjpqy"), 20) };
 }
 function fourLine(text, height) {

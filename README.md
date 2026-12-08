@@ -44,7 +44,8 @@ python data/make_audio.py
 
 - `game/pinyin.js`：有录音的音节清单，由 `python data/build_pinyin.py` 按 `game/audio/py/` 生成。
 - 声母按呼读音读（b 读 bō），用的是音节录音；单独的 o、ei、ang、eng 和 ong 用 `data/make_pinyin_audio.py` 补录。
-- 字母单念（a o e i u ü y w）用自然录音剪掉结尾往下滑的部分，存成 `audio/letter/*.wav`（不改音高，所以不颤）。
+- 每个字母单念都读第一声（b 读 bō、f 读 fō、d 读 dē、t 读 tē），由 `data/letter_sounds.js` 从自然录音剪接成 `audio/letter/*.wav`。
+- 拼音字体用 Andika（SIL 开源字体，从 Google Fonts 载入）：单层 ɑ、g，t 有小尾巴；没网时用 Comic Sans。
 - 老师可以在拼音闪卡里点「录我的读音」，录音存在浏览器的 IndexedDB（hanzi-rec）里，所有游戏优先放老师的录音。
 - 单独的 a o e 的二三四声，和所有第三声音节，用 `data/tone_synth.js` 按声调曲线重新调音高（第三声做成课本的「降了再升」），存成 `audio/py/*.wav`，游戏优先用 wav。
 
