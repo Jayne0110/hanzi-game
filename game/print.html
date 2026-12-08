@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打印卡片 · 中文课堂游戏</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pyf:"Andika","Comic Sans MS","Century Gothic","Segoe UI",sans-serif;
+  --hz:"KaiTi","STKaiti","楷体","Kaiti SC","BiauKai",serif;
+  --ui:"Microsoft YaHei","PingFang SC","Segoe UI",sans-serif;
+  --ink:#2B2A33; --muted:#77727F;
+  --A:#F25C66; --B:#3D8BFD; --C:#FFB627; --D:#2DBE7E;
+  --ini:#2F6FD6; --fin:#D9475A; --whole:#1E9A61;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--ui);color:var(--ink);background:#EEE9DD}
+button,input,select{font:inherit}
+
+/* ---------- 工具栏（打印时隐藏） ---------- */
+#bar{position:sticky;top:0;z-index:5;background:#FFF8E6;border-bottom:3px solid #EAD9A4;padding:14px 22px;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:flex-start}
+#bar h1{margin:0;font-size:22px;color:#1F6B42;white-space:nowrap}
+#bar a{color:#1F6B42}
+.tabs{display:flex;gap:8px}
+.tabs button{border:3px solid #D8C89A;background:#fff;border-radius:999px;padding:6px 16px;cursor:pointer;font-weight:700}
+.tabs button.on{background:#2F8F5B;border-color:#2F8F5B;color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;flex:1 1 520px;font-size:15px}
+.opts label{white-space:nowrap;cursor:pointer}
+.opts .grp{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.opts .grp b{margin-right:4px}
+.chips label{border:2px solid #D8C89A;border-radius:10px;padding:1px 7px;background:#fff}
+.chips label:has(input:checked){border-color:#2F8F5B;background:#E4F5EA}
+.chips input{margin:0 3px 0 0}
+.go{border:0;border-radius:14px;padding:10px 22px;background:#FF9F43;color:#fff;font-weight:800;font-size:18px;cursor:pointer;box-shadow:0 4px 0 #E67E22}
+.info{font-size:14px;color:var(--muted);width:100%}
+
+/* ---------- 纸张：Letter 8.5×11 in ---------- */
+@page{size:letter;margin:0}
+#pages{padding:24px 0 60px}
+.page{width:8.5in;height:11in;margin:0 auto 24px;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.15);padding:.35in;display:grid;gap:0;overflow:hidden;break-after:page;page-break-after:always}
+.page:last-child{break-after:auto;page-break-after:auto}
+.g2x2{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr)}
+.g2x3{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr)}
+.g1x2{grid-template-columns:1fr;grid-template-rows:repeat(2,1fr)}
+.g3x4{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr)}
+.cell{border:1.5px dashed #BBB;margin:-.75px;padding:.14in;display:flex;min-width:0;min-height:0}
+.card{flex:1;border-radius:.22in;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-width:0;min-height:0;overflow:hidden}
+
+/* 答题卡 */
+.ans{color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ans .big{font-family:"Arial Rounded MT Bold","Arial Black",var(--ui);font-weight:900;font-size:3.3in;line-height:1}
+.ans .corner{position:absolute;font-family:"Arial Black",var(--ui);font-weight:900;font-size:.55in;line-height:1}
+.ans .corner.tl{top:.16in;left:.22in}.ans .corner.br{bottom:.16in;right:.22in;transform:rotate(180deg)}
+.ans .name{position:absolute;bottom:.2in;left:.3in;font-size:.17in;opacity:.95}
+.ans .name span{display:inline-block;width:1.4in;border-bottom:2px solid rgba(255,255,255,.85);margin-left:4px}
+
+/* 拼音卡 */
+.py{border:.05in solid currentColor;background:#fff}
+.py.ini{color:var(--ini)}.py.fin{color:var(--fin)}.py.whole{color:var(--whole)}
+.py svg.fl{width:92%;height:auto;max-height:78%;overflow:visible}
+.py svg.fl line{stroke:#8FB8E8;stroke-width:1.6}
+.py svg.fl line.base{stroke:#E58A8A;stroke-width:2}
+.py svg.fl text{font-family:var(--pyf);font-weight:700;font-size:100px;fill:currentColor}
+.py .tag{position:absolute;top:.1in;left:.16in;font-size:.15in;font-weight:700;opacity:.85}
+.py .les{position:absolute;bottom:.1in;right:.16in;font-size:.15in;color:#999}
+.py.noline svg.fl line{display:none}
+
+/* 汉字卡 */
+.hz{border:.05in solid #E8554E;background:#fff}
+.hz .pin{font-family:var(--pyf);font-weight:700;color:#2F6FD6;line-height:1.1}
+.hz .ch{font-family:var(--hz);line-height:1.05;color:var(--ink)}
+.hz .en{color:var(--muted);text-align:center;padding:0 .1in;line-height:1.15}
+.hz .les{position:absolute;bottom:.06in;right:.12in;font-size:.12in;color:#AAA}
+.hz .tzg{position:relative;display:flex;align-items:center;justify-content:center;border:2px solid #E8A0A0}
+.hz .tzg::before,.hz .tzg::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to right,transparent calc(50% - 1px),#F2C4C4 calc(50% - 1px),#F2C4C4 calc(50% + 1px),transparent calc(50% + 1px)),
+             linear-gradient(to bottom,transparent calc(50% - 1px),#F2C4C4 calc(50% - 1px),#F2C4C4 calc(50% + 1px),transparent calc(50% + 1px))}
+.hz .tzg .ch{position:relative;z-index:1}
+.hz.notzg .tzg{border:0}.hz.notzg .tzg::before,.hz.notzg .tzg::after{display:none}
+
+.empty{text-align:center;color:var(--muted);font-size:20px;padding:80px}
+
+@media print{
+  body{background:#fff}
+  #bar,.empty{display:none!important}
+  #pages{padding:0}
+  .page{margin:0;box-shadow:none}
+  .cell{border-color:#BBB}
+}
+</style>
+</head>
+<body>
+<div id="bar">
+  <h1>🖨 打印卡片 <a href="index.html" style="font-size:15px;margin-left:8px">← 回游戏</a></h1>
+  <div class="tabs" id="tabs">
+    <button data-t="ans">答题卡 A B C D</button>
+    <button data-t="py">拼音卡</button>
+    <button data-t="hz">汉字卡</button>
+  </div>
+  <button class="go" id="go">打印 / 存成 PDF</button>
+  <div class="opts" id="opts"></div>
+  <div class="info" id="info"></div>
+</div>
+<div id="pages"></div>
+
+<script src="wordlist.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* 和游戏里一样的 13 课（统编版一上） */
+const PY_LESSONS = [
+  { n: 1,  fin: ["a", "o", "e"] },
+  { n: 2,  ini: ["y", "w"], fin: ["i", "u", "ü"], whole: ["yi", "wu", "yu"] },
+  { n: 3,  ini: ["b", "p", "m", "f"] },
+  { n: 4,  ini: ["d", "t", "n", "l"] },
+  { n: 5,  ini: ["g", "k", "h"] },
+  { n: 6,  ini: ["j", "q", "x"] },
+  { n: 7,  ini: ["z", "c", "s"], whole: ["zi", "ci", "si"] },
+  { n: 8,  ini: ["zh", "ch", "sh", "r"], whole: ["zhi", "chi", "shi", "ri"] },
+  { n: 9,  fin: ["ai", "ei", "ui"] },
+  { n: 10, fin: ["ao", "ou", "iu"] },
+  { n: 11, fin: ["ie", "üe", "er"], whole: ["ye", "yue"] },
+  { n: 12, fin: ["an", "en", "in", "un", "ün"], whole: ["yuan", "yin", "yun"] },
+  { n: 13, fin: ["ang", "eng", "ing", "ong"], whole: ["ying"] },
+].map(l => ({ ini: [], fin: [], whole: [], ...l }));
+const PY_TYPE = { ini: "声母", fin: "韵母", whole: "整体认读" };
+
+const WL = (window.WORDLIST && window.WORDLIST.entries) || [];
+const GROUPS = [];                                   // [{level, group, name, items}]
+for (const e of WL) {
+  let g = GROUPS.find(x => x.level === e.level && x.group === e.group);
+  if (!g) GROUPS.push(g = { level: e.level, group: e.group, name: e.group_name, items: [] });
+  g.items.push(e);
+}
+
+/* 设置：网址 ?t=py&l=1-4 也能直接打开某一种（方便做好链接给同事） */
+const Q = new URLSearchParams(location.search);
+const rangeOf = s => { const out = new Set(); for (const p of String(s || "").split(",")) { const [a, b] = p.split("-").map(Number); if (a) for (let i = a; i <= (b || a); i++) out.add(i); } return out; };
+const S = {
+  t: Q.get("t") || "ans",
+  ansSets: +Q.get("n") || 1,
+  ansName: Q.get("name") !== "0",
+  pyLessons: Q.get("l") ? rangeOf(Q.get("l")) : new Set([1, 2, 3]),
+  pySize: Q.get("size") || "6",
+  pyLine: Q.get("line") !== "0",
+  pyTag: Q.get("tag") !== "0",
+  hzGroups: Q.get("g") ? new Set(Q.get("g").split(",")) : new Set(["1-1"]),
+  hzSize: Q.get("size") || "6",
+  hzPin: Q.get("pin") !== "0",
+  hzEn: Q.get("en") === "1",
+  hzTzg: Q.get("tzg") !== "0",
+};
+
+/* ---------- 四线格（和游戏里同一种算法：按字体真实尺寸画线） ---------- */
+let FL = null;
+function flMetrics() {
+  if (FL) return FL;
+  const c = document.createElement("canvas").getContext("2d");
+  c.font = `700 100px ${getComputedStyle(document.documentElement).getPropertyValue("--pyf")}`;
+  const asc = t => c.measureText(t).actualBoundingBoxAscent, desc = t => c.measureText(t).actualBoundingBoxDescent;
+  return FL = { c, x: asc("xacemnorsuvwz"), top: Math.max(asc("bdfhklt"), asc("ǎǐǘ")), bot: Math.max(desc("gjpqy"), 20) };
+}
+function fourLine(text) {
+  const m = flMetrics();
+  const gap = 8, B = m.top + gap;
+  const lines = [gap * 0.4, B - m.x, B, B + m.bot + gap * 0.6];
+  const H = lines[3] + gap * 0.4, W = Math.max(m.c.measureText(text).width + 40, 150);
+  return `<svg class="fl" viewBox="0 0 ${W.toFixed(1)} ${H.toFixed(1)}" role="img" aria-label="${esc(text)}">
+    ${lines.map((y, i) => `<line x1="0" x2="${W.toFixed(1)}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" class="${i === 2 ? "base" : ""}"/>`).join("")}
+    <text x="${(W / 2).toFixed(1)}" y="${B.toFixed(1)}" text-anchor="middle">${esc(text)}</text></svg>`;
+}
+
+/* ---------- 每种卡片 ---------- */
+function ansCards() {
+  const out = [];
+  for (let s = 0; s < S.ansSets; s++) for (const L of "ABCD") out.push(
+    `<div class="card ans" style="background:var(--${L})"><span class="corner tl">${L}</span><span class="big">${L}</span><span class="corner br">${L}</span>` +
+    (S.ansName ? `<span class="name">名字 Name<span></span></span>` : "") + `</div>`);
+  return { cls: "g2x2", per: 4, cards: out };
+}
+function pyCards() {
+  const out = [];
+  for (const l of PY_LESSONS) if (S.pyLessons.has(l.n)) for (const type of ["fin", "ini", "whole"]) for (const w of l[type])
+    out.push(`<div class="card py ${type} ${S.pyLine ? "" : "noline"}">${S.pyTag ? `<span class="tag">${PY_TYPE[type]}</span>` : ""}${fourLine(w)}<span class="les">第${l.n}课</span></div>`);
+  return S.pySize === "2" ? { cls: "g1x2", per: 2, cards: out } : { cls: "g2x3", per: 6, cards: out };
+}
+function hzCards() {
+  const big = S.hzSize !== "12";
+  const sz = big ? { pin: .62, ch: 1.95, box: 2.25, en: .26 } : { pin: .36, ch: 1.15, box: 1.38, en: .17 };
+  const out = [];
+  const maxW = big ? 3.2 : 2.05;                     // 卡片里能放的宽度（英寸）
+  for (const g of GROUPS) if (S.hzGroups.has(g.level + "-" + g.group)) for (const e of g.items) {
+    const chars = [...e.word], hAvail = (big ? 2.85 : 2.05) - (S.hzPin ? sz.pin * 1.15 : 0) - (S.hzEn ? sz.en * 1.3 : 0);
+    const k = Math.min(1, maxW / (chars.length * sz.box + (chars.length - 1) * .04), hAvail / sz.box);   // 两个字：每字一格，一起缩小；放不下就缩
+    out.push(`<div class="card hz ${S.hzTzg ? "" : "notzg"}">` +
+      (S.hzPin ? `<div class="pin" style="font-size:${(sz.pin * Math.max(k, .8)).toFixed(2)}in">${esc(e.pinyin)}</div>` : "") +
+      `<div style="display:flex;gap:.04in">${chars.map(c => `<div class="tzg" style="width:${(sz.box * k).toFixed(2)}in;height:${(sz.box * k).toFixed(2)}in"><span class="ch" style="font-size:${(sz.ch * k).toFixed(2)}in">${esc(c)}</span></div>`).join("")}</div>` +
+      (S.hzEn ? `<div class="en" style="font-size:${sz.en}in">${esc(e.english)}</div>` : "") +
+      `<span class="les">L${g.level}·${g.group}</span></div>`);
+  }
+  return big ? { cls: "g2x3", per: 6, cards: out } : { cls: "g3x4", per: 12, cards: out };
+}
+
+/* ---------- 工具栏 ---------- */
+const chk = (key, label, on) => `<label><input type="checkbox" data-k="${key}" ${on ? "checked" : ""}> ${label}</label>`;
+const sel = (key, val, opts) => `<select data-k="${key}">${opts.map(([v, t]) => `<option value="${v}" ${v === val ? "selected" : ""}>${t}</option>`).join("")}</select>`;
+function renderOpts() {
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.t === S.t));
+  let h = "";
+  if (S.t === "ans") {
+    h = `<label>几套（一页一套，每个学生一套）：<input type="number" min="1" max="40" value="${S.ansSets}" data-k="ansSets" style="width:64px"></label>
+      ${chk("ansName", "卡片上留写名字的线", S.ansName)}`;
+  } else if (S.t === "py") {
+    h = `<div class="grp chips"><b>课：</b>${PY_LESSONS.map(l => `<label><input type="checkbox" data-les="${l.n}" ${S.pyLessons.has(l.n) ? "checked" : ""}>${l.n}</label>`).join("")}
+        <button type="button" data-all="py1">全选</button><button type="button" data-all="py0">全不选</button></div>
+      <label>大小：${sel("pySize", S.pySize, [["6", "一页 6 张"], ["2", "一页 2 张（大）"]])}</label>
+      ${chk("pyLine", "四线格", S.pyLine)} ${chk("pyTag", "标「声母/韵母」", S.pyTag)}`;
+  } else {
+    let cur = 0;
+    h = `<div class="grp chips">` + GROUPS.map(g => {
+      const head = g.level !== cur ? `<b style="margin-left:${cur ? 10 : 0}px">Level ${cur = g.level}：</b>` : "";
+      return head + `<label title="${esc(g.name)}"><input type="checkbox" data-grp="${g.level}-${g.group}" ${S.hzGroups.has(g.level + "-" + g.group) ? "checked" : ""}>${g.group}</label>`;
+    }).join("") + ` <button type="button" data-all="hz1">全选</button><button type="button" data-all="hz0">全不选</button></div>
+      <label>大小：${sel("hzSize", S.hzSize, [["6", "一页 6 张"], ["12", "一页 12 张"]])}</label>
+      ${chk("hzPin", "拼音", S.hzPin)} ${chk("hzEn", "英文", S.hzEn)} ${chk("hzTzg", "田字格", S.hzTzg)}`;
+  }
+  $("opts").innerHTML = h;
+}
+function renderPages() {
+  const { cls, per, cards } = S.t === "ans" ? ansCards() : S.t === "py" ? pyCards() : hzCards();
+  const pages = [];
+  for (let i = 0; i < cards.length; i += per) {
+    const slice = cards.slice(i, i + per);
+    while (slice.length < per) slice.push("");
+    pages.push(`<div class="page ${cls}">${slice.map(c => `<div class="cell">${c}</div>`).join("")}</div>`);
+  }
+  $("pages").innerHTML = pages.join("") || `<div class="empty">先在上面选要打印的内容</div>`;
+  $("info").textContent = cards.length ? `共 ${cards.length} 张卡片，${pages.length} 页（Letter 纸）。打印时选「实际大小 / 100%」，沿虚线剪开。${S.t !== "hz" ? "" : "汉字卡的字体用电脑里的楷体。"}` : "";
+}
+function render() { renderOpts(); renderPages(); }
+
+$("tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { S.t = b.dataset.t; render(); } });
+$("opts").addEventListener("change", e => {
+  const t = e.target;
+  if (t.dataset.les) { const n = +t.dataset.les; t.checked ? S.pyLessons.add(n) : S.pyLessons.delete(n); }
+  else if (t.dataset.grp) { t.checked ? S.hzGroups.add(t.dataset.grp) : S.hzGroups.delete(t.dataset.grp); }
+  else if (t.dataset.k) S[t.dataset.k] = t.type === "checkbox" ? t.checked : t.type === "number" ? Math.max(1, Math.min(40, +t.value || 1)) : t.value;
+  renderPages();
+});
+$("opts").addEventListener("click", e => {
+  const a = e.target.dataset.all; if (!a) return;
+  if (a === "py1") PY_LESSONS.forEach(l => S.pyLessons.add(l.n)); if (a === "py0") S.pyLessons.clear();
+  if (a === "hz1") GROUPS.forEach(g => S.hzGroups.add(g.level + "-" + g.group)); if (a === "hz0") S.hzGroups.clear();
+  render();
+});
+$("go").addEventListener("click", () => window.print());
+
+render();
+// 拼音字体下载好以后重新量一次四线格
+if (document.fonts) document.fonts.load("700 100px Andika").then(() => { FL = null; renderPages(); document.body.dataset.ready = "1"; }).catch(() => { document.body.dataset.ready = "1"; });
+</script>
+</body>
+</html>

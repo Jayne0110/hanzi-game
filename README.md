@@ -49,6 +49,17 @@ python data/make_audio.py
 - 老师可以在拼音闪卡里点「录我的读音」，录音存在浏览器的 IndexedDB（hanzi-rec）里，所有游戏优先放老师的录音。
 - 单独的 a o e 的二三四声，和所有第三声音节，用 `data/tone_synth.js` 按声调曲线重新调音高（第三声做成课本的「降了再升」），存成 `audio/py/*.wav`，游戏优先用 wav。
 
+## 打印卡片
+
+首页下方「🖨 打印卡片」打开 `game/print.html`（Letter 纸，打印时选 100%，沿虚线剪开）：
+
+- **答题卡 A B C D**：一页一套，配合「举卡片」玩法，每个学生一套。
+- **拼音卡**：选课（1–13 课），四线格 + Andika 字体，声母蓝、韵母红、整体认读绿；一页 6 张或 2 张。
+- **汉字卡**：选 Level 和组，田字格楷体，可加拼音、英文；一页 6 张或 12 张。两个字的词每字一格。
+
+做好的 PDF 在 `打印卡片/` 文件夹。网址也能直接带设置，例如 `print.html?t=py&l=3-4`、`print.html?t=hz&g=1-1,1-2&en=1`。
+重新生成 PDF：`msedge --headless=new --no-pdf-header-footer --virtual-time-budget=20000 --print-to-pdf=out.pdf "file:///…/game/print.html?t=py&l=1-13"`（要联网下载 Andika 字体）。
+
 ## 字典
 
 课堂同步加字时自动填的拼音和英文意思来自 [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)（CC BY-SA 4.0）。
