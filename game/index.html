@@ -300,7 +300,7 @@ button{font-family:inherit;cursor:pointer}
 #pysetup .grp .chars{font-size:22px;letter-spacing:0}
 .t-ini{color:#2F6FD6;font-style:normal;font-weight:700}.t-fin{color:#D9475A;font-style:normal;font-weight:700}.t-whole{color:#1E9A61;font-style:normal;font-weight:700}
 .note .t-ini,.note .t-fin,.note .t-whole{font-family:var(--ui)}
-.bigpy{font-family:var(--pyf);font-weight:700;font-size:26vh;line-height:1.15;background:#fff;border:.6vh solid currentColor;border-radius:4vh;padding:0 6vh;min-width:40vh;text-align:center;box-shadow:0 1.2vh 0 rgba(0,0,0,.08)}
+.bigpy{font-family:var(--pyf);font-weight:700;font-size:26vh;line-height:1.45;background:#fff;border:.6vh solid currentColor;border-radius:4vh;padding:0 6vh 1vh;min-width:40vh;text-align:center;box-shadow:0 1.2vh 0 rgba(0,0,0,.08)}
 .pytype{font-size:4vh;font-weight:800;color:var(--muted);min-height:6vh;margin-top:1.4vh}
 .pychip{border:.5vh solid #DDEBFF;background:#fff;border-radius:2.4vh;padding:1vh 2vw;display:flex;flex-direction:column;align-items:center;box-shadow:0 .8vh 0 rgba(0,0,0,.06)}
 .pychip .pyt{font-size:7vh;color:var(--ink)}
@@ -625,7 +625,7 @@ function audioURL(text, py) {
   if (single && !py) py = byWord.get(text)?.pinyin;
   if (RECORDED.has(text) && (!single || !py || BUILTIN_PY.get(text) === py)) return "audio/" + encodeURIComponent(text) + ".mp3";
   const k = single && py && pyKey(py);
-  if (k) return "audio/py/" + k + ".mp3";
+  if (k) return "audio/" + (window.PINYIN?.file?.[k] || "py/" + k + ".mp3");   // 第三声等改过音高的用 wav
   return RECORDED.has(text) ? "audio/" + encodeURIComponent(text) + ".mp3" : null;
 }
 function playOne(item, then) {

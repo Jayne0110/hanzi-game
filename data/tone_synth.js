@@ -1,32 +1,37 @@
 /*
-  单独的 a o e 读四个声调（ā á ǎ à）：语音合成读不准，所以用一个平稳的元音录音，
-  按标准声调曲线重新调音高（PSOLA），合成 game/audio/py/{a,o,e}{1-4}.wav。
+  声调合成：用 PSOLA 改录音的音高曲线，存成 game/audio/py/<音节>.wav（游戏优先用 wav）。
+  - 单独的 a o e、i u ü（yi wu yu）四个声调：语音合成读不准，用一个平稳的元音录音按标准曲线合成。
+  - 所有第三声音节：语音合成单念第三声只是「低平+一点点上扬」，和第二声分不清。
+    这里改成课本的 214 全调：先降到很低，再明显升上去，并拉长一点。
 
   用法（只在要重新生成时用）：
     1. 本机开游戏：python -m http.server 8765 --directory game
-    2. 开一个接收器，把浏览器 POST 来的 wav 存到 game/audio/<路径>（只接受 py/xx1.wav 这种名字）
-    3. 在 http://localhost:8765 的浏览器控制台里粘贴本文件，再运行 makeAll()
+    2. 开一个接收器（127.0.0.1:8766），把浏览器 POST 来的 wav 存到 game/audio/<路径>
+    3. 把本文件放到 game/ 下，在 http://localhost:8765 的页面里用 <script> 载入，运行 await makeAll()
     4. python data/build_pinyin.py   （pinyin.js 会记下这些 wav）
-  声调曲线：以 250 Hz 为 0，单位半音。第三声用课本的 214 全调，并拉长一点，孩子听得清。
+  声调曲线：以 250 Hz 为 0，单位半音，横轴是有声段从头到尾（0–1）。
 */
 const SR = 24000;
 const CURVES = {
   1: [[0, 3.5], [1, 3.2]],
-  2: [[0, -2], [0.3, -2.4], [0.55, -1], [0.8, 1.5], [1, 3.8]],
-  3: [[0, -1], [0.3, -4], [0.55, -5.2], [0.8, -3], [1, 0.5]],
+  2: [[0, -0.5], [0.25, -1], [1, 4.5]],                       // 从中间直接往上升
+  3: [[0, -2], [0.4, -7.5], [0.62, -7.5], [1, 1]],            // 214：降到底、停一下、再升（比第二声的终点低）
   4: [[0, 5], [0.15, 5.2], [1, -4.5]],
 };
-const LENGTH = { 1: 0.5, 2: 0.5, 3: 0.65, 4: 0.4 };     // 秒
-const SOURCES = { a: "audio/py/a1.mp3", o: "audio/py/o1.mp3", e: "audio/py/e1.mp3" };   // 吖 噢 婀
+const VOWEL_LEN = { 1: 0.5, 2: 0.5, 3: 0.72, 4: 0.4 };       // 单独元音的长度（秒）
+const VOWELS = {                                              // 元音 → [来源录音, 长度倍数]
+  a: ["audio/py/a1.mp3", 1], o: ["audio/py/o1.mp3", 1], e: ["audio/py/e1.mp3", 1],
+  yi: ["audio/py/yi3.mp3", 0.65], wu: ["audio/py/wu3.mp3", 0.85], yu: ["audio/py/yu3.mp3", 0.85],   // i 读短一点
+};
+const TONE3_STRETCH = 1.35;
 const RECEIVER = "http://127.0.0.1:8766/";
 
 async function decode(url) {
   const ab = await (await fetch(url)).arrayBuffer();
-  const b = await new OfflineAudioContext(1, 1, SR).decodeAudioData(ab);
-  return b.getChannelData(0).slice();
+  return (await new OfflineAudioContext(1, 1, SR).decodeAudioData(ab)).getChannelData(0).slice();
 }
-function period(x, c, lo = SR / 450, hi = SR / 120) {      // 自相关找一个周期的长度
-  const W = Math.round(SR * 0.03), s = Math.max(0, c - W / 2 | 0);
+function period(x, c, lo = SR / 450, hi = SR / 90) {
+  const W = Math.round(SR * 0.03), s = Math.max(0, Math.min(x.length - W - hi - 1, c - W / 2 | 0));
   let best = 0, bl = 0, e0 = 0;
   for (let i = 0; i < W; i++) e0 += x[s + i] ** 2;
   for (let l = Math.floor(lo); l <= hi; l++) {
@@ -37,15 +42,23 @@ function period(x, c, lo = SR / 450, hi = SR / 120) {      // 自相关找一个
   }
   return [bl, best];
 }
-async function psola(url, tone) {
-  const x = await decode(url);
-  // 有声段
-  const W = Math.round(SR * 0.02); let mx = 0; const rms = [];
-  for (let s = 0; s + W < x.length; s += W) { let e = 0; for (let i = 0; i < W; i++) e += x[s + i] ** 2; e = Math.sqrt(e / W); rms.push(e); mx = Math.max(mx, e); }
-  const a = rms.findIndex(r => r > mx * 0.12), b = rms.length - 1 - [...rms].reverse().findIndex(r => r > mx * 0.12);
-  const s0 = a * W, s1 = (b + 1) * W;
-  // 基音标记：每个周期的波峰
-  const marks = []; let [T0] = period(x, s0 + SR * 0.03 | 0);
+// 有声段：能量够、而且有周期的最长一段（声母 b p f s sh… 不在里面，原样保留）
+function voicedSpan(x) {
+  const H = Math.round(SR * 0.01); let mx = 0; const fr = [];
+  for (let s = 0; s + 2 * H < x.length; s += H) { let e = 0; for (let i = 0; i < 2 * H; i++) e += x[s + i] ** 2; fr.push(Math.sqrt(e / 2 / H)); mx = Math.max(mx, fr[fr.length - 1]); }
+  const ok = fr.map((r, k) => r > mx * 0.1 && period(x, k * H + H)[1] > 0.6);
+  let best = [0, 0], st = -1;
+  ok.concat([false]).forEach((v, k) => { if (v && st < 0) st = k; if (!v && st >= 0) { if (k - st > best[1] - best[0]) best = [st, k]; st = -1; } });
+  return [best[0] * H, best[1] * H + H];
+}
+function curveAt(C, p) {
+  for (let i = 1; i < C.length; i++) if (p <= C[i][0]) { const [p0, v0] = C[i - 1], [p1, v1] = C[i]; return v0 + (v1 - v0) * (p - p0) / (p1 - p0); }
+  return C[C.length - 1][1];
+}
+// 把 x 的有声段换成新的音高曲线、新的长度；前面的声母和后面的尾巴原样保留
+function retune(x, tone, outLen) {
+  const [s0, s1] = voicedSpan(x);
+  const marks = []; let [T0] = period(x, s0 + SR * 0.02 | 0);
   let m = s0; { let best = -1; for (let i = s0; i < s0 + T0; i++) if (x[i] > best) { best = x[i]; m = i; } }
   while (m < s1) {
     marks.push(m);
@@ -55,27 +68,26 @@ async function psola(url, tone) {
     m = nm;
   }
   const per = marks.map((v, i) => i + 1 < marks.length ? marks[i + 1] - v : marks[i] - marks[i - 1]);
-  const C = CURVES[tone];
-  const st = p => { for (let i = 1; i < C.length; i++) if (p <= C[i][0]) { const [p0, v0] = C[i - 1], [p1, v1] = C[i]; return v0 + (v1 - v0) * (p - p0) / (p1 - p0); } return C[C.length - 1][1]; };
-  const srcLen = s1 - s0, outLen = Math.round(SR * LENGTH[tone]);
-  const pad = Math.round(SR * 0.08), y = new Float32Array(outLen + 2 * pad + 2000);
-  // 按目标音高的间隔，一个周期一个周期地叠加（汉宁窗）
+  outLen = outLen || (s1 - s0);
+  const tail = x.length - s1, y = new Float32Array(s0 + outLen + tail + 2000);
+  const FO = Math.min(s0, per[0] || 1);
+  for (let i = 0; i < s0; i++) y[i] = x[i] * (i < s0 - FO ? 1 : (s0 - i) / FO);      // 声母：最后一个周期淡出，交给第一个周期接上
   for (let t = 0; t < outLen;) {
-    const p = t / outLen, Tout = SR / (250 * 2 ** (st(p) / 12));
-    const srcPos = s0 + p * srcLen; let k = 0, bd = 1e9;
+    const p = t / outLen, Tout = SR / (250 * 2 ** (curveAt(CURVES[tone], p) / 12));
+    const srcPos = s0 + p * (s1 - s0); let k = 0, bd = 1e9;
     for (let i = 0; i < marks.length; i++) { const d = Math.abs(marks[i] - srcPos); if (d < bd) { bd = d; k = i; } }
     const c = marks[k], Ts = Math.round(Math.min(per[k], Tout * 1.5));
     for (let i = -Ts; i <= Ts; i++) {
-      const w = 0.5 + 0.5 * Math.cos(Math.PI * i / Ts), yi = pad + Math.round(t) + i;
-      if (yi >= 0 && yi < y.length && c + i >= 0 && c + i < x.length) y[yi] += x[c + i] * w;
+      const yi = s0 + Math.round(t) + i;
+      if (yi >= 0 && c + i >= 0 && c + i < x.length) y[yi] += x[c + i] * (0.5 + 0.5 * Math.cos(Math.PI * i / Ts));
     }
     t += Tout;
   }
   const F = Math.round(SR * 0.03);
-  for (let i = 0; i < F; i++) { y[pad + i] *= i / F; y[pad + outLen - 1 - i] *= i / F; }
-  for (let i = pad + outLen; i < y.length; i++) y[i] = 0;
-  let pk = 0, spk = 0; for (const v of y) pk = Math.max(pk, Math.abs(v)); for (const v of x) spk = Math.max(spk, Math.abs(v));
-  return wav(y, spk / pk * 0.95);
+  for (let i = 0; i < F; i++) y[s0 + outLen - 1 - i] *= i / F;                   // 结尾淡出
+  const out = y.subarray(0, s0 + outLen + Math.round(SR * 0.08));
+  let pk = 0, spk = 0; for (const v of out) pk = Math.max(pk, Math.abs(v)); for (const v of x) spk = Math.max(spk, Math.abs(v));
+  return wav(out, spk / pk * 0.95);
 }
 function wav(y, gain) {
   const n = y.length, buf = new ArrayBuffer(44 + n * 2), dv = new DataView(buf);
@@ -86,8 +98,21 @@ function wav(y, gain) {
   for (let i = 0; i < n; i++) dv.setInt16(44 + i * 2, Math.max(-1, Math.min(1, y[i] * gain)) * 32767, true);
   return new Blob([buf], { type: "audio/wav" });
 }
-async function makeAll() {
-  for (const [v, src] of Object.entries(SOURCES)) for (const t of [1, 2, 3, 4])
-    await fetch(`${RECEIVER}py/${v}${t}.wav`, { method: "POST", body: await psola(src, t) });
+const post = (name, blob) => fetch(RECEIVER + name, { method: "POST", body: blob });
+// 元音：去掉前后静音，只留有声段，再按目标长度合成
+async function makeVowel(v, t) {
+  const [src, k] = VOWELS[v];
+  const x = await decode(src), [s0, s1] = voicedSpan(x);
+  const pad = new Float32Array(Math.round(SR * 0.08));
+  const core = new Float32Array(pad.length + (s1 - s0)); core.set(x.subarray(s0, s1), pad.length);
+  return retune(core, t, Math.round(SR * VOWEL_LEN[t] * k));
+}
+async function makeTone3(key) {
+  const x = await decode(`audio/py/${key}.mp3`), [s0, s1] = voicedSpan(x);
+  return retune(x, 3, Math.round(Math.max(s1 - s0, SR * 0.4) * TONE3_STRETCH));
+}
+async function makeAll(tone3Keys) {
+  for (const v of Object.keys(VOWELS)) for (const t of [1, 2, 3, 4]) await post(`py/${v}${t}.wav`, await makeVowel(v, t));
+  for (const k of tone3Keys) if (!/^(a|o|e|yi|wu|yu)3$/.test(k)) await post(`py/${k}.wav`, await makeTone3(k));
   return "done";
 }

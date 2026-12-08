@@ -44,7 +44,7 @@ python data/make_audio.py
 
 - `game/pinyin.js`：有录音的音节清单，由 `python data/build_pinyin.py` 按 `game/audio/py/` 生成。
 - 声母按呼读音读（b 读 bō），用的是音节录音；单独的 o、ei、ang、eng 和 ong 用 `data/make_pinyin_audio.py` 补录。
-- 单独的 a o e 的四个声调（ā á ǎ à……）语音合成读不准，用 `data/tone_synth.js` 按声调曲线合成，存成 `audio/py/a1.wav` 等。
+- 单独的 a o e、yi wu yu 的四个声调，和所有第三声音节，用 `data/tone_synth.js` 按声调曲线重新调音高（第三声做成课本的「降了再升」），存成 `audio/py/*.wav`，游戏优先用 wav。
 
 ## 字典
 
