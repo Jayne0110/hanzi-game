@@ -230,6 +230,38 @@ button{font-family:inherit;cursor:pointer}
 .leaf{position:absolute;top:-10vh;font-family:var(--emoji);animation:fall linear forwards;pointer-events:none}
 @keyframes fall{to{transform:translateY(120vh) rotate(540deg)}}
 
+/* 课堂同步：自定义字表 */
+.pill.lv4{background:#FFF0F6;box-shadow:0 4px 0 #F5C6DA}
+.pill.lv4.on{background:var(--pink);color:#fff;box-shadow:0 4px 0 #D9558F}
+.grpwrap{position:relative}
+.grpwrap .grp{width:100%;height:100%;padding-bottom:30px}
+.grpwrap .edit{position:absolute;right:10px;bottom:8px;border:none;background:#fff;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:700;color:var(--green-d);box-shadow:0 2px 0 rgba(0,0,0,.1)}
+.grp.newlist{background:#fff!important;border:3px dashed #9FD3B5;text-align:center}
+.grp.newlist b{font-size:20px;color:var(--green)}
+#editor{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px}
+#editor .box{background:#fff;border-radius:26px;padding:20px 24px 26px;width:min(1180px,100%)}
+.ed-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ed-head .em{font-family:var(--emoji);font-size:34px}
+.ed-head #edName{font:inherit;font-size:24px;font-weight:800;color:var(--green-d);border:3px solid var(--line);border-radius:14px;padding:6px 12px;width:260px}
+.ed-head .sp{flex:1}
+.ed .btn{font-size:18px;padding:10px 24px}
+.ed .btn.del{background:#fff;color:var(--red);box-shadow:0 6px 0 #F6C9C6}
+.ed h3{color:var(--green-d);margin:18px 0 8px;font-size:19px}
+.ed .addrow{display:flex;gap:10px}
+.ed .addrow input{flex:1;font-family:var(--hz);font-size:24px;padding:8px 14px;border:3px solid #9FD3B5;border-radius:14px}
+.ed table{width:100%;border-collapse:separate;border-spacing:4px}
+.ed th{font-size:13px;color:var(--muted);text-align:left;font-weight:700;padding:0 4px}
+.ed td input{font:inherit;font-size:16px;padding:6px 8px;border:2px solid var(--line);border-radius:10px;width:100%}
+.ed td input.hzin{font-family:var(--hz);font-size:22px;padding:2px 8px}
+.ed td input.emin{font-family:var(--emoji);font-size:20px;padding:2px 6px;text-align:center}
+.ed td input.bad{border-color:#F25C66;background:#FFF1F2}
+.ed .x{border:none;background:#F3EFE6;border-radius:50%;width:30px;height:30px;font-size:16px;color:var(--muted)}
+.ed .x:hover{background:#FFE1E1;color:var(--red)}
+.ed .empty{color:var(--muted);padding:10px 4px}
+.ed .edstat{margin-top:16px;background:#F3FAF6;border-radius:16px;padding:10px 14px;font-size:15px;line-height:1.9}
+.ed .chip{display:inline-block;border-radius:999px;padding:0 10px;margin:0 4px 0 0;background:#DFF3E7;color:var(--green-d);font-weight:700}
+.ed .chip.no{background:#F3EFE6;color:#A59E90;font-weight:400}
+
 /* 帮助 */
 #help{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:30}
 #help .box{background:#fff;border-radius:26px;padding:26px 32px;max-width:680px;font-size:17px;line-height:1.9}
@@ -254,12 +286,17 @@ button{font-family:inherit;cursor:pointer}
   </div>
 
   <div class="step">
-    <h2><span class="num" style="background:var(--blue)">2</span>选组 <small>可以多选</small></h2>
+    <h2><span class="num" style="background:var(--blue)">2</span><span id="groupTitle">选组</span> <small>可以多选</small></h2>
     <div class="groups" id="groups"></div>
     <div class="row" style="margin-top:10px">
       <button class="link" id="allGroups">全选</button>
       <button class="link" id="noGroups">清空</button>
       <span class="sp"></span>
+      <span id="customTools" class="hidden">
+        <button class="link" id="exportCustom">导出字表备份</button>
+        <button class="link" id="importCustom">导入字表</button>
+        <input type="file" id="importFile" accept=".json,application/json" class="hidden">
+      </span>
       <button class="link" id="clearHard">清空难字记录</button>
     </div>
   </div>
@@ -314,6 +351,8 @@ button{font-family:inherit;cursor:pointer}
 <!-- ===================== 结束页 ===================== -->
 <section id="end" class="screen hidden"></section>
 
+<div id="editor" class="hidden"><div class="box ed" id="edBox"></div></div>
+
 <div id="help" class="hidden">
   <div class="box">
     <h3>快捷键</h3>
@@ -367,8 +406,97 @@ let S = Object.assign({}, DEFAULT, load(SKEY, {}));
 const OLD_NAMES = ["枫叶队", "黑熊队", "驯鹿队", "雪狼队", "Caribou"];
 S.teamNames = DEFAULT.teamNames.map((d, i) => { const n = (S.teamNames || [])[i]; return !n || OLD_NAMES.includes(n) || /^第\d队$/.test(n) ? d : n; });
 const save = () => store(SKEY, S);
-let hardSet = new Set(load(HKEY, []).filter(w => byWord.has(w)));
+let hardSet = new Set(load(HKEY, []));
 const saveHard = () => store(HKEY, [...hardSet]);
+
+/* ---------- 课堂同步：老师自己加的字表（存在这台电脑的浏览器里） ----------
+   每个字表就像一个「组」，字变成 Level 4 的字条，七种玩法都能直接用。 */
+const CKEY = "hanzi.custom.v1", CUSTOM_LEVEL = 4;
+let CUSTOM = load(CKEY, null);
+if (!CUSTOM || !Array.isArray(CUSTOM.lists)) CUSTOM = { nextId: 1, lists: [] };
+const saveCustom = () => store(CKEY, CUSTOM);
+const BUILTIN_WORDS = new Set(ALL.map(e => e.word));
+let CUSTOM_WORDS = [], CUSTOM_DECOMP = [], CUSTOM_SENT = [];
+const splitTokens = s => String(s || "").split(/[\s,，、;；/]+/).filter(t => /[㐀-鿿]/.test(t));
+const cleanItem = it => ({ word: "", pinyin: "", english: "", pic: "", example: "", example_pinyin: "", parts: "", ...it });
+function parseParts(str) {          // 「女+马」→ { parts:["女","马"], rad:0 }；有一边必须是常用偏旁
+  const cs = [...String(str || "")].filter(c => /[^\s+＋,，]/.test(c));
+  if (cs.length !== 2) return null;
+  const rad = DATA.radicals[cs[0]] ? 0 : DATA.radicals[cs[1]] ? 1 : -1;
+  return rad < 0 ? null : { parts: cs, rad };
+}
+const itemReady = it => it.word && it.pinyin && it.english;
+function rebuildCustom() {
+  for (let i = ALL.length - 1; i >= 0; i--) if (ALL[i].custom) ALL.splice(i, 1);
+  for (const w of [...byWord.keys()]) if (!BUILTIN_WORDS.has(w)) byWord.delete(w);
+  CUSTOM_WORDS = []; CUSTOM_DECOMP = []; CUSTOM_SENT = [];
+  for (const l of CUSTOM.lists) {
+    const seen = new Set();
+    for (const raw of l.items) {
+      const it = cleanItem(raw);
+      if (!itemReady(it) || seen.has(it.word)) continue;
+      seen.add(it.word);
+      const e = { level: CUSTOM_LEVEL, group: l.id, group_name: l.name, word: it.word, pinyin: it.pinyin, english: it.english,
+                  pic: it.pic, example: it.example, example_pinyin: it.example_pinyin, note: "", custom: true };
+      ALL.push(e);
+      if (!byWord.has(e.word)) byWord.set(e.word, e);
+      // 例词 → 组词
+      if ([...it.word].length === 1 && it.example && it.example !== it.word && it.example.includes(it.word)) {
+        const known = DATA.words.find(w => w.word === it.example);
+        CUSTOM_WORDS.push({ word: it.example, pinyin: it.example_pinyin || known?.pinyin || "", english: known?.english || "",
+                            pic: known?.pic || "", level: CUSTOM_LEVEL, group: l.id });
+        KNOWN_WORDS.add(it.example);
+      }
+      // 拆分 → 偏旁拼字
+      const d = parseParts(it.parts);
+      if (d && [...it.word].length === 1) {
+        CUSTOM_DECOMP.push({ char: it.word, parts: d.parts, rad: d.rad, level: CUSTOM_LEVEL, group: l.id });
+        radCombos.add(d.parts.join(""));
+      }
+    }
+    for (const s of l.sents || []) {
+      if (!s.sentence || !s.blank || !s.sentence.includes(s.blank)) continue;
+      CUSTOM_SENT.push({ level: CUSTOM_LEVEL, group: l.id, sentence: s.sentence, blank: s.blank, pinyin: s.pinyin || "",
+                         english: s.english || "", distractors: splitTokens(s.distractors).filter(x => x !== s.blank).slice(0, 3) });
+    }
+  }
+  hardSet = new Set([...hardSet].filter(w => byWord.has(w)));
+}
+rebuildCustom();
+
+/* 拼音：可以打数字声调，hao3 → hǎo，lv4 → lǜ */
+const TONES = { a: "āáǎà", e: "ēéěè", i: "īíǐì", o: "ōóǒò", u: "ūúǔù", "ü": "ǖǘǚǜ" };
+function toneSyl(s, t) {
+  s = s.replace(/u:|v/g, "ü");
+  if (!t || t === 5) return s;
+  let i = s.search(/[ae]/);
+  if (i < 0) i = s.indexOf("ou");
+  if (i < 0) for (let k = s.length - 1; k >= 0; k--) if ("iouü".includes(s[k])) { i = k; break; }
+  return i < 0 ? s : s.slice(0, i) + TONES[s[i]][t - 1] + s.slice(i + 1);
+}
+const toTone = str => String(str).replace(/([a-zA-Zü:]+)([0-5])/g, (m, s, t) => {
+  const out = toneSyl(s.toLowerCase(), +t);
+  return /[A-Z]/.test(s[0]) ? out[0].toUpperCase() + out.slice(1) : out;
+});
+// 字库里有的字、词：自动填拼音、意思、图、例词、拆分
+function autoFill(word) {
+  const it = cleanItem({ word });
+  const b = BUILTIN_WORDS.has(word) ? DATA.entries.find(e => e.word === word) : null;
+  const other = CUSTOM.lists.flatMap(l => l.items).find(x => x.word === word && itemReady(x));
+  if (other) Object.assign(it, cleanItem(other));
+  else if (b) Object.assign(it, { pinyin: b.pinyin, english: b.english, pic: b.pic || "", example: b.example || "", example_pinyin: b.example_pinyin || "" });
+  else {
+    const w = DATA.words.find(x => x.word === word);
+    if (w) Object.assign(it, { pinyin: w.pinyin, english: w.english, pic: w.pic || "" });
+    else it.pinyin = guessPinyin(word);
+  }
+  if (!it.parts && decompOf.has(word)) it.parts = decompOf.get(word).parts.join("+");
+  return it;
+}
+function guessPinyin(word) {        // 每个字都认识，就把拼音连起来
+  const ps = [...word].map(c => byWord.get(c)?.pinyin);
+  return ps.every(Boolean) ? ps.join("") : "";
+}
 
 /* ---------- 声音：有录音用录音（game/audio/字.mp3），没有就用电脑语音 ---------- */
 let zhVoice = null, kidVoice = null;
@@ -518,18 +646,30 @@ const answerMode = () => S.game === "match" && S.answer === "cards" ? "shout" : 
 
 function renderSetup() {
   $("levels").innerHTML = [1, 2, 3].map(l =>
-    `<button class="pill ${S.level === l ? "on" : ""}" data-level="${l}">Level ${l}</button>`).join("");
-  const gs = groupsOf(S.level);
-  $("groups").innerHTML = gs.map(g =>
+    `<button class="pill ${S.level === l ? "on" : ""}" data-level="${l}">Level ${l}</button>`).join("") +
+    `<button class="pill lv4 ${S.level === CUSTOM_LEVEL ? "on" : ""}" data-level="${CUSTOM_LEVEL}">📒 课堂同步</button>`;
+  const isCustom = S.level === CUSTOM_LEVEL;
+  $("customTools").classList.toggle("hidden", !isCustom);
+  $("groupTitle").textContent = isCustom ? "选字表" : "选组";
+  const PAL = ["#FFEFF4", "#EAF4FF", "#FFF6DA", "#E8F8EF", "#F2ECFF", "#FFEFE2"];
+  $("groups").innerHTML = (isCustom
+    ? CUSTOM.lists.map((l, i) => {
+        const ready = l.items.filter(itemReady).map(it => it.word), todo = l.items.length - ready.length;
+        return `<div class="grpwrap"><button class="grp ${S.groups.includes(l.id) ? "on" : ""}" data-group="${l.id}" style="background:${PAL[i % 6]}">
+          <b>${esc(l.name)}</b>
+          <span class="chars">${esc(ready.join(" ")) || "还没有字"}</span>${todo ? `<span class="note" style="display:block;margin:0;color:var(--red)">还有 ${todo} 个没填完</span>` : ""}</button>
+          <button class="edit" data-edit="${l.id}">✏️ 编辑</button></div>`; }).join("") +
+      `<button class="grp newlist" data-newlist="1"><b>＋ 新建字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">按上课进度加字</span></button>`
+    : groupsOf(S.level).map(g =>
     `<button class="grp ${S.groups.includes(g.group) ? "on" : ""}" data-group="${g.group}">
        <b>第 ${g.group} 组 · ${esc(g.name.split(" ")[0])}</b>
-       <span class="chars">${esc(g.words.join(" "))}</span></button>`).join("") +
+       <span class="chars">${esc(g.words.join(" "))}</span></button>`).join("")) +
     `<button class="grp hard ${S.hard ? "on" : ""}" data-hard="1" ${hardSet.size ? "" : "disabled"}>
        <b>⭐ 难字复习（${hardSet.size} 个）</b>
        <span class="chars">${esc([...hardSet].slice(0, 12).join(" ")) || "还没有标记难字"}</span></button>`;
   $("games").innerHTML = GAMES.map(g =>
     `<button class="opt-card ${S.game === g.id ? "on" : ""}" data-game="${g.id}">
-       <span class="ico">${g.ico}</span><b>${g.name}</b>${g.desc}${g.lv ? `<br><span class="lv">${g.lv}</span>` : ""}</button>`).join("");
+       <span class="ico">${g.ico}</span><b>${g.name}</b>${g.desc}${g.lv && S.level !== CUSTOM_LEVEL ? `<br><span class="lv">${g.lv}</span>` : ""}</button>`).join("");
   const dirs = DIRS[S.game];
   if (dirs && !dirs.some(d => d[0] === S.dir)) S.dir = "mix";
   $("dirRow").innerHTML = dirs ? "<span>出题方式：</span>" + dirs.map(([id, n]) =>
@@ -555,8 +695,12 @@ function renderSetup() {
   $("showPy").checked = S.showPy;
   const n = gamePool().length;
   const unit = { word: "个词", radical: "个字可以拆", sentence: "个句子" }[S.game] || "个字";
-  const why = { word: "这几组还组不成词，请多选几组或换 Level 2", radical: "这几组没有适合拆偏旁的字，请选 Level 2 或 3",
-                sentence: "这几组还没有句子，请选 Level 1 第 6 组以后" }[S.game] || "请至少选一组";
+  const why = isCustom
+    ? (!CUSTOM.lists.length ? "先点「＋ 新建字表」加字" : !S.groups.length && !S.hard ? "请至少选一个字表" :
+       { word: "选中的字表还没有例词：点「✏️ 编辑」，给字填上例词", radical: "选中的字表没有可拆的字：点「✏️ 编辑」，填上拆分（比如 女+马）",
+         sentence: "选中的字表还没有句子：点「✏️ 编辑」，在下面加句子", match: "配对翻牌至少要 3 个字" }[S.game] || "选中的字表还没有填好的字")
+    : { word: "这几组还组不成词，请多选几组或换 Level 2", radical: "这几组没有适合拆偏旁的字，请选 Level 2 或 3",
+        sentence: "这几组还没有句子，请选 Level 1 第 6 组以后" }[S.game] || "请至少选一组";
   const enough = S.game === "match" ? n >= 3 : n > 0;
   $("summary").textContent = enough ? `可用 ${n} ${unit}` : why;
   $("startBtn").disabled = !enough;
@@ -565,7 +709,14 @@ function renderSetup() {
 $("setup").addEventListener("click", ev => {
   const b = ev.target.closest("button"); if (!b) return;
   const d = b.dataset;
-  if (d.level) { S.level = +d.level; S.groups = [1]; }
+  if (d.level) { S.level = +d.level; S.groups = S.level === CUSTOM_LEVEL ? CUSTOM.lists.slice(-1).map(l => l.id) : [1]; }
+  else if (d.newlist) {
+    const l = { id: CUSTOM.nextId++, name: `第 ${CUSTOM.lists.length + 1} 课`, items: [], sents: [] };
+    CUSTOM.lists.push(l); saveCustom(); S.groups = [l.id]; save(); return openEditor(l.id);
+  }
+  else if (d.edit) return openEditor(+d.edit);
+  else if (b.id === "exportCustom") return exportCustom();
+  else if (b.id === "importCustom") return $("importFile").click();
   else if (d.group) { const g = +d.group; S.groups = S.groups.includes(g) ? S.groups.filter(x => x !== g) : [...S.groups, g].sort((a, b) => a - b); }
   else if (d.hard) S.hard = !S.hard;
   else if (d.game) S.game = d.game;
@@ -574,7 +725,7 @@ $("setup").addEventListener("click", ev => {
   else if (d.teams) S.teams = +d.teams;
   else if (d.count) S.count = +d.count;
   else if (d.pairs) S.pairs = +d.pairs;
-  else if (b.id === "allGroups") S.groups = groupsOf(S.level).map(g => g.group);
+  else if (b.id === "allGroups") S.groups = S.level === CUSTOM_LEVEL ? CUSTOM.lists.map(l => l.id) : groupsOf(S.level).map(g => g.group);
   else if (b.id === "noGroups") { S.groups = []; S.hard = false; }
   else if (b.id === "clearHard") { if (hardSet.size && confirm(`清空 ${hardSet.size} 个难字记录？`)) { hardSet.clear(); saveHard(); S.hard = false; } }
   else if (b.id === "startBtn") return start();
@@ -586,25 +737,186 @@ $("setup").addEventListener("input", ev => {
   if (ev.target.id === "showPy") { S.showPy = ev.target.checked; save(); }
 });
 
+/* ---------- 课堂同步：编辑字表 ---------- */
+let editId = null;
+const edList = () => CUSTOM.lists.find(l => l.id === editId);
+function openEditor(id) {
+  editId = id;
+  const l = edList(); if (!l) return;
+  l.items = l.items.map(cleanItem); l.sents = l.sents || [];
+  renderEditor();
+  $("editor").classList.remove("hidden");
+  setTimeout(() => $("edAdd")?.focus(), 50);
+}
+function closeEditor() {
+  const l = edList();
+  if (l) { l.name = l.name.trim() || "我的字表"; l.items = l.items.filter(it => it.word); l.sents = l.sents.filter(x => x.sentence); }
+  saveCustom(); rebuildCustom();
+  $("editor").classList.add("hidden"); editId = null;
+  renderSetup();
+}
+const ITEM_COLS = [
+  ["word", "字 / 词", "hzin", 90], ["pinyin", "拼音", "", 120], ["english", "English 意思", "", 180], ["pic", "图", "emin", 56],
+  ["example", "例词（组词用）", "hzin", 120], ["example_pinyin", "例词拼音", "", 120], ["parts", "拆分（偏旁拼字用）", "hzin", 120]];
+const SENT_COLS = [
+  ["sentence", "句子", "hzin", 260], ["blank", "要挖掉的字", "hzin", 90], ["pinyin", "拼音（可不填）", "", 200],
+  ["english", "English（可不填）", "", 200], ["distractors", "干扰字（可不填，空格隔开）", "hzin", 150]];
+function itemBad(it, f) {
+  if (f === "word") return !it.word;
+  if (f === "pinyin" || f === "english") return !it[f];
+  if (f === "example") return !!it.example && (!it.example.includes(it.word) || it.example === it.word);
+  if (f === "parts") return !!it.parts && !parseParts(it.parts);
+  return false;
+}
+function sentBad(s, f) {
+  if (f === "sentence") return !s.sentence;
+  if (f === "blank") return !s.blank || !s.sentence.includes(s.blank);
+  return false;
+}
+const cell = (t, i, [f, , cls], obj, bad) =>
+  `<td><input class="${cls} ${bad ? "bad" : ""}" data-t="${t}" data-i="${i}" data-f="${f}" value="${esc(obj[f] || "")}"></td>`;
+function edStats(l) {
+  const ready = l.items.filter(itemReady);
+  const ex = ready.filter(it => [...it.word].length === 1 && it.example && it.example.includes(it.word) && it.example !== it.word).length;
+  const dec = ready.filter(it => parseParts(it.parts)).length;
+  const se = l.sents.filter(s => s.sentence && s.blank && s.sentence.includes(s.blank)).length;
+  const chip = (ok, txt) => `<span class="chip ${ok ? "" : "no"}">${txt}</span>`;
+  return `填好了 <b>${ready.length}</b> 个字${l.items.length > ready.length ? `，<span style="color:var(--red)">还有 ${l.items.length - ready.length} 个缺拼音或意思（红框）</span>` : ""}。<br>
+    可以玩：${chip(ready.length, "🃏 闪卡")}${chip(ready.length, "👆 选一选")}${chip(ready.length, "👂 听一听")}${chip(ready.length >= 3, "🎴 配对翻牌")}
+    ${chip(ex, `🧩 组词（${ex} 个例词）`)}${chip(dec, `✂️ 偏旁拼字（${dec} 个可拆）`)}${chip(se, `📝 句子补缺字（${se} 句）`)}<br>
+    <span style="color:var(--muted)">字少的时候，选一选、听一听的错误选项会用其他字表和字库里的字补上。</span>`;
+}
+function renderEditor() {
+  const l = edList(); if (!l) return;
+  const radList = Object.keys(DATA.radicals).join(" ");
+  $("edBox").innerHTML = `
+    <div class="ed-head"><span class="em">📒</span><input id="edName" value="${esc(l.name)}" maxlength="20" title="字表名字，比如：第 5 课">
+      <span class="sp"></span><button class="btn del" data-ed="delete">删除字表</button><button class="btn" data-ed="close">完成 ✓</button></div>
+    <h3>加字</h3>
+    <div class="addrow"><input id="edAdd" placeholder="输入汉字或词语，用空格隔开，比如：好 大 朋友"><button class="btn" data-ed="add">添加</button></div>
+    <div class="note">字库里有的字会自动填好。拼音可以用数字打声调：hao3 → hǎo，lv4 → lǜ，men5 → men（轻声）。
+      图可以放一个 emoji（比如 🐼），不放也行。</div>
+    <table><thead><tr>${ITEM_COLS.map(c => `<th style="width:${c[3]}px">${c[1]}</th>`).join("")}<th style="width:34px"></th></tr></thead><tbody>
+    ${l.items.map((it, i) => `<tr>${ITEM_COLS.map(c => cell("item", i, c, it, itemBad(it, c[0]))).join("")}
+      <td><button class="x" data-del-item="${i}" title="删掉">✕</button></td></tr>`).join("") ||
+      `<tr><td colspan="8" class="empty">还没有字。在上面输入框里打字，按回车添加。</td></tr>`}</tbody></table>
+    <div class="note">例词要包含这个字，比如「好」→ 你好。拆分写两部分，其中一边是常用偏旁：${esc(radList)}，比如「妈」→ 女+马。</div>
+    <h3>句子 <small style="color:var(--muted);font-weight:400">（句子补缺字用）</small></h3>
+    <table><thead><tr>${SENT_COLS.map(c => `<th style="width:${c[3]}px">${c[1]}</th>`).join("")}<th style="width:34px"></th></tr></thead><tbody>
+    ${l.sents.map((s, i) => `<tr>${SENT_COLS.map(c => cell("sent", i, c, s, sentBad(s, c[0]))).join("")}
+      <td><button class="x" data-del-sent="${i}" title="删掉">✕</button></td></tr>`).join("") ||
+      `<tr><td colspan="6" class="empty">还没有句子。</td></tr>`}</tbody></table>
+    <button class="link" data-ed="addsent">＋ 加一个句子</button>
+    <div class="edstat" id="edStat">${edStats(l)}</div>`;
+}
+function addWords() {
+  const l = edList(), inp = $("edAdd");
+  const have = new Set(l.items.map(it => it.word));
+  let n = 0;
+  for (const t of splitTokens(inp.value)) if (!have.has(t)) { l.items.push(autoFill(t)); have.add(t); n++; }
+  inp.value = "";
+  saveCustom(); renderEditor(); $("edAdd").focus();
+  return n;
+}
+$("editor").addEventListener("click", ev => {
+  if (ev.target.id === "editor") return closeEditor();          // 点外面灰色的地方 = 完成
+  const b = ev.target.closest("button"); if (!b) return;
+  const l = edList(), d = b.dataset;
+  if (d.ed === "close") return closeEditor();
+  if (d.ed === "add") return addWords();
+  if (d.ed === "addsent") { l.sents.push({ sentence: "", blank: "", pinyin: "", english: "", distractors: "" }); saveCustom(); renderEditor();
+    const ins = $("edBox").querySelectorAll('input[data-t="sent"][data-f="sentence"]'); ins[ins.length - 1]?.focus(); return; }
+  if (d.ed === "delete") {
+    if (!confirm(`删除字表「${l.name}」？里面的 ${l.items.length} 个字和 ${l.sents.length} 个句子都会删掉。`)) return;
+    CUSTOM.lists = CUSTOM.lists.filter(x => x !== l); S.groups = S.groups.filter(g => g !== l.id); save();
+    return closeEditor();
+  }
+  if (d.delItem) { l.items.splice(+d.delItem, 1); saveCustom(); renderEditor(); }
+  if (d.delSent) { l.sents.splice(+d.delSent, 1); saveCustom(); renderEditor(); }
+});
+$("editor").addEventListener("keydown", ev => { if (ev.key === "Enter" && ev.target.id === "edAdd") { ev.preventDefault(); addWords(); } });
+$("editor").addEventListener("input", ev => {
+  const el = ev.target, l = edList(); if (!l) return;
+  if (el.id === "edName") { l.name = el.value; saveCustom(); return; }
+  const { t, i, f } = el.dataset; if (!t) return;
+  const obj = (t === "item" ? l.items : l.sents)[+i];
+  obj[f] = el.value.trim();
+  el.classList.toggle("bad", t === "item" ? itemBad(obj, f) : sentBad(obj, f));
+  // 改了字、句子，相关的框也要重新检查
+  const row = el.closest("tr");
+  row.querySelectorAll("input").forEach(x => x.classList.toggle("bad", t === "item" ? itemBad(obj, x.dataset.f) : sentBad(obj, x.dataset.f)));
+  saveCustom();
+  $("edStat").innerHTML = edStats(l);
+});
+$("editor").addEventListener("change", ev => {        // 离开输入框时：数字声调变成声调符号；字改了就自动补全
+  const el = ev.target, l = edList(); if (!l) return;
+  const { t, i, f } = el.dataset; if (!t) return;
+  const obj = (t === "item" ? l.items : l.sents)[+i];
+  if (/pinyin/.test(f)) obj[f] = el.value = toTone(el.value.trim());
+  if (t === "item" && f === "word" && obj.word && !obj.pinyin && !obj.english) Object.assign(obj, autoFill(obj.word));
+  if (t === "item" && f === "example" && obj.example && !obj.example_pinyin) obj.example_pinyin = DATA.words.find(w => w.word === obj.example)?.pinyin || guessPinyin(obj.example);
+  saveCustom();
+  // 只更新这一行（不重画整个表，免得按 Tab 跳到下一格时光标丢了）
+  el.closest("tr").querySelectorAll("input").forEach(x => {
+    if (x !== document.activeElement) x.value = obj[x.dataset.f] || "";
+    x.classList.toggle("bad", t === "item" ? itemBad(obj, x.dataset.f) : sentBad(obj, x.dataset.f));
+  });
+  $("edStat").innerHTML = edStats(l);
+});
+
+/* 备份：导出成文件，换电脑时再导入 */
+function exportCustom() {
+  const blob = new Blob([JSON.stringify({ app: "hanzi-game", version: 1, lists: CUSTOM.lists }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `课堂同步字表-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+$("importFile").addEventListener("change", async ev => {
+  const file = ev.target.files[0]; ev.target.value = "";
+  if (!file) return;
+  let lists;
+  try { lists = JSON.parse(await file.text()).lists; if (!Array.isArray(lists)) throw 0; }
+  catch { return alert("这个文件不是导出的字表备份。"); }
+  lists = lists.filter(l => l && Array.isArray(l.items));
+  if (!lists.length) return alert("文件里没有字表。");
+  if (!confirm(`导入 ${lists.length} 个字表？会加在现有字表的后面，原来的字表不会被覆盖。`)) return;
+  for (const l of lists) CUSTOM.lists.push({ id: CUSTOM.nextId++, name: String(l.name || "导入的字表").slice(0, 20),
+    items: l.items.map(it => cleanItem(Object.fromEntries(Object.entries(it).map(([k, v]) => [k, String(v ?? "")])))),
+    sents: (l.sents || []).map(s => ({ sentence: "", blank: "", pinyin: "", english: "", distractors: "", ...s })) });
+  saveCustom(); rebuildCustom(); renderSetup();
+});
+
 /* ---------- 题目来源 ---------- */
 const maxKey = () => key(S.level, Math.max(0, ...S.groups));        // 学到哪里
-const inFocus = e => (e.level === S.level && S.groups.includes(e.group)) || (S.hard && hardSet.has(e.word));
 function selectedPool() {
-  const out = ALL.filter(e => e.level === S.level && S.groups.includes(e.group));
-  if (S.hard) for (const w of hardSet) { const e = byWord.get(w); if (!out.includes(e)) out.push(e); }
+  const out = [], seen = new Set();
+  const add = e => { if (e && !seen.has(e.word)) { seen.add(e.word); out.push(e); } };
+  ALL.filter(e => e.level === S.level && S.groups.includes(e.group)).forEach(add);
+  if (S.hard) for (const w of hardSet) add(byWord.get(w));
   return out;
 }
+let FOCUS = new Set();     // 这次要练的字（组词时优先挖掉这些字）
 // 组词、偏旁、句子：先用选中的组；太少就扩大到「已经学过的」
 function focusOrLearned(items, isFocus, isLearned, min) {
   const f = items.filter(isFocus);
   return f.length >= min ? f : items.filter(x => isFocus(x) || isLearned(x));
 }
 function gamePool() {
-  const learned = x => key(x.level, x.group) <= maxKey() && S.groups.length > 0;
-  if (S.game === "word") return focusOrLearned(DATA.words,
-    w => [...w.word].some(c => inFocus(byWord.get(c))), learned, 4);
-  if (S.game === "radical") return focusOrLearned(DATA.decomp, d => inFocus(byWord.get(d.char)), learned, 4);
-  if (S.game === "sentence") return focusOrLearned(DATA.sentences,
+  const custom = S.level === CUSTOM_LEVEL;
+  FOCUS = new Set(selectedPool().map(e => e.word));
+  const learned = x => S.groups.length > 0 && (custom
+    ? x.level === CUSTOM_LEVEL && x.group <= Math.max(...S.groups)
+    : x.level !== CUSTOM_LEVEL && key(x.level, x.group) <= maxKey());
+  const uniq = arr => { const m = new Map(); for (const x of arr) if (!m.has(x.word || x.char || x.sentence)) m.set(x.word || x.char || x.sentence, x); return [...m.values()]; };
+  const words = custom ? uniq([...CUSTOM_WORDS, ...DATA.words]) : DATA.words;
+  const decomp = custom ? uniq([...CUSTOM_DECOMP, ...DATA.decomp]) : DATA.decomp;
+  const sents = custom ? [...CUSTOM_SENT, ...DATA.sentences] : DATA.sentences;
+  if (S.game === "word") return focusOrLearned(words.filter(w => [...w.word].some(c => byWord.has(c))),
+    w => [...w.word].some(c => FOCUS.has(c)), learned, 4);
+  if (S.game === "radical") return focusOrLearned(decomp, d => FOCUS.has(d.char), learned, 4);
+  if (S.game === "sentence") return focusOrLearned(sents,
     s => (s.level === S.level && S.groups.includes(s.group)) || (S.hard && hardSet.has(s.blank)), learned, 2);
   return selectedPool();
 }
@@ -650,20 +962,24 @@ function qBasic(t, type) {          // 选一选、听一听
 }
 
 function qWord(w) {                 // 组词：大 ？ → 人
-  const b = Math.random() < 0.5 ? 0 : 1;
-  const ans = byWord.get(w.word[b]), given = w.word[1 - b];
-  const make = c => b === 0 ? c + given : given + c;
+  const cs = [...w.word];
+  let idx = cs.map((c, i) => i).filter(i => byWord.has(cs[i]));
+  const pref = idx.filter(i => FOCUS.has(cs[i]));           // 优先挖掉这次要练的字
+  if (pref.length && (S.level === CUSTOM_LEVEL || Math.random() < 0.7)) idx = pref;
+  const b = idx[Math.random() * idx.length | 0];
+  const ans = byWord.get(cs[b]);
+  const make = c => cs.map((x, i) => i === b ? c : x).join("");
   const chosen = [ans];
-  const ok = e => !chosen.includes(e) && e.word !== given && !KNOWN_WORDS.has(make(e.word)) && e.pinyin !== ans.pinyin;
+  const ok = e => !chosen.some(c => c.word === e.word) && !cs.includes(e.word) && !KNOWN_WORDS.has(make(e.word)) && e.pinyin !== ans.pinyin;
   const looks = [...(lookOf.get(ans.word) || [])].map(x => byWord.get(x)).filter(ok);
   if (looks.length && Math.random() < 0.5) chosen.push(shuffle(looks)[0]);
   for (const e of shuffle(learnedChars(ans))) { if (chosen.length >= 4) break; if (ok(e)) chosen.push(e); }
   const box = rev => `<span class="part box ${rev ? "filled" : ""}">${rev ? esc(ans.word) : "？"}</span>`;
-  const giv = `<span class="part">${esc(given)}</span>`;
+  const hint = w.english || w.pic;      // 自己加的例词可能没有英文：就把拼音当提示
   return { kind: "word", target: ans, say: w.word, optStyle: "hz",
-    prompt: rev => `<div class="eq">${b === 0 ? box(rev) + giv : giv + box(rev)}
-        <span class="sign">→</span><span class="mean">${picHTML(w.pic, "bigpic mid")}<span class="bigen mid">${esc(w.english)}</span></span></div>
-        <div class="py">${rev ? esc(w.pinyin) : ""}</div>`,
+    prompt: rev => `<div class="eq">${cs.map((c, i) => i === b ? box(rev) : `<span class="part">${esc(c)}</span>`).join("")}
+        ${hint ? `<span class="sign">→</span><span class="mean">${picHTML(w.pic, "bigpic mid")}<span class="bigen mid">${esc(w.english)}</span></span>` : ""}</div>
+        <div class="py">${rev || !hint ? esc(w.pinyin) : ""}</div>`,
     opts: shuffle(chosen).map(e => charOpt(e, e === ans)),
     info: `<span class="hz">${esc(w.word)}</span> ${esc(w.pinyin)} · ${esc(w.english)}` };
 }
@@ -689,7 +1005,16 @@ function qSentence(s) {             // 句子补缺字
   const t = byWord.get(s.blank) || null;
   const parts = s.sentence.split(s.blank);
   const html = rev => parts.map(esc).join(`<span class="blank ${rev ? "filled" : ""}">${rev ? esc(s.blank) : "口".repeat([...s.blank].length)}</span>`);
-  const opts = shuffle([s.blank, ...s.distractors]).map(x => ({ hz: x, py: byWord.get(x)?.pinyin || "", right: x === s.blank }));
+  let ds = s.distractors.slice(0, 3);
+  if (ds.length < 3) {                // 自己加的句子没写干扰字：从这次的字和学过的字里挑同样长的
+    const len = [...s.blank].length, bp = byWord.get(s.blank)?.pinyin;
+    const okD = e => [...e.word].length === len && e.word !== s.blank && !ds.includes(e.word) && !s.sentence.includes(e.word) && e.pinyin !== bp;
+    for (const e of [...shuffle(selectedPool()), ...shuffle(ALL.filter(e => e.level === s.level)), ...shuffle(ALL)]) {
+      if (ds.length >= 3) break;
+      if (okD(e)) ds.push(e.word);
+    }
+  }
+  const opts = shuffle([s.blank, ...ds]).map(x => ({ hz: x, py: byWord.get(x)?.pinyin || "", right: x === s.blank }));
   return { kind: "sentence", target: t, say: s.sentence, optStyle: "hz",
     prompt: rev => `<div class="sent">${html(rev)}</div><div class="senten">${esc(s.english)}</div>
         <div class="py">${rev || S.showPy ? esc(s.pinyin) : ""}</div>`,
@@ -942,7 +1267,8 @@ function finish() {
 
 /* ---------- 键盘 ---------- */
 document.addEventListener("keydown", ev => {
-  if (ev.target.tagName === "INPUT") return;
+  if (!$("editor").classList.contains("hidden")) { if (ev.key === "Escape") closeEditor(); return; }
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName)) return;
   const k = ev.key;
   if (k === "?" || k === "/") { $("help").classList.toggle("hidden"); return; }
   if (k === "Escape") { $("help").classList.add("hidden"); return; }
