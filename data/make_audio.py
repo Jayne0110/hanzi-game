@@ -7,6 +7,7 @@
     pip install edge-tts
     python data/make_audio.py           # 只生成还没有的录音
     python data/make_audio.py --force   # 全部重新生成（太棒了/再想想 不动）
+音节录音的清单 data/syllables.json 由 data/build_dict.py 生成。
 """
 import asyncio, json, sys
 from pathlib import Path
@@ -56,12 +57,15 @@ def texts():
 
 
 async def make(text, sem, force):
-    path = OUT / f"{text}.mp3"
-    if path.exists() and not force:
-        return "skip"
     speak = SPEAK_AS.get(text, text)
     # 单字、词读慢一点，孩子听得清声调；句子正常一点
     rate = "-5%" if len(text) > 4 else "-20%"
+    return await make_file(OUT / f"{text}.mp3", speak, rate, sem, force)
+
+
+async def make_file(path, speak, rate, sem, force):
+    if path.exists() and not force:
+        return "skip"
     err = None
     async with sem:
         for attempt in range(3):
@@ -72,7 +76,7 @@ async def make(text, sem, force):
             except Exception as ex:      # 网络偶尔出错，重试
                 err = ex
             await asyncio.sleep(1 + attempt)
-        print("失败:", text, err)
+        print("失败:", path.name, err)
         return "fail"
 
 
@@ -82,7 +86,13 @@ async def main():
     ts = texts()
     sem = asyncio.Semaphore(6)
     res = await asyncio.gather(*(make(t, sem, force) for t in ts))
-    print(f"共 {len(ts)} 条：新生成 {res.count('ok')}，已有 {res.count('skip')}，失败 {res.count('fail')}")
+    print(f"字词句 {len(ts)} 条：新生成 {res.count('ok')}，已有 {res.count('skip')}，失败 {res.count('fail')}")
+    # 音节录音：audio/py/hao3.mp3。课堂同步里加的新字，按拼音放这个录音
+    # （data/syllables.json 由 build_dict.py 生成：每个音节用一个只有这个读音的字来录）
+    plan = json.loads((ROOT / "data" / "syllables.json").read_text(encoding="utf-8"))
+    (OUT / "py").mkdir(exist_ok=True)
+    res = await asyncio.gather(*(make_file(OUT / "py" / f"{p['key']}.mp3", p["char"], "-20%", sem, force) for p in plan))
+    print(f"音节 {len(plan)} 个：新生成 {res.count('ok')}，已有 {res.count('skip')}，失败 {res.count('fail')}")
 
 
 if __name__ == "__main__":

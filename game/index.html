@@ -487,14 +487,16 @@ function autoFill(word) {
   else if (b) Object.assign(it, { pinyin: b.pinyin, english: b.english, pic: b.pic || "", example: b.example || "", example_pinyin: b.example_pinyin || "" });
   else {
     const w = DATA.words.find(x => x.word === word);
+    const z = window.ZHDICT && (word.length === 1 ? ZHDICT.c[word] : ZHDICT.w[word]);   // 字典（CC-CEDICT）
     if (w) Object.assign(it, { pinyin: w.pinyin, english: w.english, pic: w.pic || "" });
+    else if (z) Object.assign(it, { pinyin: z[0], english: z[1] });
     else it.pinyin = guessPinyin(word);
   }
   if (!it.parts && decompOf.has(word)) it.parts = decompOf.get(word).parts.join("+");
   return it;
 }
 function guessPinyin(word) {        // 每个字都认识，就把拼音连起来
-  const ps = [...word].map(c => byWord.get(c)?.pinyin);
+  const ps = [...word].map(c => byWord.get(c)?.pinyin || window.ZHDICT?.c[c]?.[0]);
   return ps.every(Boolean) ? ps.join("") : "";
 }
 
@@ -531,9 +533,27 @@ function tts(text, then) {
   setTimeout(next, 600 + text.length * 450);   // 有的浏览器不触发 onend，到时间也接着读
   speechSynthesis.speak(u);
 }
+// 字库里的字、词、句子和鼓励语有自己的录音；课堂同步里加的新字，按拼音放音节录音（audio/py/hao3.mp3）
+const RECORDED = new Set([...BUILTIN_WORDS, ...DATA.words.map(w => w.word), ...DATA.sentences.map(s => s.sentence), ...KID_WORDS]);
+const TONE_OF = {}; for (const [v, ms] of Object.entries(TONES)) [...ms].forEach((m, i) => TONE_OF[m] = [v, i + 1]);
+function pyKey(py) {                // hǎo → hao3，lǜ → lv4，ma → ma5；不是一个音节就返回 null
+  let tone = 5, base = "", marks = 0;
+  for (const ch of String(py).trim().toLowerCase()) {
+    if (TONE_OF[ch]) { base += TONE_OF[ch][0]; tone = TONE_OF[ch][1]; marks++; } else base += ch;
+  }
+  if (marks > 1) return null;
+  base = base.replace(/ü|u:/g, "v");
+  return /^[a-z]+$/.test(base) ? base + tone : null;
+}
+function audioURL(text) {
+  if (RECORDED.has(text)) return "audio/" + encodeURIComponent(text) + ".mp3";
+  const e = byWord.get(text), k = e && [...text].length === 1 && pyKey(e.pinyin);
+  return k ? "audio/py/" + k + ".mp3" : null;
+}
 function playOne(text, then) {
-  if (noAudioFile.has(text)) return tts(text, then);
-  const a = new Audio("audio/" + encodeURIComponent(text) + ".mp3");
+  const url = audioURL(text);
+  if (!url || noAudioFile.has(text)) return tts(text, then);
+  const a = new Audio(url);
   let failed = false;
   const fail = () => { if (failed) return; failed = true; noAudioFile.add(text); tts(text, then); };
   a.onerror = fail;
@@ -740,7 +760,17 @@ $("setup").addEventListener("input", ev => {
 /* ---------- 课堂同步：编辑字表 ---------- */
 let editId = null;
 const edList = () => CUSTOM.lists.find(l => l.id === editId);
+let dictLoading = null;
+function loadDict() {               // 字典 2.6 MB，只在编辑字表时才加载
+  if (window.ZHDICT) return Promise.resolve();
+  return dictLoading ||= new Promise(res => {
+    const sc = document.createElement("script");
+    sc.src = "dict.js"; sc.onload = sc.onerror = () => res();
+    document.head.appendChild(sc);
+  });
+}
 function openEditor(id) {
+  loadDict();
   editId = id;
   const l = edList(); if (!l) return;
   l.items = l.items.map(cleanItem); l.sents = l.sents || [];
@@ -794,7 +824,7 @@ function renderEditor() {
       <span class="sp"></span><button class="btn del" data-ed="delete">删除字表</button><button class="btn" data-ed="close">完成 ✓</button></div>
     <h3>加字</h3>
     <div class="addrow"><input id="edAdd" placeholder="输入汉字或词语，用空格隔开，比如：好 大 朋友"><button class="btn" data-ed="add">添加</button></div>
-    <div class="note">字库里有的字会自动填好。拼音可以用数字打声调：hao3 → hǎo，lv4 → lǜ，men5 → men（轻声）。
+    <div class="note">常用字和词会自动填好拼音和意思（英文意思来自 CC-CEDICT 字典，可以改得更简单；多音字请检查拼音，读音按拼音放）。拼音可以用数字打声调：hao3 → hǎo，lv4 → lǜ，men5 → men（轻声）。
       图可以放一个 emoji（比如 🐼），不放也行。</div>
     <table><thead><tr>${ITEM_COLS.map(c => `<th style="width:${c[3]}px">${c[1]}</th>`).join("")}<th style="width:34px"></th></tr></thead><tbody>
     ${l.items.map((it, i) => `<tr>${ITEM_COLS.map(c => cell("item", i, c, it, itemBad(it, c[0]))).join("")}
@@ -809,7 +839,8 @@ function renderEditor() {
     <button class="link" data-ed="addsent">＋ 加一个句子</button>
     <div class="edstat" id="edStat">${edStats(l)}</div>`;
 }
-function addWords() {
+async function addWords() {
+  await loadDict();
   const l = edList(), inp = $("edAdd");
   const have = new Set(l.items.map(it => it.word));
   let n = 0;

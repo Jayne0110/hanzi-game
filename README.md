@@ -33,4 +33,11 @@ python data/make_audio.py
 ```
 
 多音字单独读容易读错，在 `data/make_audio.py` 的 `SPEAK_AS` 里指定用哪个同音字来录。
+
+`game/audio/py/` 里是 1142 个「音节+声调」的录音（hao3.mp3、lv4.mp3……）。课堂同步里加的新字，游戏按它的拼音放对应的音节录音。
+
+## 字典
+
+课堂同步加字时自动填的拼音和英文意思来自 [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)（CC BY-SA 4.0）。
+下载 `cedict_1_0_ts_utf-8_mdbg.txt` 后运行 `python data/build_dict.py 路径/cedict.txt`，会重新生成 `game/dict.js` 和音节清单 `data/syllables.json`。
 想换成自己的录音，用同样的文件名（比如 `好.mp3`）替换即可。

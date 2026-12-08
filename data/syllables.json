@@ -1,0 +1,6854 @@
+[
+{
+"key": "a1",
+"py": "ā",
+"char": "吖",
+"how": "only"
+},
+{
+"key": "ai1",
+"py": "āi",
+"char": "埃",
+"how": "only"
+},
+{
+"key": "ai2",
+"py": "ái",
+"char": "癌",
+"how": "only"
+},
+{
+"key": "ai3",
+"py": "ǎi",
+"char": "矮",
+"how": "only"
+},
+{
+"key": "ai4",
+"py": "ài",
+"char": "爱",
+"how": "only"
+},
+{
+"key": "an1",
+"py": "ān",
+"char": "安",
+"how": "only"
+},
+{
+"key": "an3",
+"py": "ǎn",
+"char": "铵",
+"how": "only"
+},
+{
+"key": "an4",
+"py": "àn",
+"char": "案",
+"how": "only"
+},
+{
+"key": "ang2",
+"py": "áng",
+"char": "昂",
+"how": "only"
+},
+{
+"key": "ang4",
+"py": "àng",
+"char": "盎",
+"how": "only"
+},
+{
+"key": "ao1",
+"py": "āo",
+"char": "凹",
+"how": "main"
+},
+{
+"key": "ao2",
+"py": "áo",
+"char": "敖",
+"how": "only"
+},
+{
+"key": "ao3",
+"py": "ǎo",
+"char": "袄",
+"how": "only"
+},
+{
+"key": "ao4",
+"py": "ào",
+"char": "奥",
+"how": "only"
+},
+{
+"key": "ba1",
+"py": "bā",
+"char": "巴",
+"how": "only"
+},
+{
+"key": "ba2",
+"py": "bá",
+"char": "拔",
+"how": "only"
+},
+{
+"key": "ba3",
+"py": "bǎ",
+"char": "靶",
+"how": "only"
+},
+{
+"key": "ba4",
+"py": "bà",
+"char": "霸",
+"how": "only"
+},
+{
+"key": "ba5",
+"py": "ba",
+"char": "叭",
+"how": "main"
+},
+{
+"key": "bai1",
+"py": "bāi",
+"char": "掰",
+"how": "only"
+},
+{
+"key": "bai2",
+"py": "bái",
+"char": "白",
+"how": "only"
+},
+{
+"key": "bai3",
+"py": "bǎi",
+"char": "百",
+"how": "only"
+},
+{
+"key": "bai4",
+"py": "bài",
+"char": "败",
+"how": "only"
+},
+{
+"key": "ban1",
+"py": "bān",
+"char": "班",
+"how": "only"
+},
+{
+"key": "ban3",
+"py": "bǎn",
+"char": "版",
+"how": "only"
+},
+{
+"key": "ban4",
+"py": "bàn",
+"char": "半",
+"how": "only"
+},
+{
+"key": "bang1",
+"py": "bāng",
+"char": "邦",
+"how": "only"
+},
+{
+"key": "bang3",
+"py": "bǎng",
+"char": "绑",
+"how": "only"
+},
+{
+"key": "bang4",
+"py": "bàng",
+"char": "棒",
+"how": "only"
+},
+{
+"key": "bao1",
+"py": "bāo",
+"char": "包",
+"how": "only"
+},
+{
+"key": "bao2",
+"py": "báo",
+"char": "雹",
+"how": "only"
+},
+{
+"key": "bao3",
+"py": "bǎo",
+"char": "保",
+"how": "only"
+},
+{
+"key": "bao4",
+"py": "bào",
+"char": "报",
+"how": "only"
+},
+{
+"key": "bei1",
+"py": "bēi",
+"char": "杯",
+"how": "only"
+},
+{
+"key": "bei3",
+"py": "běi",
+"char": "北",
+"how": "only"
+},
+{
+"key": "bei4",
+"py": "bèi",
+"char": "贝",
+"how": "only"
+},
+{
+"key": "ben1",
+"py": "bēn",
+"char": "奔",
+"how": "main"
+},
+{
+"key": "ben3",
+"py": "běn",
+"char": "本",
+"how": "only"
+},
+{
+"key": "ben4",
+"py": "bèn",
+"char": "笨",
+"how": "only"
+},
+{
+"key": "beng1",
+"py": "bēng",
+"char": "崩",
+"how": "only"
+},
+{
+"key": "beng3",
+"py": "běng",
+"char": "埲",
+"how": "only"
+},
+{
+"key": "beng4",
+"py": "bèng",
+"char": "蹦",
+"how": "only"
+},
+{
+"key": "bi1",
+"py": "bī",
+"char": "逼",
+"how": "only"
+},
+{
+"key": "bi2",
+"py": "bí",
+"char": "鼻",
+"how": "only"
+},
+{
+"key": "bi3",
+"py": "bǐ",
+"char": "笔",
+"how": "only"
+},
+{
+"key": "bi4",
+"py": "bì",
+"char": "壁",
+"how": "only"
+},
+{
+"key": "bian1",
+"py": "biān",
+"char": "编",
+"how": "only"
+},
+{
+"key": "bian3",
+"py": "biǎn",
+"char": "贬",
+"how": "only"
+},
+{
+"key": "bian4",
+"py": "biàn",
+"char": "变",
+"how": "only"
+},
+{
+"key": "biao1",
+"py": "biāo",
+"char": "标",
+"how": "only"
+},
+{
+"key": "biao3",
+"py": "biǎo",
+"char": "表",
+"how": "only"
+},
+{
+"key": "bie1",
+"py": "biē",
+"char": "鳖",
+"how": "only"
+},
+{
+"key": "bie2",
+"py": "bié",
+"char": "蹩",
+"how": "only"
+},
+{
+"key": "bie3",
+"py": "biě",
+"char": "瘪",
+"how": "only"
+},
+{
+"key": "bin1",
+"py": "bīn",
+"char": "宾",
+"how": "only"
+},
+{
+"key": "bin4",
+"py": "bìn",
+"char": "殡",
+"how": "only"
+},
+{
+"key": "bing1",
+"py": "bīng",
+"char": "兵",
+"how": "only"
+},
+{
+"key": "bing3",
+"py": "bǐng",
+"char": "饼",
+"how": "only"
+},
+{
+"key": "bing4",
+"py": "bìng",
+"char": "病",
+"how": "only"
+},
+{
+"key": "bo1",
+"py": "bō",
+"char": "波",
+"how": "only"
+},
+{
+"key": "bo2",
+"py": "bó",
+"char": "博",
+"how": "only"
+},
+{
+"key": "bo3",
+"py": "bǒ",
+"char": "跛",
+"how": "only"
+},
+{
+"key": "bo4",
+"py": "bò",
+"char": "擘",
+"how": "only"
+},
+{
+"key": "bu1",
+"py": "bū",
+"char": "逋",
+"how": "only"
+},
+{
+"key": "bu3",
+"py": "bǔ",
+"char": "补",
+"how": "only"
+},
+{
+"key": "bu4",
+"py": "bù",
+"char": "不",
+"how": "only"
+},
+{
+"key": "ca1",
+"py": "cā",
+"char": "擦",
+"how": "only"
+},
+{
+"key": "cai1",
+"py": "cāi",
+"char": "猜",
+"how": "only"
+},
+{
+"key": "cai2",
+"py": "cái",
+"char": "财",
+"how": "only"
+},
+{
+"key": "cai3",
+"py": "cǎi",
+"char": "彩",
+"how": "only"
+},
+{
+"key": "cai4",
+"py": "cài",
+"char": "菜",
+"how": "only"
+},
+{
+"key": "can1",
+"py": "cān",
+"char": "餐",
+"how": "only"
+},
+{
+"key": "can2",
+"py": "cán",
+"char": "残",
+"how": "only"
+},
+{
+"key": "can3",
+"py": "cǎn",
+"char": "惨",
+"how": "only"
+},
+{
+"key": "can4",
+"py": "càn",
+"char": "灿",
+"how": "only"
+},
+{
+"key": "cang1",
+"py": "cāng",
+"char": "仓",
+"how": "only"
+},
+{
+"key": "cang2",
+"py": "cáng",
+"char": "藏",
+"how": "main"
+},
+{
+"key": "cao1",
+"py": "cāo",
+"char": "糙",
+"how": "only"
+},
+{
+"key": "cao2",
+"py": "cáo",
+"char": "槽",
+"how": "only"
+},
+{
+"key": "cao3",
+"py": "cǎo",
+"char": "草",
+"how": "main"
+},
+{
+"key": "cao4",
+"py": "cào",
+"char": "肏",
+"how": "only"
+},
+{
+"key": "ce4",
+"py": "cè",
+"char": "测",
+"how": "only"
+},
+{
+"key": "cen2",
+"py": "cén",
+"char": "岑",
+"how": "only"
+},
+{
+"key": "ceng2",
+"py": "céng",
+"char": "层",
+"how": "only"
+},
+{
+"key": "ceng4",
+"py": "cèng",
+"char": "蹭",
+"how": "only"
+},
+{
+"key": "cha1",
+"py": "chā",
+"char": "插",
+"how": "only"
+},
+{
+"key": "cha2",
+"py": "chá",
+"char": "茶",
+"how": "only"
+},
+{
+"key": "cha3",
+"py": "chǎ",
+"char": "镲",
+"how": "only"
+},
+{
+"key": "cha4",
+"py": "chà",
+"char": "岔",
+"how": "only"
+},
+{
+"key": "chai1",
+"py": "chāi",
+"char": "拆",
+"how": "only"
+},
+{
+"key": "chai2",
+"py": "chái",
+"char": "柴",
+"how": "only"
+},
+{
+"key": "chan1",
+"py": "chān",
+"char": "搀",
+"how": "only"
+},
+{
+"key": "chan2",
+"py": "chán",
+"char": "缠",
+"how": "only"
+},
+{
+"key": "chan3",
+"py": "chǎn",
+"char": "产",
+"how": "only"
+},
+{
+"key": "chan4",
+"py": "chàn",
+"char": "颤",
+"how": "only"
+},
+{
+"key": "chang1",
+"py": "chāng",
+"char": "昌",
+"how": "only"
+},
+{
+"key": "chang2",
+"py": "cháng",
+"char": "常",
+"how": "only"
+},
+{
+"key": "chang3",
+"py": "chǎng",
+"char": "敞",
+"how": "only"
+},
+{
+"key": "chang4",
+"py": "chàng",
+"char": "唱",
+"how": "only"
+},
+{
+"key": "chao1",
+"py": "chāo",
+"char": "超",
+"how": "only"
+},
+{
+"key": "chao2",
+"py": "cháo",
+"char": "潮",
+"how": "only"
+},
+{
+"key": "chao3",
+"py": "chǎo",
+"char": "炒",
+"how": "only"
+},
+{
+"key": "che1",
+"py": "chē",
+"char": "砗",
+"how": "only"
+},
+{
+"key": "che3",
+"py": "chě",
+"char": "扯",
+"how": "only"
+},
+{
+"key": "che4",
+"py": "chè",
+"char": "撤",
+"how": "only"
+},
+{
+"key": "chen1",
+"py": "chēn",
+"char": "嗔",
+"how": "only"
+},
+{
+"key": "chen2",
+"py": "chén",
+"char": "陈",
+"how": "only"
+},
+{
+"key": "chen4",
+"py": "chèn",
+"char": "衬",
+"how": "only"
+},
+{
+"key": "cheng1",
+"py": "chēng",
+"char": "撑",
+"how": "only"
+},
+{
+"key": "cheng2",
+"py": "chéng",
+"char": "城",
+"how": "only"
+},
+{
+"key": "cheng3",
+"py": "chěng",
+"char": "逞",
+"how": "only"
+},
+{
+"key": "cheng4",
+"py": "chèng",
+"char": "秤",
+"how": "main"
+},
+{
+"key": "chi1",
+"py": "chī",
+"char": "吃",
+"how": "only"
+},
+{
+"key": "chi2",
+"py": "chí",
+"char": "池",
+"how": "only"
+},
+{
+"key": "chi3",
+"py": "chǐ",
+"char": "齿",
+"how": "only"
+},
+{
+"key": "chi4",
+"py": "chì",
+"char": "翅",
+"how": "only"
+},
+{
+"key": "chong1",
+"py": "chōng",
+"char": "充",
+"how": "only"
+},
+{
+"key": "chong2",
+"py": "chóng",
+"char": "虫",
+"how": "only"
+},
+{
+"key": "chong3",
+"py": "chǒng",
+"char": "宠",
+"how": "only"
+},
+{
+"key": "chong4",
+"py": "chòng",
+"char": "铳",
+"how": "only"
+},
+{
+"key": "chou1",
+"py": "chōu",
+"char": "抽",
+"how": "only"
+},
+{
+"key": "chou2",
+"py": "chóu",
+"char": "仇",
+"how": "only"
+},
+{
+"key": "chou3",
+"py": "chǒu",
+"char": "丑",
+"how": "only"
+},
+{
+"key": "chou4",
+"py": "chòu",
+"char": "臭",
+"how": "main"
+},
+{
+"key": "chu1",
+"py": "chū",
+"char": "出",
+"how": "only"
+},
+{
+"key": "chu2",
+"py": "chú",
+"char": "除",
+"how": "only"
+},
+{
+"key": "chu3",
+"py": "chǔ",
+"char": "储",
+"how": "only"
+},
+{
+"key": "chu4",
+"py": "chù",
+"char": "触",
+"how": "only"
+},
+{
+"key": "chuai1",
+"py": "chuāi",
+"char": "搋",
+"how": "only"
+},
+{
+"key": "chuai3",
+"py": "chuǎi",
+"char": "揣",
+"how": "main"
+},
+{
+"key": "chuai4",
+"py": "chuài",
+"char": "膪",
+"how": "only"
+},
+{
+"key": "chuan1",
+"py": "chuān",
+"char": "川",
+"how": "only"
+},
+{
+"key": "chuan2",
+"py": "chuán",
+"char": "船",
+"how": "only"
+},
+{
+"key": "chuan3",
+"py": "chuǎn",
+"char": "喘",
+"how": "only"
+},
+{
+"key": "chuan4",
+"py": "chuàn",
+"char": "串",
+"how": "only"
+},
+{
+"key": "chuang1",
+"py": "chuāng",
+"char": "窗",
+"how": "only"
+},
+{
+"key": "chuang2",
+"py": "chuáng",
+"char": "床",
+"how": "only"
+},
+{
+"key": "chuang3",
+"py": "chuǎng",
+"char": "闯",
+"how": "only"
+},
+{
+"key": "chuang4",
+"py": "chuàng",
+"char": "怆",
+"how": "only"
+},
+{
+"key": "chui1",
+"py": "chuī",
+"char": "吹",
+"how": "only"
+},
+{
+"key": "chui2",
+"py": "chuí",
+"char": "垂",
+"how": "only"
+},
+{
+"key": "chun1",
+"py": "chūn",
+"char": "春",
+"how": "only"
+},
+{
+"key": "chun2",
+"py": "chún",
+"char": "纯",
+"how": "only"
+},
+{
+"key": "chun3",
+"py": "chǔn",
+"char": "蠢",
+"how": "only"
+},
+{
+"key": "chuo1",
+"py": "chuō",
+"char": "戳",
+"how": "only"
+},
+{
+"key": "chuo4",
+"py": "chuò",
+"char": "辍",
+"how": "only"
+},
+{
+"key": "ci1",
+"py": "cī",
+"char": "疵",
+"how": "only"
+},
+{
+"key": "ci2",
+"py": "cí",
+"char": "词",
+"how": "only"
+},
+{
+"key": "ci3",
+"py": "cǐ",
+"char": "此",
+"how": "only"
+},
+{
+"key": "ci4",
+"py": "cì",
+"char": "次",
+"how": "only"
+},
+{
+"key": "cong1",
+"py": "cōng",
+"char": "葱",
+"how": "only"
+},
+{
+"key": "cong2",
+"py": "cóng",
+"char": "从",
+"how": "only"
+},
+{
+"key": "cou4",
+"py": "còu",
+"char": "凑",
+"how": "only"
+},
+{
+"key": "cu1",
+"py": "cū",
+"char": "粗",
+"how": "only"
+},
+{
+"key": "cu4",
+"py": "cù",
+"char": "促",
+"how": "only"
+},
+{
+"key": "cuan1",
+"py": "cuān",
+"char": "蹿",
+"how": "only"
+},
+{
+"key": "cuan2",
+"py": "cuán",
+"char": "攒",
+"how": "main"
+},
+{
+"key": "cuan4",
+"py": "cuàn",
+"char": "窜",
+"how": "only"
+},
+{
+"key": "cui1",
+"py": "cuī",
+"char": "催",
+"how": "only"
+},
+{
+"key": "cui4",
+"py": "cuì",
+"char": "翠",
+"how": "only"
+},
+{
+"key": "cun1",
+"py": "cūn",
+"char": "村",
+"how": "only"
+},
+{
+"key": "cun2",
+"py": "cún",
+"char": "存",
+"how": "only"
+},
+{
+"key": "cun3",
+"py": "cǔn",
+"char": "忖",
+"how": "only"
+},
+{
+"key": "cun4",
+"py": "cùn",
+"char": "寸",
+"how": "only"
+},
+{
+"key": "cuo1",
+"py": "cuō",
+"char": "搓",
+"how": "only"
+},
+{
+"key": "cuo4",
+"py": "cuò",
+"char": "错",
+"how": "only"
+},
+{
+"key": "da1",
+"py": "dā",
+"char": "搭",
+"how": "only"
+},
+{
+"key": "da2",
+"py": "dá",
+"char": "达",
+"how": "only"
+},
+{
+"key": "da3",
+"py": "dǎ",
+"char": "打",
+"how": "main"
+},
+{
+"key": "da4",
+"py": "dà",
+"char": "大",
+"how": "main"
+},
+{
+"key": "da5",
+"py": "da",
+"char": "垯",
+"how": "only"
+},
+{
+"key": "dai1",
+"py": "dāi",
+"char": "呆",
+"how": "only"
+},
+{
+"key": "dai3",
+"py": "dǎi",
+"char": "歹",
+"how": "only"
+},
+{
+"key": "dai4",
+"py": "dài",
+"char": "代",
+"how": "only"
+},
+{
+"key": "dan1",
+"py": "dān",
+"char": "丹",
+"how": "only"
+},
+{
+"key": "dan3",
+"py": "dǎn",
+"char": "胆",
+"how": "only"
+},
+{
+"key": "dan4",
+"py": "dàn",
+"char": "蛋",
+"how": "only"
+},
+{
+"key": "dang1",
+"py": "dāng",
+"char": "裆",
+"how": "only"
+},
+{
+"key": "dang3",
+"py": "dǎng",
+"char": "党",
+"how": "only"
+},
+{
+"key": "dang4",
+"py": "dàng",
+"char": "荡",
+"how": "only"
+},
+{
+"key": "dao1",
+"py": "dāo",
+"char": "刀",
+"how": "only"
+},
+{
+"key": "dao3",
+"py": "dǎo",
+"char": "岛",
+"how": "only"
+},
+{
+"key": "dao4",
+"py": "dào",
+"char": "道",
+"how": "only"
+},
+{
+"key": "de2",
+"py": "dé",
+"char": "德",
+"how": "only"
+},
+{
+"key": "de5",
+"py": "de",
+"char": "的",
+"how": "main"
+},
+{
+"key": "deng1",
+"py": "dēng",
+"char": "灯",
+"how": "only"
+},
+{
+"key": "deng3",
+"py": "děng",
+"char": "等",
+"how": "only"
+},
+{
+"key": "deng4",
+"py": "dèng",
+"char": "凳",
+"how": "only"
+},
+{
+"key": "di1",
+"py": "dī",
+"char": "低",
+"how": "only"
+},
+{
+"key": "di2",
+"py": "dí",
+"char": "迪",
+"how": "only"
+},
+{
+"key": "di3",
+"py": "dǐ",
+"char": "抵",
+"how": "only"
+},
+{
+"key": "di4",
+"py": "dì",
+"char": "第",
+"how": "only"
+},
+{
+"key": "dian1",
+"py": "diān",
+"char": "颠",
+"how": "only"
+},
+{
+"key": "dian3",
+"py": "diǎn",
+"char": "点",
+"how": "only"
+},
+{
+"key": "dian4",
+"py": "diàn",
+"char": "电",
+"how": "only"
+},
+{
+"key": "diao1",
+"py": "diāo",
+"char": "雕",
+"how": "only"
+},
+{
+"key": "diao3",
+"py": "diǎo",
+"char": "屌",
+"how": "only"
+},
+{
+"key": "diao4",
+"py": "diào",
+"char": "掉",
+"how": "only"
+},
+{
+"key": "die1",
+"py": "diē",
+"char": "跌",
+"how": "only"
+},
+{
+"key": "die2",
+"py": "dié",
+"char": "叠",
+"how": "only"
+},
+{
+"key": "ding1",
+"py": "dīng",
+"char": "叮",
+"how": "only"
+},
+{
+"key": "ding3",
+"py": "dǐng",
+"char": "顶",
+"how": "only"
+},
+{
+"key": "ding4",
+"py": "dìng",
+"char": "定",
+"how": "only"
+},
+{
+"key": "diu1",
+"py": "diū",
+"char": "丢",
+"how": "only"
+},
+{
+"key": "dong1",
+"py": "dōng",
+"char": "东",
+"how": "only"
+},
+{
+"key": "dong3",
+"py": "dǒng",
+"char": "懂",
+"how": "only"
+},
+{
+"key": "dong4",
+"py": "dòng",
+"char": "动",
+"how": "only"
+},
+{
+"key": "dou1",
+"py": "dōu",
+"char": "兜",
+"how": "only"
+},
+{
+"key": "dou3",
+"py": "dǒu",
+"char": "抖",
+"how": "only"
+},
+{
+"key": "dou4",
+"py": "dòu",
+"char": "豆",
+"how": "only"
+},
+{
+"key": "du1",
+"py": "dū",
+"char": "督",
+"how": "only"
+},
+{
+"key": "du2",
+"py": "dú",
+"char": "毒",
+"how": "only"
+},
+{
+"key": "du3",
+"py": "dǔ",
+"char": "赌",
+"how": "only"
+},
+{
+"key": "du4",
+"py": "dù",
+"char": "杜",
+"how": "only"
+},
+{
+"key": "duan1",
+"py": "duān",
+"char": "端",
+"how": "only"
+},
+{
+"key": "duan3",
+"py": "duǎn",
+"char": "短",
+"how": "only"
+},
+{
+"key": "duan4",
+"py": "duàn",
+"char": "断",
+"how": "only"
+},
+{
+"key": "dui1",
+"py": "duī",
+"char": "堆",
+"how": "only"
+},
+{
+"key": "dui4",
+"py": "duì",
+"char": "对",
+"how": "only"
+},
+{
+"key": "dun1",
+"py": "dūn",
+"char": "敦",
+"how": "only"
+},
+{
+"key": "dun3",
+"py": "dǔn",
+"char": "趸",
+"how": "only"
+},
+{
+"key": "dun4",
+"py": "dùn",
+"char": "顿",
+"how": "only"
+},
+{
+"key": "duo1",
+"py": "duō",
+"char": "多",
+"how": "only"
+},
+{
+"key": "duo2",
+"py": "duó",
+"char": "夺",
+"how": "only"
+},
+{
+"key": "duo3",
+"py": "duǒ",
+"char": "躲",
+"how": "only"
+},
+{
+"key": "duo4",
+"py": "duò",
+"char": "舵",
+"how": "only"
+},
+{
+"key": "e1",
+"py": "ē",
+"char": "婀",
+"how": "only"
+},
+{
+"key": "e2",
+"py": "é",
+"char": "额",
+"how": "only"
+},
+{
+"key": "e4",
+"py": "è",
+"char": "鄂",
+"how": "only"
+},
+{
+"key": "en1",
+"py": "ēn",
+"char": "恩",
+"how": "only"
+},
+{
+"key": "er2",
+"py": "ér",
+"char": "而",
+"how": "only"
+},
+{
+"key": "er3",
+"py": "ěr",
+"char": "尔",
+"how": "only"
+},
+{
+"key": "er4",
+"py": "èr",
+"char": "二",
+"how": "only"
+},
+{
+"key": "fa1",
+"py": "fā",
+"char": "发",
+"how": "main"
+},
+{
+"key": "fa2",
+"py": "fá",
+"char": "罚",
+"how": "only"
+},
+{
+"key": "fa3",
+"py": "fǎ",
+"char": "法",
+"how": "only"
+},
+{
+"key": "fa4",
+"py": "fà",
+"char": "珐",
+"how": "only"
+},
+{
+"key": "fan1",
+"py": "fān",
+"char": "翻",
+"how": "only"
+},
+{
+"key": "fan2",
+"py": "fán",
+"char": "繁",
+"how": "only"
+},
+{
+"key": "fan3",
+"py": "fǎn",
+"char": "反",
+"how": "only"
+},
+{
+"key": "fan4",
+"py": "fàn",
+"char": "饭",
+"how": "only"
+},
+{
+"key": "fang1",
+"py": "fāng",
+"char": "方",
+"how": "only"
+},
+{
+"key": "fang2",
+"py": "fáng",
+"char": "房",
+"how": "only"
+},
+{
+"key": "fang3",
+"py": "fǎng",
+"char": "访",
+"how": "only"
+},
+{
+"key": "fang4",
+"py": "fàng",
+"char": "放",
+"how": "only"
+},
+{
+"key": "fei1",
+"py": "fēi",
+"char": "非",
+"how": "only"
+},
+{
+"key": "fei2",
+"py": "féi",
+"char": "肥",
+"how": "only"
+},
+{
+"key": "fei3",
+"py": "fěi",
+"char": "匪",
+"how": "only"
+},
+{
+"key": "fei4",
+"py": "fèi",
+"char": "费",
+"how": "only"
+},
+{
+"key": "fen1",
+"py": "fēn",
+"char": "芬",
+"how": "only"
+},
+{
+"key": "fen2",
+"py": "fén",
+"char": "焚",
+"how": "only"
+},
+{
+"key": "fen3",
+"py": "fěn",
+"char": "粉",
+"how": "only"
+},
+{
+"key": "fen4",
+"py": "fèn",
+"char": "份",
+"how": "only"
+},
+{
+"key": "feng1",
+"py": "fēng",
+"char": "风",
+"how": "only"
+},
+{
+"key": "feng2",
+"py": "féng",
+"char": "逢",
+"how": "only"
+},
+{
+"key": "feng3",
+"py": "fěng",
+"char": "讽",
+"how": "only"
+},
+{
+"key": "feng4",
+"py": "fèng",
+"char": "凤",
+"how": "only"
+},
+{
+"key": "fo2",
+"py": "fó",
+"char": "佛",
+"how": "main"
+},
+{
+"key": "fou3",
+"py": "fǒu",
+"char": "缶",
+"how": "only"
+},
+{
+"key": "fu1",
+"py": "fū",
+"char": "肤",
+"how": "only"
+},
+{
+"key": "fu2",
+"py": "fú",
+"char": "福",
+"how": "only"
+},
+{
+"key": "fu3",
+"py": "fǔ",
+"char": "府",
+"how": "only"
+},
+{
+"key": "fu4",
+"py": "fù",
+"char": "复",
+"how": "only"
+},
+{
+"key": "ga1",
+"py": "gā",
+"char": "旮",
+"how": "only"
+},
+{
+"key": "ga2",
+"py": "gá",
+"char": "噶",
+"how": "only"
+},
+{
+"key": "ga3",
+"py": "gǎ",
+"char": "尕",
+"how": "only"
+},
+{
+"key": "ga4",
+"py": "gà",
+"char": "尬",
+"how": "only"
+},
+{
+"key": "gai1",
+"py": "gāi",
+"char": "该",
+"how": "only"
+},
+{
+"key": "gai3",
+"py": "gǎi",
+"char": "改",
+"how": "only"
+},
+{
+"key": "gai4",
+"py": "gài",
+"char": "盖",
+"how": "only"
+},
+{
+"key": "gan1",
+"py": "gān",
+"char": "甘",
+"how": "only"
+},
+{
+"key": "gan3",
+"py": "gǎn",
+"char": "感",
+"how": "only"
+},
+{
+"key": "gan4",
+"py": "gàn",
+"char": "赣",
+"how": "only"
+},
+{
+"key": "gang1",
+"py": "gāng",
+"char": "钢",
+"how": "only"
+},
+{
+"key": "gang3",
+"py": "gǎng",
+"char": "港",
+"how": "only"
+},
+{
+"key": "gang4",
+"py": "gàng",
+"char": "杠",
+"how": "main"
+},
+{
+"key": "gao1",
+"py": "gāo",
+"char": "高",
+"how": "only"
+},
+{
+"key": "gao3",
+"py": "gǎo",
+"char": "稿",
+"how": "only"
+},
+{
+"key": "gao4",
+"py": "gào",
+"char": "告",
+"how": "only"
+},
+{
+"key": "ge1",
+"py": "gē",
+"char": "哥",
+"how": "only"
+},
+{
+"key": "ge2",
+"py": "gé",
+"char": "革",
+"how": "only"
+},
+{
+"key": "ge3",
+"py": "gě",
+"char": "葛",
+"how": "main"
+},
+{
+"key": "ge4",
+"py": "gè",
+"char": "各",
+"how": "only"
+},
+{
+"key": "gei3",
+"py": "gěi",
+"char": "给",
+"how": "main"
+},
+{
+"key": "gen1",
+"py": "gēn",
+"char": "根",
+"how": "only"
+},
+{
+"key": "gen4",
+"py": "gèn",
+"char": "亘",
+"how": "only"
+},
+{
+"key": "geng1",
+"py": "gēng",
+"char": "耕",
+"how": "only"
+},
+{
+"key": "geng3",
+"py": "gěng",
+"char": "梗",
+"how": "only"
+},
+{
+"key": "gong1",
+"py": "gōng",
+"char": "公",
+"how": "only"
+},
+{
+"key": "gong3",
+"py": "gǒng",
+"char": "拱",
+"how": "only"
+},
+{
+"key": "gong4",
+"py": "gòng",
+"char": "共",
+"how": "only"
+},
+{
+"key": "gou1",
+"py": "gōu",
+"char": "钩",
+"how": "only"
+},
+{
+"key": "gou3",
+"py": "gǒu",
+"char": "狗",
+"how": "only"
+},
+{
+"key": "gou4",
+"py": "gòu",
+"char": "构",
+"how": "only"
+},
+{
+"key": "gu1",
+"py": "gū",
+"char": "孤",
+"how": "only"
+},
+{
+"key": "gu3",
+"py": "gǔ",
+"char": "古",
+"how": "only"
+},
+{
+"key": "gu4",
+"py": "gù",
+"char": "故",
+"how": "only"
+},
+{
+"key": "gua1",
+"py": "guā",
+"char": "瓜",
+"how": "only"
+},
+{
+"key": "gua3",
+"py": "guǎ",
+"char": "寡",
+"how": "only"
+},
+{
+"key": "gua4",
+"py": "guà",
+"char": "挂",
+"how": "only"
+},
+{
+"key": "guai1",
+"py": "guāi",
+"char": "乖",
+"how": "only"
+},
+{
+"key": "guai3",
+"py": "guǎi",
+"char": "拐",
+"how": "only"
+},
+{
+"key": "guai4",
+"py": "guài",
+"char": "怪",
+"how": "only"
+},
+{
+"key": "guan1",
+"py": "guān",
+"char": "关",
+"how": "only"
+},
+{
+"key": "guan3",
+"py": "guǎn",
+"char": "管",
+"how": "only"
+},
+{
+"key": "guan4",
+"py": "guàn",
+"char": "灌",
+"how": "only"
+},
+{
+"key": "guang1",
+"py": "guāng",
+"char": "光",
+"how": "only"
+},
+{
+"key": "guang3",
+"py": "guǎng",
+"char": "犷",
+"how": "only"
+},
+{
+"key": "guang4",
+"py": "guàng",
+"char": "逛",
+"how": "only"
+},
+{
+"key": "gui1",
+"py": "guī",
+"char": "归",
+"how": "only"
+},
+{
+"key": "gui3",
+"py": "guǐ",
+"char": "鬼",
+"how": "only"
+},
+{
+"key": "gui4",
+"py": "guì",
+"char": "贵",
+"how": "only"
+},
+{
+"key": "gun3",
+"py": "gǔn",
+"char": "滚",
+"how": "only"
+},
+{
+"key": "gun4",
+"py": "gùn",
+"char": "棍",
+"how": "only"
+},
+{
+"key": "guo1",
+"py": "guō",
+"char": "锅",
+"how": "only"
+},
+{
+"key": "guo2",
+"py": "guó",
+"char": "国",
+"how": "only"
+},
+{
+"key": "guo3",
+"py": "guǒ",
+"char": "果",
+"how": "only"
+},
+{
+"key": "guo4",
+"py": "guò",
+"char": "过",
+"how": "main"
+},
+{
+"key": "ha1",
+"py": "hā",
+"char": "哈",
+"how": "main"
+},
+{
+"key": "hai1",
+"py": "hāi",
+"char": "嗨",
+"how": "only"
+},
+{
+"key": "hai2",
+"py": "hái",
+"char": "孩",
+"how": "only"
+},
+{
+"key": "hai3",
+"py": "hǎi",
+"char": "海",
+"how": "only"
+},
+{
+"key": "hai4",
+"py": "hài",
+"char": "害",
+"how": "only"
+},
+{
+"key": "han1",
+"py": "hān",
+"char": "酣",
+"how": "only"
+},
+{
+"key": "han2",
+"py": "hán",
+"char": "寒",
+"how": "only"
+},
+{
+"key": "han3",
+"py": "hǎn",
+"char": "喊",
+"how": "only"
+},
+{
+"key": "han4",
+"py": "hàn",
+"char": "汉",
+"how": "only"
+},
+{
+"key": "hang1",
+"py": "hāng",
+"char": "夯",
+"how": "main"
+},
+{
+"key": "hang2",
+"py": "háng",
+"char": "航",
+"how": "only"
+},
+{
+"key": "hao1",
+"py": "hāo",
+"char": "蒿",
+"how": "only"
+},
+{
+"key": "hao2",
+"py": "háo",
+"char": "毫",
+"how": "only"
+},
+{
+"key": "hao3",
+"py": "hǎo",
+"char": "郝",
+"how": "only"
+},
+{
+"key": "hao4",
+"py": "hào",
+"char": "耗",
+"how": "only"
+},
+{
+"key": "he1",
+"py": "hē",
+"char": "诃",
+"how": "only"
+},
+{
+"key": "he2",
+"py": "hé",
+"char": "河",
+"how": "only"
+},
+{
+"key": "he4",
+"py": "hè",
+"char": "赫",
+"how": "only"
+},
+{
+"key": "hei1",
+"py": "hēi",
+"char": "黑",
+"how": "only"
+},
+{
+"key": "hen2",
+"py": "hén",
+"char": "痕",
+"how": "only"
+},
+{
+"key": "hen3",
+"py": "hěn",
+"char": "狠",
+"how": "only"
+},
+{
+"key": "hen4",
+"py": "hèn",
+"char": "恨",
+"how": "only"
+},
+{
+"key": "heng1",
+"py": "hēng",
+"char": "亨",
+"how": "only"
+},
+{
+"key": "heng2",
+"py": "héng",
+"char": "衡",
+"how": "only"
+},
+{
+"key": "hong1",
+"py": "hōng",
+"char": "轰",
+"how": "only"
+},
+{
+"key": "hong2",
+"py": "hóng",
+"char": "洪",
+"how": "only"
+},
+{
+"key": "hong4",
+"py": "hòng",
+"char": "讧",
+"how": "only"
+},
+{
+"key": "hou2",
+"py": "hóu",
+"char": "喉",
+"how": "only"
+},
+{
+"key": "hou3",
+"py": "hǒu",
+"char": "吼",
+"how": "only"
+},
+{
+"key": "hou4",
+"py": "hòu",
+"char": "后",
+"how": "only"
+},
+{
+"key": "hu1",
+"py": "hū",
+"char": "呼",
+"how": "only"
+},
+{
+"key": "hu2",
+"py": "hú",
+"char": "湖",
+"how": "only"
+},
+{
+"key": "hu3",
+"py": "hǔ",
+"char": "虎",
+"how": "only"
+},
+{
+"key": "hu4",
+"py": "hù",
+"char": "护",
+"how": "only"
+},
+{
+"key": "hua1",
+"py": "huā",
+"char": "花",
+"how": "only"
+},
+{
+"key": "hua2",
+"py": "huá",
+"char": "滑",
+"how": "only"
+},
+{
+"key": "hua4",
+"py": "huà",
+"char": "话",
+"how": "only"
+},
+{
+"key": "huai2",
+"py": "huái",
+"char": "怀",
+"how": "only"
+},
+{
+"key": "huai4",
+"py": "huài",
+"char": "坏",
+"how": "only"
+},
+{
+"key": "huan1",
+"py": "huān",
+"char": "欢",
+"how": "only"
+},
+{
+"key": "huan2",
+"py": "huán",
+"char": "环",
+"how": "only"
+},
+{
+"key": "huan3",
+"py": "huǎn",
+"char": "缓",
+"how": "only"
+},
+{
+"key": "huan4",
+"py": "huàn",
+"char": "换",
+"how": "only"
+},
+{
+"key": "huang1",
+"py": "huāng",
+"char": "荒",
+"how": "only"
+},
+{
+"key": "huang2",
+"py": "huáng",
+"char": "黄",
+"how": "only"
+},
+{
+"key": "huang3",
+"py": "huǎng",
+"char": "谎",
+"how": "only"
+},
+{
+"key": "huang4",
+"py": "huàng",
+"char": "晃",
+"how": "main"
+},
+{
+"key": "hui1",
+"py": "huī",
+"char": "灰",
+"how": "only"
+},
+{
+"key": "hui2",
+"py": "huí",
+"char": "回",
+"how": "only"
+},
+{
+"key": "hui3",
+"py": "huǐ",
+"char": "毁",
+"how": "only"
+},
+{
+"key": "hui4",
+"py": "huì",
+"char": "汇",
+"how": "only"
+},
+{
+"key": "hun1",
+"py": "hūn",
+"char": "婚",
+"how": "only"
+},
+{
+"key": "hun2",
+"py": "hún",
+"char": "魂",
+"how": "only"
+},
+{
+"key": "hun4",
+"py": "hùn",
+"char": "诨",
+"how": "only"
+},
+{
+"key": "huo1",
+"py": "huō",
+"char": "攉",
+"how": "only"
+},
+{
+"key": "huo2",
+"py": "huó",
+"char": "活",
+"how": "only"
+},
+{
+"key": "huo3",
+"py": "huǒ",
+"char": "火",
+"how": "only"
+},
+{
+"key": "huo4",
+"py": "huò",
+"char": "货",
+"how": "only"
+},
+{
+"key": "ji1",
+"py": "jī",
+"char": "机",
+"how": "only"
+},
+{
+"key": "ji2",
+"py": "jí",
+"char": "集",
+"how": "only"
+},
+{
+"key": "ji3",
+"py": "jǐ",
+"char": "己",
+"how": "only"
+},
+{
+"key": "ji4",
+"py": "jì",
+"char": "计",
+"how": "only"
+},
+{
+"key": "jia1",
+"py": "jiā",
+"char": "家",
+"how": "only"
+},
+{
+"key": "jia2",
+"py": "jiá",
+"char": "颊",
+"how": "only"
+},
+{
+"key": "jia3",
+"py": "jiǎ",
+"char": "甲",
+"how": "only"
+},
+{
+"key": "jia4",
+"py": "jià",
+"char": "架",
+"how": "only"
+},
+{
+"key": "jian1",
+"py": "jiān",
+"char": "尖",
+"how": "only"
+},
+{
+"key": "jian3",
+"py": "jiǎn",
+"char": "检",
+"how": "only"
+},
+{
+"key": "jian4",
+"py": "jiàn",
+"char": "件",
+"how": "only"
+},
+{
+"key": "jiang1",
+"py": "jiāng",
+"char": "江",
+"how": "only"
+},
+{
+"key": "jiang3",
+"py": "jiǎng",
+"char": "奖",
+"how": "only"
+},
+{
+"key": "jiang4",
+"py": "jiàng",
+"char": "酱",
+"how": "only"
+},
+{
+"key": "jiao1",
+"py": "jiāo",
+"char": "交",
+"how": "only"
+},
+{
+"key": "jiao2",
+"py": "jiáo",
+"char": "嚼",
+"how": "main"
+},
+{
+"key": "jiao3",
+"py": "jiǎo",
+"char": "绞",
+"how": "only"
+},
+{
+"key": "jiao4",
+"py": "jiào",
+"char": "叫",
+"how": "only"
+},
+{
+"key": "jie1",
+"py": "jiē",
+"char": "接",
+"how": "only"
+},
+{
+"key": "jie2",
+"py": "jié",
+"char": "杰",
+"how": "only"
+},
+{
+"key": "jie3",
+"py": "jiě",
+"char": "姐",
+"how": "only"
+},
+{
+"key": "jie4",
+"py": "jiè",
+"char": "界",
+"how": "only"
+},
+{
+"key": "jin1",
+"py": "jīn",
+"char": "金",
+"how": "only"
+},
+{
+"key": "jin3",
+"py": "jǐn",
+"char": "紧",
+"how": "only"
+},
+{
+"key": "jin4",
+"py": "jìn",
+"char": "进",
+"how": "only"
+},
+{
+"key": "jing1",
+"py": "jīng",
+"char": "经",
+"how": "only"
+},
+{
+"key": "jing3",
+"py": "jǐng",
+"char": "警",
+"how": "only"
+},
+{
+"key": "jing4",
+"py": "jìng",
+"char": "镜",
+"how": "only"
+},
+{
+"key": "jiong3",
+"py": "jiǒng",
+"char": "窘",
+"how": "only"
+},
+{
+"key": "jiu1",
+"py": "jiū",
+"char": "究",
+"how": "only"
+},
+{
+"key": "jiu3",
+"py": "jiǔ",
+"char": "酒",
+"how": "only"
+},
+{
+"key": "jiu4",
+"py": "jiù",
+"char": "旧",
+"how": "only"
+},
+{
+"key": "ju1",
+"py": "jū",
+"char": "拘",
+"how": "only"
+},
+{
+"key": "ju2",
+"py": "jú",
+"char": "局",
+"how": "only"
+},
+{
+"key": "ju3",
+"py": "jǔ",
+"char": "举",
+"how": "only"
+},
+{
+"key": "ju4",
+"py": "jù",
+"char": "剧",
+"how": "only"
+},
+{
+"key": "juan1",
+"py": "juān",
+"char": "鹃",
+"how": "only"
+},
+{
+"key": "juan3",
+"py": "juǎn",
+"char": "卷",
+"how": "main"
+},
+{
+"key": "juan4",
+"py": "juàn",
+"char": "眷",
+"how": "only"
+},
+{
+"key": "jue2",
+"py": "jué",
+"char": "绝",
+"how": "only"
+},
+{
+"key": "jun1",
+"py": "jūn",
+"char": "军",
+"how": "only"
+},
+{
+"key": "jun4",
+"py": "jùn",
+"char": "郡",
+"how": "only"
+},
+{
+"key": "ka1",
+"py": "kā",
+"char": "喀",
+"how": "only"
+},
+{
+"key": "ka3",
+"py": "kǎ",
+"char": "佧",
+"how": "only"
+},
+{
+"key": "kai1",
+"py": "kāi",
+"char": "开",
+"how": "only"
+},
+{
+"key": "kai3",
+"py": "kǎi",
+"char": "凯",
+"how": "only"
+},
+{
+"key": "kan1",
+"py": "kān",
+"char": "刊",
+"how": "only"
+},
+{
+"key": "kan3",
+"py": "kǎn",
+"char": "坎",
+"how": "only"
+},
+{
+"key": "kan4",
+"py": "kàn",
+"char": "瞰",
+"how": "only"
+},
+{
+"key": "kang1",
+"py": "kāng",
+"char": "康",
+"how": "only"
+},
+{
+"key": "kang4",
+"py": "kàng",
+"char": "抗",
+"how": "only"
+},
+{
+"key": "kao3",
+"py": "kǎo",
+"char": "考",
+"how": "only"
+},
+{
+"key": "kao4",
+"py": "kào",
+"char": "靠",
+"how": "only"
+},
+{
+"key": "ke1",
+"py": "kē",
+"char": "科",
+"how": "only"
+},
+{
+"key": "ke2",
+"py": "ké",
+"char": "壳",
+"how": "main"
+},
+{
+"key": "ke3",
+"py": "kě",
+"char": "渴",
+"how": "only"
+},
+{
+"key": "ke4",
+"py": "kè",
+"char": "克",
+"how": "only"
+},
+{
+"key": "ken3",
+"py": "kěn",
+"char": "肯",
+"how": "only"
+},
+{
+"key": "keng1",
+"py": "kēng",
+"char": "坑",
+"how": "only"
+},
+{
+"key": "kong1",
+"py": "kōng",
+"char": "崆",
+"how": "only"
+},
+{
+"key": "kong3",
+"py": "kǒng",
+"char": "孔",
+"how": "only"
+},
+{
+"key": "kong4",
+"py": "kòng",
+"char": "控",
+"how": "only"
+},
+{
+"key": "kou1",
+"py": "kōu",
+"char": "抠",
+"how": "only"
+},
+{
+"key": "kou3",
+"py": "kǒu",
+"char": "口",
+"how": "only"
+},
+{
+"key": "kou4",
+"py": "kòu",
+"char": "扣",
+"how": "only"
+},
+{
+"key": "ku1",
+"py": "kū",
+"char": "哭",
+"how": "only"
+},
+{
+"key": "ku3",
+"py": "kǔ",
+"char": "苦",
+"how": "only"
+},
+{
+"key": "ku4",
+"py": "kù",
+"char": "库",
+"how": "only"
+},
+{
+"key": "kua1",
+"py": "kuā",
+"char": "夸",
+"how": "only"
+},
+{
+"key": "kua3",
+"py": "kuǎ",
+"char": "垮",
+"how": "only"
+},
+{
+"key": "kua4",
+"py": "kuà",
+"char": "跨",
+"how": "only"
+},
+{
+"key": "kuai4",
+"py": "kuài",
+"char": "快",
+"how": "only"
+},
+{
+"key": "kuan1",
+"py": "kuān",
+"char": "宽",
+"how": "only"
+},
+{
+"key": "kuan3",
+"py": "kuǎn",
+"char": "款",
+"how": "only"
+},
+{
+"key": "kuang1",
+"py": "kuāng",
+"char": "筐",
+"how": "only"
+},
+{
+"key": "kuang2",
+"py": "kuáng",
+"char": "狂",
+"how": "only"
+},
+{
+"key": "kuang4",
+"py": "kuàng",
+"char": "矿",
+"how": "only"
+},
+{
+"key": "kui1",
+"py": "kuī",
+"char": "亏",
+"how": "only"
+},
+{
+"key": "kui2",
+"py": "kuí",
+"char": "葵",
+"how": "only"
+},
+{
+"key": "kui4",
+"py": "kuì",
+"char": "愧",
+"how": "only"
+},
+{
+"key": "kun1",
+"py": "kūn",
+"char": "昆",
+"how": "only"
+},
+{
+"key": "kun3",
+"py": "kǔn",
+"char": "阃",
+"how": "only"
+},
+{
+"key": "kun4",
+"py": "kùn",
+"char": "困",
+"how": "only"
+},
+{
+"key": "kuo4",
+"py": "kuò",
+"char": "扩",
+"how": "only"
+},
+{
+"key": "la1",
+"py": "lā",
+"char": "垃",
+"how": "only"
+},
+{
+"key": "la2",
+"py": "lá",
+"char": "旯",
+"how": "only"
+},
+{
+"key": "la3",
+"py": "lǎ",
+"char": "喇",
+"how": "main"
+},
+{
+"key": "la4",
+"py": "là",
+"char": "辣",
+"how": "only"
+},
+{
+"key": "la5",
+"py": "la",
+"char": "鞡",
+"how": "only"
+},
+{
+"key": "lai2",
+"py": "lái",
+"char": "来",
+"how": "only"
+},
+{
+"key": "lai4",
+"py": "lài",
+"char": "赖",
+"how": "only"
+},
+{
+"key": "lan2",
+"py": "lán",
+"char": "兰",
+"how": "only"
+},
+{
+"key": "lan3",
+"py": "lǎn",
+"char": "览",
+"how": "only"
+},
+{
+"key": "lan4",
+"py": "làn",
+"char": "烂",
+"how": "only"
+},
+{
+"key": "lang1",
+"py": "lāng",
+"char": "啷",
+"how": "only"
+},
+{
+"key": "lang2",
+"py": "láng",
+"char": "狼",
+"how": "only"
+},
+{
+"key": "lang3",
+"py": "lǎng",
+"char": "朗",
+"how": "only"
+},
+{
+"key": "lang4",
+"py": "làng",
+"char": "浪",
+"how": "only"
+},
+{
+"key": "lao1",
+"py": "lāo",
+"char": "捞",
+"how": "only"
+},
+{
+"key": "lao2",
+"py": "láo",
+"char": "劳",
+"how": "only"
+},
+{
+"key": "lao3",
+"py": "lǎo",
+"char": "老",
+"how": "only"
+},
+{
+"key": "lao4",
+"py": "lào",
+"char": "酪",
+"how": "only"
+},
+{
+"key": "le4",
+"py": "lè",
+"char": "叻",
+"how": "only"
+},
+{
+"key": "le5",
+"py": "le",
+"char": "了",
+"how": "main"
+},
+{
+"key": "lei2",
+"py": "léi",
+"char": "雷",
+"how": "only"
+},
+{
+"key": "lei3",
+"py": "lěi",
+"char": "垒",
+"how": "only"
+},
+{
+"key": "lei4",
+"py": "lèi",
+"char": "类",
+"how": "only"
+},
+{
+"key": "leng2",
+"py": "léng",
+"char": "棱",
+"how": "main"
+},
+{
+"key": "leng3",
+"py": "lěng",
+"char": "冷",
+"how": "only"
+},
+{
+"key": "leng4",
+"py": "lèng",
+"char": "愣",
+"how": "only"
+},
+{
+"key": "li2",
+"py": "lí",
+"char": "黎",
+"how": "only"
+},
+{
+"key": "li3",
+"py": "lǐ",
+"char": "理",
+"how": "only"
+},
+{
+"key": "li4",
+"py": "lì",
+"char": "力",
+"how": "only"
+},
+{
+"key": "li5",
+"py": "li",
+"char": "璃",
+"how": "main"
+},
+{
+"key": "lia3",
+"py": "liǎ",
+"char": "俩",
+"how": "main"
+},
+{
+"key": "lian2",
+"py": "lián",
+"char": "联",
+"how": "only"
+},
+{
+"key": "lian3",
+"py": "liǎn",
+"char": "脸",
+"how": "only"
+},
+{
+"key": "lian4",
+"py": "liàn",
+"char": "链",
+"how": "only"
+},
+{
+"key": "liang2",
+"py": "liáng",
+"char": "良",
+"how": "only"
+},
+{
+"key": "liang3",
+"py": "liǎng",
+"char": "两",
+"how": "only"
+},
+{
+"key": "liang4",
+"py": "liàng",
+"char": "亮",
+"how": "only"
+},
+{
+"key": "liao2",
+"py": "liáo",
+"char": "疗",
+"how": "only"
+},
+{
+"key": "liao3",
+"py": "liǎo",
+"char": "蓼",
+"how": "main"
+},
+{
+"key": "liao4",
+"py": "liào",
+"char": "料",
+"how": "only"
+},
+{
+"key": "lie1",
+"py": "liē",
+"char": "咧",
+"how": "main"
+},
+{
+"key": "lie4",
+"py": "liè",
+"char": "列",
+"how": "only"
+},
+{
+"key": "lin2",
+"py": "lín",
+"char": "林",
+"how": "only"
+},
+{
+"key": "lin3",
+"py": "lǐn",
+"char": "凛",
+"how": "only"
+},
+{
+"key": "lin4",
+"py": "lìn",
+"char": "吝",
+"how": "only"
+},
+{
+"key": "ling2",
+"py": "líng",
+"char": "灵",
+"how": "only"
+},
+{
+"key": "ling3",
+"py": "lǐng",
+"char": "领",
+"how": "only"
+},
+{
+"key": "ling4",
+"py": "lìng",
+"char": "另",
+"how": "only"
+},
+{
+"key": "liu1",
+"py": "liū",
+"char": "溜",
+"how": "main"
+},
+{
+"key": "liu2",
+"py": "liú",
+"char": "流",
+"how": "only"
+},
+{
+"key": "liu3",
+"py": "liǔ",
+"char": "柳",
+"how": "only"
+},
+{
+"key": "liu4",
+"py": "liù",
+"char": "鹨",
+"how": "only"
+},
+{
+"key": "long2",
+"py": "lóng",
+"char": "龙",
+"how": "only"
+},
+{
+"key": "long3",
+"py": "lǒng",
+"char": "拢",
+"how": "only"
+},
+{
+"key": "lou1",
+"py": "lōu",
+"char": "䁖",
+"how": "only"
+},
+{
+"key": "lou2",
+"py": "lóu",
+"char": "楼",
+"how": "only"
+},
+{
+"key": "lou3",
+"py": "lǒu",
+"char": "篓",
+"how": "only"
+},
+{
+"key": "lou4",
+"py": "lòu",
+"char": "漏",
+"how": "only"
+},
+{
+"key": "lou5",
+"py": "lou",
+"char": "搂",
+"how": "main"
+},
+{
+"key": "lu1",
+"py": "lū",
+"char": "噜",
+"how": "only"
+},
+{
+"key": "lu2",
+"py": "lú",
+"char": "炉",
+"how": "only"
+},
+{
+"key": "lu3",
+"py": "lǔ",
+"char": "鲁",
+"how": "only"
+},
+{
+"key": "lu4",
+"py": "lù",
+"char": "路",
+"how": "only"
+},
+{
+"key": "lv2",
+"py": "lǘ",
+"char": "驴",
+"how": "only"
+},
+{
+"key": "lv3",
+"py": "lǚ",
+"char": "旅",
+"how": "only"
+},
+{
+"key": "lv4",
+"py": "lǜ",
+"char": "律",
+"how": "only"
+},
+{
+"key": "lve4",
+"py": "lüè",
+"char": "略",
+"how": "only"
+},
+{
+"key": "luan2",
+"py": "luán",
+"char": "滦",
+"how": "only"
+},
+{
+"key": "luan3",
+"py": "luǎn",
+"char": "卵",
+"how": "only"
+},
+{
+"key": "luan4",
+"py": "luàn",
+"char": "乱",
+"how": "only"
+},
+{
+"key": "lun2",
+"py": "lún",
+"char": "轮",
+"how": "only"
+},
+{
+"key": "lun4",
+"py": "lùn",
+"char": "论",
+"how": "main"
+},
+{
+"key": "luo1",
+"py": "luō",
+"char": "啰",
+"how": "main"
+},
+{
+"key": "luo2",
+"py": "luó",
+"char": "罗",
+"how": "only"
+},
+{
+"key": "luo3",
+"py": "luǒ",
+"char": "裸",
+"how": "only"
+},
+{
+"key": "luo4",
+"py": "luò",
+"char": "洛",
+"how": "only"
+},
+{
+"key": "luo5",
+"py": "luo",
+"char": "㑩",
+"how": "main"
+},
+{
+"key": "ma1",
+"py": "mā",
+"char": "妈",
+"how": "only"
+},
+{
+"key": "ma2",
+"py": "má",
+"char": "麻",
+"how": "only"
+},
+{
+"key": "ma3",
+"py": "mǎ",
+"char": "马",
+"how": "only"
+},
+{
+"key": "ma4",
+"py": "mà",
+"char": "骂",
+"how": "only"
+},
+{
+"key": "ma5",
+"py": "ma",
+"char": "吗",
+"how": "main"
+},
+{
+"key": "mai2",
+"py": "mái",
+"char": "霾",
+"how": "only"
+},
+{
+"key": "mai3",
+"py": "mǎi",
+"char": "买",
+"how": "only"
+},
+{
+"key": "mai4",
+"py": "mài",
+"char": "卖",
+"how": "only"
+},
+{
+"key": "man2",
+"py": "mán",
+"char": "蛮",
+"how": "only"
+},
+{
+"key": "man3",
+"py": "mǎn",
+"char": "满",
+"how": "only"
+},
+{
+"key": "man4",
+"py": "màn",
+"char": "曼",
+"how": "only"
+},
+{
+"key": "mang2",
+"py": "máng",
+"char": "盲",
+"how": "only"
+},
+{
+"key": "mang3",
+"py": "mǎng",
+"char": "莽",
+"how": "only"
+},
+{
+"key": "mao1",
+"py": "māo",
+"char": "猫",
+"how": "main"
+},
+{
+"key": "mao2",
+"py": "máo",
+"char": "毛",
+"how": "only"
+},
+{
+"key": "mao3",
+"py": "mǎo",
+"char": "卯",
+"how": "only"
+},
+{
+"key": "mao4",
+"py": "mào",
+"char": "帽",
+"how": "only"
+},
+{
+"key": "me5",
+"py": "me",
+"char": "么",
+"how": "main"
+},
+{
+"key": "mei2",
+"py": "méi",
+"char": "鹛",
+"how": "only"
+},
+{
+"key": "mei3",
+"py": "měi",
+"char": "美",
+"how": "only"
+},
+{
+"key": "mei4",
+"py": "mèi",
+"char": "妹",
+"how": "only"
+},
+{
+"key": "men2",
+"py": "mén",
+"char": "门",
+"how": "only"
+},
+{
+"key": "men4",
+"py": "mèn",
+"char": "懑",
+"how": "only"
+},
+{
+"key": "men5",
+"py": "men",
+"char": "们",
+"how": "only"
+},
+{
+"key": "meng2",
+"py": "méng",
+"char": "盟",
+"how": "only"
+},
+{
+"key": "meng3",
+"py": "měng",
+"char": "猛",
+"how": "only"
+},
+{
+"key": "meng4",
+"py": "mèng",
+"char": "梦",
+"how": "only"
+},
+{
+"key": "mi1",
+"py": "mī",
+"char": "咪",
+"how": "only"
+},
+{
+"key": "mi2",
+"py": "mí",
+"char": "迷",
+"how": "only"
+},
+{
+"key": "mi3",
+"py": "mǐ",
+"char": "米",
+"how": "only"
+},
+{
+"key": "mi4",
+"py": "mì",
+"char": "密",
+"how": "only"
+},
+{
+"key": "mian2",
+"py": "mián",
+"char": "棉",
+"how": "only"
+},
+{
+"key": "mian3",
+"py": "miǎn",
+"char": "冕",
+"how": "only"
+},
+{
+"key": "mian4",
+"py": "miàn",
+"char": "面",
+"how": "only"
+},
+{
+"key": "miao2",
+"py": "miáo",
+"char": "苗",
+"how": "only"
+},
+{
+"key": "miao3",
+"py": "miǎo",
+"char": "秒",
+"how": "only"
+},
+{
+"key": "miao4",
+"py": "miào",
+"char": "妙",
+"how": "only"
+},
+{
+"key": "mie4",
+"py": "miè",
+"char": "灭",
+"how": "only"
+},
+{
+"key": "min2",
+"py": "mín",
+"char": "民",
+"how": "only"
+},
+{
+"key": "min3",
+"py": "mǐn",
+"char": "敏",
+"how": "only"
+},
+{
+"key": "ming2",
+"py": "míng",
+"char": "明",
+"how": "only"
+},
+{
+"key": "ming4",
+"py": "mìng",
+"char": "命",
+"how": "only"
+},
+{
+"key": "miu4",
+"py": "miù",
+"char": "谬",
+"how": "only"
+},
+{
+"key": "mo1",
+"py": "mō",
+"char": "摸",
+"how": "main"
+},
+{
+"key": "mo2",
+"py": "mó",
+"char": "魔",
+"how": "only"
+},
+{
+"key": "mo3",
+"py": "mǒ",
+"char": "抹",
+"how": "main"
+},
+{
+"key": "mo4",
+"py": "mò",
+"char": "莫",
+"how": "only"
+},
+{
+"key": "mou2",
+"py": "móu",
+"char": "谋",
+"how": "only"
+},
+{
+"key": "mou3",
+"py": "mǒu",
+"char": "某",
+"how": "only"
+},
+{
+"key": "mu2",
+"py": "mú",
+"char": "毪",
+"how": "only"
+},
+{
+"key": "mu3",
+"py": "mǔ",
+"char": "母",
+"how": "only"
+},
+{
+"key": "mu4",
+"py": "mù",
+"char": "木",
+"how": "only"
+},
+{
+"key": "na2",
+"py": "ná",
+"char": "拿",
+"how": "only"
+},
+{
+"key": "na3",
+"py": "nǎ",
+"char": "哪",
+"how": "main"
+},
+{
+"key": "na4",
+"py": "nà",
+"char": "纳",
+"how": "only"
+},
+{
+"key": "nai3",
+"py": "nǎi",
+"char": "奶",
+"how": "only"
+},
+{
+"key": "nai4",
+"py": "nài",
+"char": "耐",
+"how": "only"
+},
+{
+"key": "nan2",
+"py": "nán",
+"char": "男",
+"how": "only"
+},
+{
+"key": "nang1",
+"py": "nāng",
+"char": "囔",
+"how": "only"
+},
+{
+"key": "nang2",
+"py": "náng",
+"char": "囊",
+"how": "main"
+},
+{
+"key": "nao2",
+"py": "náo",
+"char": "挠",
+"how": "only"
+},
+{
+"key": "nao3",
+"py": "nǎo",
+"char": "脑",
+"how": "only"
+},
+{
+"key": "nao4",
+"py": "nào",
+"char": "闹",
+"how": "only"
+},
+{
+"key": "ne4",
+"py": "nè",
+"char": "讷",
+"how": "only"
+},
+{
+"key": "nei3",
+"py": "něi",
+"char": "馁",
+"how": "only"
+},
+{
+"key": "nei4",
+"py": "nèi",
+"char": "内",
+"how": "only"
+},
+{
+"key": "nen4",
+"py": "nèn",
+"char": "嫩",
+"how": "only"
+},
+{
+"key": "neng2",
+"py": "néng",
+"char": "能",
+"how": "only"
+},
+{
+"key": "ni1",
+"py": "nī",
+"char": "妮",
+"how": "only"
+},
+{
+"key": "ni2",
+"py": "ní",
+"char": "尼",
+"how": "only"
+},
+{
+"key": "ni3",
+"py": "nǐ",
+"char": "拟",
+"how": "only"
+},
+{
+"key": "ni4",
+"py": "nì",
+"char": "逆",
+"how": "only"
+},
+{
+"key": "nian1",
+"py": "niān",
+"char": "蔫",
+"how": "only"
+},
+{
+"key": "nian2",
+"py": "nián",
+"char": "年",
+"how": "only"
+},
+{
+"key": "nian3",
+"py": "niǎn",
+"char": "碾",
+"how": "only"
+},
+{
+"key": "nian4",
+"py": "niàn",
+"char": "念",
+"how": "only"
+},
+{
+"key": "niang2",
+"py": "niáng",
+"char": "娘",
+"how": "only"
+},
+{
+"key": "niang4",
+"py": "niàng",
+"char": "酿",
+"how": "only"
+},
+{
+"key": "niao3",
+"py": "niǎo",
+"char": "袅",
+"how": "only"
+},
+{
+"key": "niao4",
+"py": "niào",
+"char": "脲",
+"how": "only"
+},
+{
+"key": "nie1",
+"py": "niē",
+"char": "捏",
+"how": "only"
+},
+{
+"key": "nie4",
+"py": "niè",
+"char": "涅",
+"how": "only"
+},
+{
+"key": "ning2",
+"py": "níng",
+"char": "凝",
+"how": "only"
+},
+{
+"key": "ning3",
+"py": "nǐng",
+"char": "拧",
+"how": "main"
+},
+{
+"key": "ning4",
+"py": "nìng",
+"char": "佞",
+"how": "only"
+},
+{
+"key": "niu2",
+"py": "niú",
+"char": "牛",
+"how": "only"
+},
+{
+"key": "niu3",
+"py": "niǔ",
+"char": "纽",
+"how": "only"
+},
+{
+"key": "nong2",
+"py": "nóng",
+"char": "农",
+"how": "only"
+},
+{
+"key": "nong4",
+"py": "nòng",
+"char": "弄",
+"how": "main"
+},
+{
+"key": "nu2",
+"py": "nú",
+"char": "奴",
+"how": "only"
+},
+{
+"key": "nu3",
+"py": "nǔ",
+"char": "努",
+"how": "only"
+},
+{
+"key": "nu4",
+"py": "nù",
+"char": "怒",
+"how": "only"
+},
+{
+"key": "nv3",
+"py": "nǚ",
+"char": "女",
+"how": "main"
+},
+{
+"key": "nve4",
+"py": "nüè",
+"char": "虐",
+"how": "only"
+},
+{
+"key": "nuan3",
+"py": "nuǎn",
+"char": "暖",
+"how": "only"
+},
+{
+"key": "nuo2",
+"py": "nuó",
+"char": "挪",
+"how": "only"
+},
+{
+"key": "nuo4",
+"py": "nuò",
+"char": "诺",
+"how": "only"
+},
+{
+"key": "ou1",
+"py": "ōu",
+"char": "欧",
+"how": "only"
+},
+{
+"key": "ou3",
+"py": "ǒu",
+"char": "偶",
+"how": "only"
+},
+{
+"key": "pa1",
+"py": "pā",
+"char": "啪",
+"how": "only"
+},
+{
+"key": "pa2",
+"py": "pá",
+"char": "爬",
+"how": "only"
+},
+{
+"key": "pa4",
+"py": "pà",
+"char": "帕",
+"how": "only"
+},
+{
+"key": "pai1",
+"py": "pāi",
+"char": "拍",
+"how": "only"
+},
+{
+"key": "pai2",
+"py": "pái",
+"char": "排",
+"how": "only"
+},
+{
+"key": "pai4",
+"py": "pài",
+"char": "哌",
+"how": "only"
+},
+{
+"key": "pan1",
+"py": "pān",
+"char": "攀",
+"how": "only"
+},
+{
+"key": "pan2",
+"py": "pán",
+"char": "盘",
+"how": "only"
+},
+{
+"key": "pan4",
+"py": "pàn",
+"char": "判",
+"how": "only"
+},
+{
+"key": "pang1",
+"py": "pāng",
+"char": "滂",
+"how": "only"
+},
+{
+"key": "pang2",
+"py": "páng",
+"char": "旁",
+"how": "only"
+},
+{
+"key": "pang4",
+"py": "pàng",
+"char": "胖",
+"how": "main"
+},
+{
+"key": "pao1",
+"py": "pāo",
+"char": "抛",
+"how": "only"
+},
+{
+"key": "pao2",
+"py": "páo",
+"char": "袍",
+"how": "only"
+},
+{
+"key": "pao3",
+"py": "pǎo",
+"char": "跑",
+"how": "main"
+},
+{
+"key": "pao4",
+"py": "pào",
+"char": "疱",
+"how": "only"
+},
+{
+"key": "pei1",
+"py": "pēi",
+"char": "胚",
+"how": "only"
+},
+{
+"key": "pei2",
+"py": "péi",
+"char": "培",
+"how": "only"
+},
+{
+"key": "pei4",
+"py": "pèi",
+"char": "配",
+"how": "only"
+},
+{
+"key": "pen1",
+"py": "pēn",
+"char": "喷",
+"how": "main"
+},
+{
+"key": "pen2",
+"py": "pén",
+"char": "盆",
+"how": "only"
+},
+{
+"key": "peng1",
+"py": "pēng",
+"char": "烹",
+"how": "only"
+},
+{
+"key": "peng2",
+"py": "péng",
+"char": "蓬",
+"how": "only"
+},
+{
+"key": "peng3",
+"py": "pěng",
+"char": "捧",
+"how": "only"
+},
+{
+"key": "peng4",
+"py": "pèng",
+"char": "碰",
+"how": "only"
+},
+{
+"key": "pi1",
+"py": "pī",
+"char": "批",
+"how": "only"
+},
+{
+"key": "pi2",
+"py": "pí",
+"char": "皮",
+"how": "only"
+},
+{
+"key": "pi3",
+"py": "pǐ",
+"char": "匹",
+"how": "only"
+},
+{
+"key": "pi4",
+"py": "pì",
+"char": "屁",
+"how": "only"
+},
+{
+"key": "pian1",
+"py": "piān",
+"char": "偏",
+"how": "only"
+},
+{
+"key": "pian2",
+"py": "pián",
+"char": "骈",
+"how": "only"
+},
+{
+"key": "pian4",
+"py": "piàn",
+"char": "骗",
+"how": "only"
+},
+{
+"key": "piao1",
+"py": "piāo",
+"char": "飘",
+"how": "only"
+},
+{
+"key": "piao2",
+"py": "piáo",
+"char": "瓢",
+"how": "only"
+},
+{
+"key": "piao3",
+"py": "piǎo",
+"char": "殍",
+"how": "only"
+},
+{
+"key": "piao4",
+"py": "piào",
+"char": "票",
+"how": "only"
+},
+{
+"key": "pie1",
+"py": "piē",
+"char": "瞥",
+"how": "only"
+},
+{
+"key": "pie3",
+"py": "piě",
+"char": "苤",
+"how": "only"
+},
+{
+"key": "pin1",
+"py": "pīn",
+"char": "拼",
+"how": "only"
+},
+{
+"key": "pin2",
+"py": "pín",
+"char": "贫",
+"how": "only"
+},
+{
+"key": "pin3",
+"py": "pǐn",
+"char": "品",
+"how": "only"
+},
+{
+"key": "pin4",
+"py": "pìn",
+"char": "聘",
+"how": "only"
+},
+{
+"key": "ping1",
+"py": "pīng",
+"char": "乒",
+"how": "only"
+},
+{
+"key": "ping2",
+"py": "píng",
+"char": "平",
+"how": "only"
+},
+{
+"key": "po1",
+"py": "pō",
+"char": "坡",
+"how": "only"
+},
+{
+"key": "po2",
+"py": "pó",
+"char": "婆",
+"how": "only"
+},
+{
+"key": "po4",
+"py": "pò",
+"char": "破",
+"how": "only"
+},
+{
+"key": "pou1",
+"py": "pōu",
+"char": "剖",
+"how": "only"
+},
+{
+"key": "pu1",
+"py": "pū",
+"char": "扑",
+"how": "only"
+},
+{
+"key": "pu2",
+"py": "pú",
+"char": "葡",
+"how": "only"
+},
+{
+"key": "pu3",
+"py": "pǔ",
+"char": "普",
+"how": "only"
+},
+{
+"key": "pu4",
+"py": "pù",
+"char": "瀑",
+"how": "main"
+},
+{
+"key": "qi1",
+"py": "qī",
+"char": "期",
+"how": "only"
+},
+{
+"key": "qi2",
+"py": "qí",
+"char": "其",
+"how": "only"
+},
+{
+"key": "qi3",
+"py": "qǐ",
+"char": "起",
+"how": "only"
+},
+{
+"key": "qi4",
+"py": "qì",
+"char": "气",
+"how": "only"
+},
+{
+"key": "qia1",
+"py": "qiā",
+"char": "掐",
+"how": "only"
+},
+{
+"key": "qia4",
+"py": "qià",
+"char": "恰",
+"how": "only"
+},
+{
+"key": "qian1",
+"py": "qiān",
+"char": "千",
+"how": "only"
+},
+{
+"key": "qian2",
+"py": "qián",
+"char": "前",
+"how": "only"
+},
+{
+"key": "qian3",
+"py": "qiǎn",
+"char": "遣",
+"how": "only"
+},
+{
+"key": "qian4",
+"py": "qiàn",
+"char": "欠",
+"how": "only"
+},
+{
+"key": "qiang1",
+"py": "qiāng",
+"char": "枪",
+"how": "only"
+},
+{
+"key": "qiang2",
+"py": "qiáng",
+"char": "墙",
+"how": "only"
+},
+{
+"key": "qiang3",
+"py": "qiǎng",
+"char": "羟",
+"how": "only"
+},
+{
+"key": "qiao1",
+"py": "qiāo",
+"char": "敲",
+"how": "only"
+},
+{
+"key": "qiao2",
+"py": "qiáo",
+"char": "桥",
+"how": "only"
+},
+{
+"key": "qiao3",
+"py": "qiǎo",
+"char": "巧",
+"how": "only"
+},
+{
+"key": "qiao4",
+"py": "qiào",
+"char": "窍",
+"how": "only"
+},
+{
+"key": "qie2",
+"py": "qié",
+"char": "茄",
+"how": "main"
+},
+{
+"key": "qie3",
+"py": "qiě",
+"char": "且",
+"how": "only"
+},
+{
+"key": "qie4",
+"py": "qiè",
+"char": "窃",
+"how": "only"
+},
+{
+"key": "qin1",
+"py": "qīn",
+"char": "侵",
+"how": "only"
+},
+{
+"key": "qin2",
+"py": "qín",
+"char": "琴",
+"how": "only"
+},
+{
+"key": "qin3",
+"py": "qǐn",
+"char": "寝",
+"how": "only"
+},
+{
+"key": "qin4",
+"py": "qìn",
+"char": "沁",
+"how": "only"
+},
+{
+"key": "qing1",
+"py": "qīng",
+"char": "清",
+"how": "only"
+},
+{
+"key": "qing2",
+"py": "qíng",
+"char": "情",
+"how": "only"
+},
+{
+"key": "qing3",
+"py": "qǐng",
+"char": "请",
+"how": "only"
+},
+{
+"key": "qing4",
+"py": "qìng",
+"char": "庆",
+"how": "only"
+},
+{
+"key": "qiong2",
+"py": "qióng",
+"char": "穷",
+"how": "only"
+},
+{
+"key": "qiu1",
+"py": "qiū",
+"char": "秋",
+"how": "only"
+},
+{
+"key": "qiu2",
+"py": "qiú",
+"char": "球",
+"how": "only"
+},
+{
+"key": "qiu3",
+"py": "qiǔ",
+"char": "糗",
+"how": "only"
+},
+{
+"key": "qu1",
+"py": "qū",
+"char": "区",
+"how": "only"
+},
+{
+"key": "qu2",
+"py": "qú",
+"char": "鸲",
+"how": "only"
+},
+{
+"key": "qu3",
+"py": "qǔ",
+"char": "取",
+"how": "only"
+},
+{
+"key": "qu4",
+"py": "qù",
+"char": "去",
+"how": "only"
+},
+{
+"key": "quan1",
+"py": "quān",
+"char": "悛",
+"how": "only"
+},
+{
+"key": "quan2",
+"py": "quán",
+"char": "全",
+"how": "only"
+},
+{
+"key": "quan3",
+"py": "quǎn",
+"char": "犬",
+"how": "only"
+},
+{
+"key": "quan4",
+"py": "quàn",
+"char": "券",
+"how": "only"
+},
+{
+"key": "que1",
+"py": "quē",
+"char": "缺",
+"how": "only"
+},
+{
+"key": "que2",
+"py": "qué",
+"char": "瘸",
+"how": "only"
+},
+{
+"key": "que4",
+"py": "què",
+"char": "确",
+"how": "only"
+},
+{
+"key": "qun2",
+"py": "qún",
+"char": "群",
+"how": "only"
+},
+{
+"key": "r5",
+"py": "r",
+"char": "儿",
+"how": "main"
+},
+{
+"key": "ran2",
+"py": "rán",
+"char": "然",
+"how": "only"
+},
+{
+"key": "ran3",
+"py": "rǎn",
+"char": "染",
+"how": "only"
+},
+{
+"key": "rang2",
+"py": "ráng",
+"char": "瓤",
+"how": "only"
+},
+{
+"key": "rang3",
+"py": "rǎng",
+"char": "攘",
+"how": "only"
+},
+{
+"key": "rang4",
+"py": "ràng",
+"char": "让",
+"how": "only"
+},
+{
+"key": "rao2",
+"py": "ráo",
+"char": "饶",
+"how": "only"
+},
+{
+"key": "rao3",
+"py": "rǎo",
+"char": "扰",
+"how": "only"
+},
+{
+"key": "rao4",
+"py": "rào",
+"char": "绕",
+"how": "only"
+},
+{
+"key": "re3",
+"py": "rě",
+"char": "惹",
+"how": "only"
+},
+{
+"key": "re4",
+"py": "rè",
+"char": "热",
+"how": "only"
+},
+{
+"key": "ren2",
+"py": "rén",
+"char": "人",
+"how": "only"
+},
+{
+"key": "ren3",
+"py": "rěn",
+"char": "忍",
+"how": "only"
+},
+{
+"key": "ren4",
+"py": "rèn",
+"char": "任",
+"how": "only"
+},
+{
+"key": "reng1",
+"py": "rēng",
+"char": "扔",
+"how": "only"
+},
+{
+"key": "ri4",
+"py": "rì",
+"char": "日",
+"how": "only"
+},
+{
+"key": "rong2",
+"py": "róng",
+"char": "容",
+"how": "only"
+},
+{
+"key": "rong3",
+"py": "rǒng",
+"char": "冗",
+"how": "only"
+},
+{
+"key": "rou2",
+"py": "róu",
+"char": "柔",
+"how": "only"
+},
+{
+"key": "rou4",
+"py": "ròu",
+"char": "肉",
+"how": "only"
+},
+{
+"key": "ru2",
+"py": "rú",
+"char": "如",
+"how": "only"
+},
+{
+"key": "ru3",
+"py": "rǔ",
+"char": "乳",
+"how": "only"
+},
+{
+"key": "ru4",
+"py": "rù",
+"char": "入",
+"how": "only"
+},
+{
+"key": "ruan3",
+"py": "ruǎn",
+"char": "软",
+"how": "only"
+},
+{
+"key": "rui3",
+"py": "ruǐ",
+"char": "蕊",
+"how": "only"
+},
+{
+"key": "rui4",
+"py": "ruì",
+"char": "瑞",
+"how": "only"
+},
+{
+"key": "run4",
+"py": "rùn",
+"char": "润",
+"how": "only"
+},
+{
+"key": "ruo4",
+"py": "ruò",
+"char": "弱",
+"how": "only"
+},
+{
+"key": "sa1",
+"py": "sā",
+"char": "撒",
+"how": "main"
+},
+{
+"key": "sa3",
+"py": "sǎ",
+"char": "洒",
+"how": "only"
+},
+{
+"key": "sa4",
+"py": "sà",
+"char": "萨",
+"how": "only"
+},
+{
+"key": "sai1",
+"py": "sāi",
+"char": "腮",
+"how": "only"
+},
+{
+"key": "sai4",
+"py": "sài",
+"char": "赛",
+"how": "only"
+},
+{
+"key": "san1",
+"py": "sān",
+"char": "三",
+"how": "only"
+},
+{
+"key": "san3",
+"py": "sǎn",
+"char": "伞",
+"how": "only"
+},
+{
+"key": "san4",
+"py": "sàn",
+"char": "散",
+"how": "main"
+},
+{
+"key": "sang1",
+"py": "sāng",
+"char": "桑",
+"how": "only"
+},
+{
+"key": "sang3",
+"py": "sǎng",
+"char": "嗓",
+"how": "only"
+},
+{
+"key": "sang4",
+"py": "sàng",
+"char": "丧",
+"how": "main"
+},
+{
+"key": "sao1",
+"py": "sāo",
+"char": "骚",
+"how": "only"
+},
+{
+"key": "sao3",
+"py": "sǎo",
+"char": "嫂",
+"how": "only"
+},
+{
+"key": "sao4",
+"py": "sào",
+"char": "瘙",
+"how": "only"
+},
+{
+"key": "se4",
+"py": "sè",
+"char": "瑟",
+"how": "only"
+},
+{
+"key": "sen1",
+"py": "sēn",
+"char": "森",
+"how": "only"
+},
+{
+"key": "seng1",
+"py": "sēng",
+"char": "僧",
+"how": "only"
+},
+{
+"key": "sha1",
+"py": "shā",
+"char": "杀",
+"how": "only"
+},
+{
+"key": "sha3",
+"py": "shǎ",
+"char": "傻",
+"how": "only"
+},
+{
+"key": "sha4",
+"py": "shà",
+"char": "霎",
+"how": "only"
+},
+{
+"key": "shai1",
+"py": "shāi",
+"char": "筛",
+"how": "only"
+},
+{
+"key": "shai4",
+"py": "shài",
+"char": "晒",
+"how": "only"
+},
+{
+"key": "shan1",
+"py": "shān",
+"char": "山",
+"how": "only"
+},
+{
+"key": "shan3",
+"py": "shǎn",
+"char": "闪",
+"how": "only"
+},
+{
+"key": "shan4",
+"py": "shàn",
+"char": "善",
+"how": "only"
+},
+{
+"key": "shang1",
+"py": "shāng",
+"char": "商",
+"how": "only"
+},
+{
+"key": "shang3",
+"py": "shǎng",
+"char": "赏",
+"how": "only"
+},
+{
+"key": "shang4",
+"py": "shàng",
+"char": "尚",
+"how": "only"
+},
+{
+"key": "shao1",
+"py": "shāo",
+"char": "烧",
+"how": "only"
+},
+{
+"key": "shao2",
+"py": "sháo",
+"char": "勺",
+"how": "only"
+},
+{
+"key": "shao3",
+"py": "shǎo",
+"char": "少",
+"how": "main"
+},
+{
+"key": "shao4",
+"py": "shào",
+"char": "哨",
+"how": "only"
+},
+{
+"key": "she1",
+"py": "shē",
+"char": "奢",
+"how": "only"
+},
+{
+"key": "she2",
+"py": "shé",
+"char": "蛇",
+"how": "main"
+},
+{
+"key": "she4",
+"py": "shè",
+"char": "射",
+"how": "only"
+},
+{
+"key": "shei2",
+"py": "shéi",
+"char": "谁",
+"how": "only"
+},
+{
+"key": "shen1",
+"py": "shēn",
+"char": "身",
+"how": "only"
+},
+{
+"key": "shen2",
+"py": "shén",
+"char": "神",
+"how": "only"
+},
+{
+"key": "shen3",
+"py": "shěn",
+"char": "审",
+"how": "only"
+},
+{
+"key": "shen4",
+"py": "shèn",
+"char": "渗",
+"how": "only"
+},
+{
+"key": "sheng1",
+"py": "shēng",
+"char": "生",
+"how": "only"
+},
+{
+"key": "sheng2",
+"py": "shéng",
+"char": "绳",
+"how": "only"
+},
+{
+"key": "sheng3",
+"py": "shěng",
+"char": "省",
+"how": "main"
+},
+{
+"key": "sheng4",
+"py": "shèng",
+"char": "胜",
+"how": "only"
+},
+{
+"key": "shi1",
+"py": "shī",
+"char": "失",
+"how": "only"
+},
+{
+"key": "shi2",
+"py": "shí",
+"char": "时",
+"how": "only"
+},
+{
+"key": "shi3",
+"py": "shǐ",
+"char": "史",
+"how": "only"
+},
+{
+"key": "shi4",
+"py": "shì",
+"char": "市",
+"how": "only"
+},
+{
+"key": "shou1",
+"py": "shōu",
+"char": "收",
+"how": "only"
+},
+{
+"key": "shou3",
+"py": "shǒu",
+"char": "手",
+"how": "only"
+},
+{
+"key": "shou4",
+"py": "shòu",
+"char": "受",
+"how": "only"
+},
+{
+"key": "shu1",
+"py": "shū",
+"char": "书",
+"how": "only"
+},
+{
+"key": "shu2",
+"py": "shú",
+"char": "熟",
+"how": "only"
+},
+{
+"key": "shu3",
+"py": "shǔ",
+"char": "鼠",
+"how": "only"
+},
+{
+"key": "shu4",
+"py": "shù",
+"char": "树",
+"how": "only"
+},
+{
+"key": "shua1",
+"py": "shuā",
+"char": "刷",
+"how": "main"
+},
+{
+"key": "shua3",
+"py": "shuǎ",
+"char": "耍",
+"how": "only"
+},
+{
+"key": "shuai1",
+"py": "shuāi",
+"char": "摔",
+"how": "only"
+},
+{
+"key": "shuai3",
+"py": "shuǎi",
+"char": "甩",
+"how": "only"
+},
+{
+"key": "shuai4",
+"py": "shuài",
+"char": "帅",
+"how": "only"
+},
+{
+"key": "shuan1",
+"py": "shuān",
+"char": "栓",
+"how": "only"
+},
+{
+"key": "shuan4",
+"py": "shuàn",
+"char": "涮",
+"how": "only"
+},
+{
+"key": "shuang1",
+"py": "shuāng",
+"char": "双",
+"how": "only"
+},
+{
+"key": "shuang3",
+"py": "shuǎng",
+"char": "爽",
+"how": "only"
+},
+{
+"key": "shui3",
+"py": "shuǐ",
+"char": "水",
+"how": "only"
+},
+{
+"key": "shui4",
+"py": "shuì",
+"char": "税",
+"how": "only"
+},
+{
+"key": "shun4",
+"py": "shùn",
+"char": "顺",
+"how": "only"
+},
+{
+"key": "shuo1",
+"py": "shuō",
+"char": "说",
+"how": "main"
+},
+{
+"key": "shuo4",
+"py": "shuò",
+"char": "硕",
+"how": "only"
+},
+{
+"key": "si1",
+"py": "sī",
+"char": "斯",
+"how": "only"
+},
+{
+"key": "si3",
+"py": "sǐ",
+"char": "死",
+"how": "only"
+},
+{
+"key": "si4",
+"py": "sì",
+"char": "四",
+"how": "only"
+},
+{
+"key": "song1",
+"py": "sōng",
+"char": "松",
+"how": "only"
+},
+{
+"key": "song3",
+"py": "sǒng",
+"char": "耸",
+"how": "only"
+},
+{
+"key": "song4",
+"py": "sòng",
+"char": "送",
+"how": "only"
+},
+{
+"key": "sou1",
+"py": "sōu",
+"char": "搜",
+"how": "only"
+},
+{
+"key": "sou3",
+"py": "sǒu",
+"char": "薮",
+"how": "only"
+},
+{
+"key": "su1",
+"py": "sū",
+"char": "苏",
+"how": "only"
+},
+{
+"key": "su2",
+"py": "sú",
+"char": "俗",
+"how": "only"
+},
+{
+"key": "su4",
+"py": "sù",
+"char": "素",
+"how": "only"
+},
+{
+"key": "suan1",
+"py": "suān",
+"char": "酸",
+"how": "only"
+},
+{
+"key": "suan4",
+"py": "suàn",
+"char": "算",
+"how": "only"
+},
+{
+"key": "sui1",
+"py": "suī",
+"char": "虽",
+"how": "only"
+},
+{
+"key": "sui2",
+"py": "suí",
+"char": "随",
+"how": "only"
+},
+{
+"key": "sui3",
+"py": "suǐ",
+"char": "髓",
+"how": "only"
+},
+{
+"key": "sui4",
+"py": "suì",
+"char": "碎",
+"how": "only"
+},
+{
+"key": "sun1",
+"py": "sūn",
+"char": "孙",
+"how": "only"
+},
+{
+"key": "sun3",
+"py": "sǔn",
+"char": "损",
+"how": "only"
+},
+{
+"key": "suo1",
+"py": "suō",
+"char": "缩",
+"how": "only"
+},
+{
+"key": "suo3",
+"py": "suǒ",
+"char": "所",
+"how": "only"
+},
+{
+"key": "ta1",
+"py": "tā",
+"char": "他",
+"how": "only"
+},
+{
+"key": "ta3",
+"py": "tǎ",
+"char": "塔",
+"how": "only"
+},
+{
+"key": "ta4",
+"py": "tà",
+"char": "榻",
+"how": "only"
+},
+{
+"key": "tai1",
+"py": "tāi",
+"char": "胎",
+"how": "only"
+},
+{
+"key": "tai2",
+"py": "tái",
+"char": "抬",
+"how": "only"
+},
+{
+"key": "tai4",
+"py": "tài",
+"char": "太",
+"how": "only"
+},
+{
+"key": "tan1",
+"py": "tān",
+"char": "摊",
+"how": "only"
+},
+{
+"key": "tan2",
+"py": "tán",
+"char": "谈",
+"how": "only"
+},
+{
+"key": "tan3",
+"py": "tǎn",
+"char": "坦",
+"how": "only"
+},
+{
+"key": "tan4",
+"py": "tàn",
+"char": "探",
+"how": "only"
+},
+{
+"key": "tang1",
+"py": "tāng",
+"char": "蹚",
+"how": "only"
+},
+{
+"key": "tang2",
+"py": "táng",
+"char": "糖",
+"how": "only"
+},
+{
+"key": "tang3",
+"py": "tǎng",
+"char": "躺",
+"how": "only"
+},
+{
+"key": "tang4",
+"py": "tàng",
+"char": "烫",
+"how": "only"
+},
+{
+"key": "tao1",
+"py": "tāo",
+"char": "掏",
+"how": "only"
+},
+{
+"key": "tao2",
+"py": "táo",
+"char": "桃",
+"how": "only"
+},
+{
+"key": "tao3",
+"py": "tǎo",
+"char": "讨",
+"how": "only"
+},
+{
+"key": "tao4",
+"py": "tào",
+"char": "套",
+"how": "only"
+},
+{
+"key": "te4",
+"py": "tè",
+"char": "特",
+"how": "only"
+},
+{
+"key": "teng2",
+"py": "téng",
+"char": "腾",
+"how": "only"
+},
+{
+"key": "ti1",
+"py": "tī",
+"char": "梯",
+"how": "only"
+},
+{
+"key": "ti2",
+"py": "tí",
+"char": "题",
+"how": "only"
+},
+{
+"key": "ti3",
+"py": "tǐ",
+"char": "体",
+"how": "main"
+},
+{
+"key": "ti4",
+"py": "tì",
+"char": "替",
+"how": "only"
+},
+{
+"key": "tian1",
+"py": "tiān",
+"char": "天",
+"how": "only"
+},
+{
+"key": "tian2",
+"py": "tián",
+"char": "田",
+"how": "only"
+},
+{
+"key": "tian3",
+"py": "tiǎn",
+"char": "舔",
+"how": "only"
+},
+{
+"key": "tiao1",
+"py": "tiāo",
+"char": "佻",
+"how": "only"
+},
+{
+"key": "tiao2",
+"py": "tiáo",
+"char": "条",
+"how": "only"
+},
+{
+"key": "tiao3",
+"py": "tiǎo",
+"char": "窕",
+"how": "only"
+},
+{
+"key": "tiao4",
+"py": "tiào",
+"char": "跳",
+"how": "only"
+},
+{
+"key": "tie1",
+"py": "tiē",
+"char": "贴",
+"how": "only"
+},
+{
+"key": "tie3",
+"py": "tiě",
+"char": "铁",
+"how": "only"
+},
+{
+"key": "tie4",
+"py": "tiè",
+"char": "餮",
+"how": "only"
+},
+{
+"key": "ting1",
+"py": "tīng",
+"char": "厅",
+"how": "only"
+},
+{
+"key": "ting2",
+"py": "tíng",
+"char": "停",
+"how": "only"
+},
+{
+"key": "ting3",
+"py": "tǐng",
+"char": "艇",
+"how": "only"
+},
+{
+"key": "tong1",
+"py": "tōng",
+"char": "嗵",
+"how": "only"
+},
+{
+"key": "tong2",
+"py": "tóng",
+"char": "童",
+"how": "only"
+},
+{
+"key": "tong3",
+"py": "tǒng",
+"char": "统",
+"how": "only"
+},
+{
+"key": "tong4",
+"py": "tòng",
+"char": "痛",
+"how": "only"
+},
+{
+"key": "tou1",
+"py": "tōu",
+"char": "偷",
+"how": "only"
+},
+{
+"key": "tou2",
+"py": "tóu",
+"char": "投",
+"how": "only"
+},
+{
+"key": "tou4",
+"py": "tòu",
+"char": "透",
+"how": "only"
+},
+{
+"key": "tu1",
+"py": "tū",
+"char": "突",
+"how": "only"
+},
+{
+"key": "tu2",
+"py": "tú",
+"char": "图",
+"how": "only"
+},
+{
+"key": "tu3",
+"py": "tǔ",
+"char": "土",
+"how": "only"
+},
+{
+"key": "tu4",
+"py": "tù",
+"char": "兔",
+"how": "only"
+},
+{
+"key": "tuan2",
+"py": "tuán",
+"char": "团",
+"how": "only"
+},
+{
+"key": "tui1",
+"py": "tuī",
+"char": "推",
+"how": "only"
+},
+{
+"key": "tui2",
+"py": "tuí",
+"char": "颓",
+"how": "only"
+},
+{
+"key": "tui3",
+"py": "tuǐ",
+"char": "腿",
+"how": "only"
+},
+{
+"key": "tui4",
+"py": "tuì",
+"char": "退",
+"how": "only"
+},
+{
+"key": "tun1",
+"py": "tūn",
+"char": "吞",
+"how": "only"
+},
+{
+"key": "tun2",
+"py": "tún",
+"char": "臀",
+"how": "only"
+},
+{
+"key": "tuo1",
+"py": "tuō",
+"char": "托",
+"how": "only"
+},
+{
+"key": "tuo2",
+"py": "tuó",
+"char": "陀",
+"how": "only"
+},
+{
+"key": "tuo3",
+"py": "tuǒ",
+"char": "妥",
+"how": "only"
+},
+{
+"key": "tuo4",
+"py": "tuò",
+"char": "唾",
+"how": "only"
+},
+{
+"key": "wa1",
+"py": "wā",
+"char": "挖",
+"how": "only"
+},
+{
+"key": "wa2",
+"py": "wá",
+"char": "娃",
+"how": "only"
+},
+{
+"key": "wa3",
+"py": "wǎ",
+"char": "瓦",
+"how": "only"
+},
+{
+"key": "wa4",
+"py": "wà",
+"char": "袜",
+"how": "only"
+},
+{
+"key": "wai1",
+"py": "wāi",
+"char": "歪",
+"how": "main"
+},
+{
+"key": "wai3",
+"py": "wǎi",
+"char": "崴",
+"how": "main"
+},
+{
+"key": "wai4",
+"py": "wài",
+"char": "外",
+"how": "only"
+},
+{
+"key": "wan1",
+"py": "wān",
+"char": "湾",
+"how": "only"
+},
+{
+"key": "wan2",
+"py": "wán",
+"char": "玩",
+"how": "only"
+},
+{
+"key": "wan3",
+"py": "wǎn",
+"char": "晚",
+"how": "only"
+},
+{
+"key": "wan4",
+"py": "wàn",
+"char": "腕",
+"how": "only"
+},
+{
+"key": "wang1",
+"py": "wāng",
+"char": "汪",
+"how": "only"
+},
+{
+"key": "wang2",
+"py": "wáng",
+"char": "亡",
+"how": "only"
+},
+{
+"key": "wang3",
+"py": "wǎng",
+"char": "网",
+"how": "only"
+},
+{
+"key": "wang4",
+"py": "wàng",
+"char": "望",
+"how": "only"
+},
+{
+"key": "wei1",
+"py": "wēi",
+"char": "微",
+"how": "only"
+},
+{
+"key": "wei2",
+"py": "wéi",
+"char": "维",
+"how": "only"
+},
+{
+"key": "wei3",
+"py": "wěi",
+"char": "伪",
+"how": "only"
+},
+{
+"key": "wei4",
+"py": "wèi",
+"char": "位",
+"how": "only"
+},
+{
+"key": "wen1",
+"py": "wēn",
+"char": "温",
+"how": "only"
+},
+{
+"key": "wen2",
+"py": "wén",
+"char": "文",
+"how": "only"
+},
+{
+"key": "wen3",
+"py": "wěn",
+"char": "稳",
+"how": "only"
+},
+{
+"key": "wen4",
+"py": "wèn",
+"char": "问",
+"how": "only"
+},
+{
+"key": "weng1",
+"py": "wēng",
+"char": "鹟",
+"how": "only"
+},
+{
+"key": "weng4",
+"py": "wèng",
+"char": "瓮",
+"how": "only"
+},
+{
+"key": "wo1",
+"py": "wō",
+"char": "窝",
+"how": "only"
+},
+{
+"key": "wo3",
+"py": "wǒ",
+"char": "我",
+"how": "only"
+},
+{
+"key": "wo4",
+"py": "wò",
+"char": "卧",
+"how": "only"
+},
+{
+"key": "wu1",
+"py": "wū",
+"char": "屋",
+"how": "only"
+},
+{
+"key": "wu2",
+"py": "wú",
+"char": "吴",
+"how": "only"
+},
+{
+"key": "wu3",
+"py": "wǔ",
+"char": "五",
+"how": "only"
+},
+{
+"key": "wu4",
+"py": "wù",
+"char": "物",
+"how": "only"
+},
+{
+"key": "xi1",
+"py": "xī",
+"char": "西",
+"how": "only"
+},
+{
+"key": "xi2",
+"py": "xí",
+"char": "席",
+"how": "only"
+},
+{
+"key": "xi3",
+"py": "xǐ",
+"char": "喜",
+"how": "only"
+},
+{
+"key": "xi4",
+"py": "xì",
+"char": "细",
+"how": "only"
+},
+{
+"key": "xia1",
+"py": "xiā",
+"char": "瞎",
+"how": "only"
+},
+{
+"key": "xia2",
+"py": "xiá",
+"char": "峡",
+"how": "only"
+},
+{
+"key": "xia4",
+"py": "xià",
+"char": "下",
+"how": "only"
+},
+{
+"key": "xian1",
+"py": "xiān",
+"char": "先",
+"how": "only"
+},
+{
+"key": "xian2",
+"py": "xián",
+"char": "闲",
+"how": "only"
+},
+{
+"key": "xian3",
+"py": "xiǎn",
+"char": "险",
+"how": "only"
+},
+{
+"key": "xian4",
+"py": "xiàn",
+"char": "县",
+"how": "only"
+},
+{
+"key": "xiang1",
+"py": "xiāng",
+"char": "香",
+"how": "only"
+},
+{
+"key": "xiang2",
+"py": "xiáng",
+"char": "祥",
+"how": "only"
+},
+{
+"key": "xiang3",
+"py": "xiǎng",
+"char": "想",
+"how": "only"
+},
+{
+"key": "xiang4",
+"py": "xiàng",
+"char": "向",
+"how": "only"
+},
+{
+"key": "xiao1",
+"py": "xiāo",
+"char": "消",
+"how": "only"
+},
+{
+"key": "xiao2",
+"py": "xiáo",
+"char": "淆",
+"how": "only"
+},
+{
+"key": "xiao3",
+"py": "xiǎo",
+"char": "小",
+"how": "only"
+},
+{
+"key": "xiao4",
+"py": "xiào",
+"char": "笑",
+"how": "only"
+},
+{
+"key": "xie1",
+"py": "xiē",
+"char": "歇",
+"how": "only"
+},
+{
+"key": "xie2",
+"py": "xié",
+"char": "协",
+"how": "only"
+},
+{
+"key": "xie3",
+"py": "xiě",
+"char": "写",
+"how": "main"
+},
+{
+"key": "xie4",
+"py": "xiè",
+"char": "谢",
+"how": "only"
+},
+{
+"key": "xin1",
+"py": "xīn",
+"char": "心",
+"how": "only"
+},
+{
+"key": "xin4",
+"py": "xìn",
+"char": "信",
+"how": "only"
+},
+{
+"key": "xing1",
+"py": "xīng",
+"char": "星",
+"how": "only"
+},
+{
+"key": "xing2",
+"py": "xíng",
+"char": "形",
+"how": "only"
+},
+{
+"key": "xing3",
+"py": "xǐng",
+"char": "醒",
+"how": "only"
+},
+{
+"key": "xing4",
+"py": "xìng",
+"char": "性",
+"how": "only"
+},
+{
+"key": "xiong1",
+"py": "xiōng",
+"char": "胸",
+"how": "only"
+},
+{
+"key": "xiong2",
+"py": "xióng",
+"char": "雄",
+"how": "only"
+},
+{
+"key": "xiu1",
+"py": "xiū",
+"char": "修",
+"how": "only"
+},
+{
+"key": "xiu3",
+"py": "xiǔ",
+"char": "朽",
+"how": "only"
+},
+{
+"key": "xiu4",
+"py": "xiù",
+"char": "秀",
+"how": "only"
+},
+{
+"key": "xu1",
+"py": "xū",
+"char": "虚",
+"how": "only"
+},
+{
+"key": "xu2",
+"py": "xú",
+"char": "徐",
+"how": "only"
+},
+{
+"key": "xu3",
+"py": "xǔ",
+"char": "许",
+"how": "only"
+},
+{
+"key": "xu4",
+"py": "xù",
+"char": "序",
+"how": "only"
+},
+{
+"key": "xuan1",
+"py": "xuān",
+"char": "宣",
+"how": "only"
+},
+{
+"key": "xuan2",
+"py": "xuán",
+"char": "悬",
+"how": "only"
+},
+{
+"key": "xuan3",
+"py": "xuǎn",
+"char": "选",
+"how": "only"
+},
+{
+"key": "xuan4",
+"py": "xuàn",
+"char": "眩",
+"how": "only"
+},
+{
+"key": "xue1",
+"py": "xuē",
+"char": "靴",
+"how": "only"
+},
+{
+"key": "xue2",
+"py": "xué",
+"char": "学",
+"how": "only"
+},
+{
+"key": "xue3",
+"py": "xuě",
+"char": "雪",
+"how": "only"
+},
+{
+"key": "xue4",
+"py": "xuè",
+"char": "血",
+"how": "only"
+},
+{
+"key": "xun1",
+"py": "xūn",
+"char": "熏",
+"how": "only"
+},
+{
+"key": "xun2",
+"py": "xún",
+"char": "寻",
+"how": "only"
+},
+{
+"key": "xun4",
+"py": "xùn",
+"char": "训",
+"how": "only"
+},
+{
+"key": "ya1",
+"py": "yā",
+"char": "鸭",
+"how": "only"
+},
+{
+"key": "ya2",
+"py": "yá",
+"char": "牙",
+"how": "only"
+},
+{
+"key": "ya3",
+"py": "yǎ",
+"char": "雅",
+"how": "only"
+},
+{
+"key": "ya4",
+"py": "yà",
+"char": "亚",
+"how": "only"
+},
+{
+"key": "yan1",
+"py": "yān",
+"char": "烟",
+"how": "only"
+},
+{
+"key": "yan2",
+"py": "yán",
+"char": "言",
+"how": "only"
+},
+{
+"key": "yan3",
+"py": "yǎn",
+"char": "眼",
+"how": "only"
+},
+{
+"key": "yan4",
+"py": "yàn",
+"char": "验",
+"how": "only"
+},
+{
+"key": "yang1",
+"py": "yāng",
+"char": "央",
+"how": "only"
+},
+{
+"key": "yang2",
+"py": "yáng",
+"char": "阳",
+"how": "only"
+},
+{
+"key": "yang3",
+"py": "yǎng",
+"char": "养",
+"how": "only"
+},
+{
+"key": "yang4",
+"py": "yàng",
+"char": "样",
+"how": "only"
+},
+{
+"key": "yao1",
+"py": "yāo",
+"char": "腰",
+"how": "only"
+},
+{
+"key": "yao2",
+"py": "yáo",
+"char": "摇",
+"how": "only"
+},
+{
+"key": "yao3",
+"py": "yǎo",
+"char": "咬",
+"how": "only"
+},
+{
+"key": "yao4",
+"py": "yào",
+"char": "药",
+"how": "only"
+},
+{
+"key": "ye1",
+"py": "yē",
+"char": "椰",
+"how": "only"
+},
+{
+"key": "ye2",
+"py": "yé",
+"char": "爷",
+"how": "only"
+},
+{
+"key": "ye3",
+"py": "yě",
+"char": "野",
+"how": "only"
+},
+{
+"key": "ye4",
+"py": "yè",
+"char": "业",
+"how": "only"
+},
+{
+"key": "yi1",
+"py": "yī",
+"char": "一",
+"how": "only"
+},
+{
+"key": "yi2",
+"py": "yí",
+"char": "遗",
+"how": "only"
+},
+{
+"key": "yi3",
+"py": "yǐ",
+"char": "以",
+"how": "only"
+},
+{
+"key": "yi4",
+"py": "yì",
+"char": "义",
+"how": "only"
+},
+{
+"key": "yin1",
+"py": "yīn",
+"char": "音",
+"how": "only"
+},
+{
+"key": "yin2",
+"py": "yín",
+"char": "银",
+"how": "only"
+},
+{
+"key": "yin3",
+"py": "yǐn",
+"char": "引",
+"how": "only"
+},
+{
+"key": "yin4",
+"py": "yìn",
+"char": "印",
+"how": "only"
+},
+{
+"key": "ying1",
+"py": "yīng",
+"char": "英",
+"how": "only"
+},
+{
+"key": "ying2",
+"py": "yíng",
+"char": "营",
+"how": "only"
+},
+{
+"key": "ying3",
+"py": "yǐng",
+"char": "影",
+"how": "only"
+},
+{
+"key": "ying4",
+"py": "yìng",
+"char": "硬",
+"how": "only"
+},
+{
+"key": "yong1",
+"py": "yōng",
+"char": "拥",
+"how": "only"
+},
+{
+"key": "yong3",
+"py": "yǒng",
+"char": "永",
+"how": "only"
+},
+{
+"key": "yong4",
+"py": "yòng",
+"char": "用",
+"how": "only"
+},
+{
+"key": "you1",
+"py": "yōu",
+"char": "优",
+"how": "only"
+},
+{
+"key": "you2",
+"py": "yóu",
+"char": "油",
+"how": "only"
+},
+{
+"key": "you3",
+"py": "yǒu",
+"char": "有",
+"how": "only"
+},
+{
+"key": "you4",
+"py": "yòu",
+"char": "右",
+"how": "only"
+},
+{
+"key": "yu1",
+"py": "yū",
+"char": "迂",
+"how": "only"
+},
+{
+"key": "yu2",
+"py": "yú",
+"char": "鱼",
+"how": "only"
+},
+{
+"key": "yu3",
+"py": "yǔ",
+"char": "羽",
+"how": "only"
+},
+{
+"key": "yu4",
+"py": "yù",
+"char": "玉",
+"how": "only"
+},
+{
+"key": "yuan1",
+"py": "yuān",
+"char": "冤",
+"how": "only"
+},
+{
+"key": "yuan2",
+"py": "yuán",
+"char": "员",
+"how": "only"
+},
+{
+"key": "yuan3",
+"py": "yuǎn",
+"char": "远",
+"how": "main"
+},
+{
+"key": "yuan4",
+"py": "yuàn",
+"char": "院",
+"how": "only"
+},
+{
+"key": "yue1",
+"py": "yuē",
+"char": "曰",
+"how": "only"
+},
+{
+"key": "yue4",
+"py": "yuè",
+"char": "月",
+"how": "only"
+},
+{
+"key": "yun1",
+"py": "yūn",
+"char": "氲",
+"how": "only"
+},
+{
+"key": "yun2",
+"py": "yún",
+"char": "云",
+"how": "only"
+},
+{
+"key": "yun3",
+"py": "yǔn",
+"char": "允",
+"how": "only"
+},
+{
+"key": "yun4",
+"py": "yùn",
+"char": "运",
+"how": "only"
+},
+{
+"key": "za1",
+"py": "zā",
+"char": "匝",
+"how": "only"
+},
+{
+"key": "za2",
+"py": "zá",
+"char": "杂",
+"how": "only"
+},
+{
+"key": "za3",
+"py": "zǎ",
+"char": "咋",
+"how": "main"
+},
+{
+"key": "zai1",
+"py": "zāi",
+"char": "灾",
+"how": "only"
+},
+{
+"key": "zai3",
+"py": "zǎi",
+"char": "宰",
+"how": "only"
+},
+{
+"key": "zai4",
+"py": "zài",
+"char": "在",
+"how": "only"
+},
+{
+"key": "zan2",
+"py": "zán",
+"char": "咱",
+"how": "main"
+},
+{
+"key": "zan3",
+"py": "zǎn",
+"char": "拶",
+"how": "main"
+},
+{
+"key": "zan4",
+"py": "zàn",
+"char": "赞",
+"how": "only"
+},
+{
+"key": "zang1",
+"py": "zāng",
+"char": "赃",
+"how": "only"
+},
+{
+"key": "zang4",
+"py": "zàng",
+"char": "葬",
+"how": "only"
+},
+{
+"key": "zao1",
+"py": "zāo",
+"char": "糟",
+"how": "only"
+},
+{
+"key": "zao2",
+"py": "záo",
+"char": "凿",
+"how": "only"
+},
+{
+"key": "zao3",
+"py": "zǎo",
+"char": "早",
+"how": "only"
+},
+{
+"key": "zao4",
+"py": "zào",
+"char": "造",
+"how": "only"
+},
+{
+"key": "ze2",
+"py": "zé",
+"char": "则",
+"how": "only"
+},
+{
+"key": "zei2",
+"py": "zéi",
+"char": "贼",
+"how": "only"
+},
+{
+"key": "zen3",
+"py": "zěn",
+"char": "怎",
+"how": "only"
+},
+{
+"key": "zeng1",
+"py": "zēng",
+"char": "增",
+"how": "only"
+},
+{
+"key": "zeng4",
+"py": "zèng",
+"char": "赠",
+"how": "only"
+},
+{
+"key": "zha1",
+"py": "zhā",
+"char": "渣",
+"how": "only"
+},
+{
+"key": "zha2",
+"py": "zhá",
+"char": "闸",
+"how": "only"
+},
+{
+"key": "zha3",
+"py": "zhǎ",
+"char": "眨",
+"how": "only"
+},
+{
+"key": "zha4",
+"py": "zhà",
+"char": "诈",
+"how": "only"
+},
+{
+"key": "zhai1",
+"py": "zhāi",
+"char": "斋",
+"how": "only"
+},
+{
+"key": "zhai2",
+"py": "zhái",
+"char": "宅",
+"how": "only"
+},
+{
+"key": "zhai3",
+"py": "zhǎi",
+"char": "窄",
+"how": "only"
+},
+{
+"key": "zhai4",
+"py": "zhài",
+"char": "债",
+"how": "only"
+},
+{
+"key": "zhan1",
+"py": "zhān",
+"char": "沾",
+"how": "only"
+},
+{
+"key": "zhan3",
+"py": "zhǎn",
+"char": "展",
+"how": "only"
+},
+{
+"key": "zhan4",
+"py": "zhàn",
+"char": "战",
+"how": "only"
+},
+{
+"key": "zhang1",
+"py": "zhāng",
+"char": "张",
+"how": "only"
+},
+{
+"key": "zhang3",
+"py": "zhǎng",
+"char": "掌",
+"how": "only"
+},
+{
+"key": "zhang4",
+"py": "zhàng",
+"char": "账",
+"how": "only"
+},
+{
+"key": "zhao1",
+"py": "zhāo",
+"char": "招",
+"how": "only"
+},
+{
+"key": "zhao3",
+"py": "zhǎo",
+"char": "找",
+"how": "only"
+},
+{
+"key": "zhao4",
+"py": "zhào",
+"char": "照",
+"how": "only"
+},
+{
+"key": "zhe1",
+"py": "zhē",
+"char": "遮",
+"how": "only"
+},
+{
+"key": "zhe2",
+"py": "zhé",
+"char": "哲",
+"how": "only"
+},
+{
+"key": "zhe3",
+"py": "zhě",
+"char": "者",
+"how": "only"
+},
+{
+"key": "zhe4",
+"py": "zhè",
+"char": "鹧",
+"how": "only"
+},
+{
+"key": "zhe5",
+"py": "zhe",
+"char": "着",
+"how": "main"
+},
+{
+"key": "zhen1",
+"py": "zhēn",
+"char": "真",
+"how": "only"
+},
+{
+"key": "zhen3",
+"py": "zhěn",
+"char": "枕",
+"how": "only"
+},
+{
+"key": "zhen4",
+"py": "zhèn",
+"char": "震",
+"how": "only"
+},
+{
+"key": "zheng1",
+"py": "zhēng",
+"char": "争",
+"how": "only"
+},
+{
+"key": "zheng3",
+"py": "zhěng",
+"char": "整",
+"how": "only"
+},
+{
+"key": "zheng4",
+"py": "zhèng",
+"char": "政",
+"how": "only"
+},
+{
+"key": "zhi1",
+"py": "zhī",
+"char": "之",
+"how": "only"
+},
+{
+"key": "zhi2",
+"py": "zhí",
+"char": "直",
+"how": "only"
+},
+{
+"key": "zhi3",
+"py": "zhǐ",
+"char": "指",
+"how": "only"
+},
+{
+"key": "zhi4",
+"py": "zhì",
+"char": "治",
+"how": "only"
+},
+{
+"key": "zhong1",
+"py": "zhōng",
+"char": "终",
+"how": "only"
+},
+{
+"key": "zhong3",
+"py": "zhǒng",
+"char": "肿",
+"how": "only"
+},
+{
+"key": "zhong4",
+"py": "zhòng",
+"char": "众",
+"how": "only"
+},
+{
+"key": "zhou1",
+"py": "zhōu",
+"char": "州",
+"how": "only"
+},
+{
+"key": "zhou2",
+"py": "zhóu",
+"char": "妯",
+"how": "only"
+},
+{
+"key": "zhou3",
+"py": "zhǒu",
+"char": "肘",
+"how": "only"
+},
+{
+"key": "zhou4",
+"py": "zhòu",
+"char": "宙",
+"how": "only"
+},
+{
+"key": "zhu1",
+"py": "zhū",
+"char": "珠",
+"how": "only"
+},
+{
+"key": "zhu2",
+"py": "zhú",
+"char": "竹",
+"how": "only"
+},
+{
+"key": "zhu3",
+"py": "zhǔ",
+"char": "主",
+"how": "only"
+},
+{
+"key": "zhu4",
+"py": "zhù",
+"char": "住",
+"how": "only"
+},
+{
+"key": "zhua1",
+"py": "zhuā",
+"char": "抓",
+"how": "only"
+},
+{
+"key": "zhua3",
+"py": "zhuǎ",
+"char": "爪",
+"how": "main"
+},
+{
+"key": "zhuai3",
+"py": "zhuǎi",
+"char": "跩",
+"how": "only"
+},
+{
+"key": "zhuai4",
+"py": "zhuài",
+"char": "拽",
+"how": "main"
+},
+{
+"key": "zhuan1",
+"py": "zhuān",
+"char": "专",
+"how": "only"
+},
+{
+"key": "zhuan3",
+"py": "zhuǎn",
+"char": "转",
+"how": "main"
+},
+{
+"key": "zhuan4",
+"py": "zhuàn",
+"char": "撰",
+"how": "only"
+},
+{
+"key": "zhuang1",
+"py": "zhuāng",
+"char": "装",
+"how": "only"
+},
+{
+"key": "zhuang4",
+"py": "zhuàng",
+"char": "状",
+"how": "only"
+},
+{
+"key": "zhui1",
+"py": "zhuī",
+"char": "锥",
+"how": "only"
+},
+{
+"key": "zhui4",
+"py": "zhuì",
+"char": "坠",
+"how": "only"
+},
+{
+"key": "zhun1",
+"py": "zhūn",
+"char": "谆",
+"how": "only"
+},
+{
+"key": "zhun3",
+"py": "zhǔn",
+"char": "准",
+"how": "only"
+},
+{
+"key": "zhuo1",
+"py": "zhuō",
+"char": "桌",
+"how": "only"
+},
+{
+"key": "zhuo2",
+"py": "zhuó",
+"char": "啄",
+"how": "only"
+},
+{
+"key": "zi1",
+"py": "zī",
+"char": "资",
+"how": "only"
+},
+{
+"key": "zi3",
+"py": "zǐ",
+"char": "紫",
+"how": "only"
+},
+{
+"key": "zi4",
+"py": "zì",
+"char": "自",
+"how": "only"
+},
+{
+"key": "zi5",
+"py": "zi",
+"char": "子",
+"how": "main"
+},
+{
+"key": "zong1",
+"py": "zōng",
+"char": "宗",
+"how": "only"
+},
+{
+"key": "zong3",
+"py": "zǒng",
+"char": "总",
+"how": "only"
+},
+{
+"key": "zong4",
+"py": "zòng",
+"char": "纵",
+"how": "only"
+},
+{
+"key": "zou1",
+"py": "zōu",
+"char": "邹",
+"how": "only"
+},
+{
+"key": "zou3",
+"py": "zǒu",
+"char": "走",
+"how": "only"
+},
+{
+"key": "zou4",
+"py": "zòu",
+"char": "奏",
+"how": "only"
+},
+{
+"key": "zu1",
+"py": "zū",
+"char": "租",
+"how": "only"
+},
+{
+"key": "zu2",
+"py": "zú",
+"char": "族",
+"how": "only"
+},
+{
+"key": "zu3",
+"py": "zǔ",
+"char": "组",
+"how": "only"
+},
+{
+"key": "zuan1",
+"py": "zuān",
+"char": "钻",
+"how": "main"
+},
+{
+"key": "zuan4",
+"py": "zuàn",
+"char": "攥",
+"how": "only"
+},
+{
+"key": "zui3",
+"py": "zuǐ",
+"char": "嘴",
+"how": "only"
+},
+{
+"key": "zui4",
+"py": "zuì",
+"char": "罪",
+"how": "only"
+},
+{
+"key": "zun1",
+"py": "zūn",
+"char": "尊",
+"how": "only"
+},
+{
+"key": "zuo2",
+"py": "zuó",
+"char": "昨",
+"how": "only"
+},
+{
+"key": "zuo3",
+"py": "zuǒ",
+"char": "左",
+"how": "only"
+},
+{
+"key": "zuo4",
+"py": "zuò",
+"char": "座",
+"how": "only"
+}
+]
