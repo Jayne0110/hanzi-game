@@ -6,176 +6,239 @@
 <title>认汉字 · 课堂游戏</title>
 <style>
 :root{
-  --green:#1F5C45; --green-2:#2E7D5B; --red:#C0392B; --cream:#FFF8EC; --paper:#FFFFFF;
-  --ink:#1E2A24; --muted:#6B7A72; --line:#E6E0D2;
-  --A:#E04A3A; --B:#2E78D6; --C:#F2B70F; --D:#2A9D5C;
+  --sky1:#BDE5FF; --sky2:#FFF5DD;
+  --green:#2F8F5B; --green-d:#1F6B42; --red:#E8554E; --orange:#FF9F43; --orange-d:#E67E22;
+  --yellow:#FFD24C; --blue:#4AA3F0; --purple:#9B7BEA; --pink:#FF7EB6;
+  --ink:#2D3436; --muted:#6D7B80; --line:#EFE6D4;
+  --A:#F25C66; --B:#3D8BFD; --C:#FFB627; --D:#2DBE7E;
   --hz:"KaiTi","STKaiti","楷体","Kaiti SC","BiauKai",serif;
   --ui:"Microsoft YaHei","PingFang SC","Noto Sans SC","Segoe UI",sans-serif;
+  --en:"Comic Sans MS","Chalkboard SE","Segoe Print","Microsoft YaHei",sans-serif;
   --emoji:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;
 }
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:var(--cream);color:var(--ink);font-family:var(--ui)}
+html,body{margin:0;height:100%;color:var(--ink);font-family:var(--ui)}
+body{background:linear-gradient(180deg,var(--sky1) 0%,#E3F4FF 45%,var(--sky2) 100%) fixed}
 button{font-family:inherit;cursor:pointer}
 .hidden{display:none!important}
-.screen{min-height:100vh}
+.screen{min-height:100vh;position:relative;z-index:1}
+
+/* 背景：云和雪山 */
+#scenery{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#scenery .cloud{position:absolute;opacity:.9;animation:drift linear infinite}
+#scenery .cloud svg{position:static;width:100%;height:auto;display:block}
+@keyframes drift{from{transform:translateX(-20vw)}to{transform:translateX(120vw)}}
+#scenery svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:22vh}
 
 /* ---------- 设置页 ---------- */
-#setup{max-width:1100px;margin:0 auto;padding:28px 28px 120px}
-.brand{display:flex;align-items:baseline;gap:16px;margin-bottom:6px}
-.brand h1{margin:0;font-size:40px;color:var(--green);font-family:var(--hz)}
-.brand span{color:var(--red);font-weight:600}
-.sub{color:var(--muted);margin:0 0 22px}
-.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:16px}
-.step h2{margin:0 0 12px;font-size:19px;color:var(--green)}
-.step h2 small{color:var(--muted);font-weight:400;font-size:14px;margin-left:8px}
+#setup{max-width:1120px;margin:0 auto;padding:22px 28px 130px}
+.brand{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.mascot{width:110px;flex:none;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
+.brand h1{margin:0;font-size:48px;color:var(--green-d);font-family:var(--hz);text-shadow:3px 3px 0 #fff,-2px -2px 0 #fff,2px -2px 0 #fff,-2px 2px 0 #fff}
+.brand h1 .lv{font-family:var(--en);font-size:18px;color:#fff;background:var(--orange);border-radius:999px;padding:3px 12px;vertical-align:middle;margin-left:10px;text-shadow:none}
+.sub{color:var(--muted);margin:6px 0 0;font-size:15px;background:#fff;display:inline-block;padding:6px 14px;border-radius:14px;box-shadow:0 3px 0 rgba(0,0,0,.05)}
+.step{background:#fff;border-radius:26px;padding:20px 22px;margin-bottom:18px;box-shadow:0 6px 0 rgba(31,107,66,.08),0 10px 24px rgba(0,0,0,.04)}
+.step h2{margin:0 0 14px;font-size:21px;color:var(--green-d);display:flex;align-items:center;gap:10px}
+.step h2 .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:#fff;font-size:18px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.step h2 small{color:var(--muted);font-weight:400;font-size:14px}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.pill{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-size:17px;color:var(--ink)}
-.pill.on{border-color:var(--green);background:var(--green);color:#fff}
-.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
-.grp{border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;text-align:left}
+.pill{border:none;background:#F3EFE6;border-radius:999px;padding:10px 20px;font-size:17px;font-weight:700;color:var(--ink);box-shadow:0 4px 0 #DDD5C4;transition:transform .1s}
+.pill:hover{transform:translateY(-2px)}
+.pill.on{background:var(--orange);color:#fff;box-shadow:0 4px 0 var(--orange-d)}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.grp{position:relative;border:3px solid transparent;border-radius:18px;padding:10px 12px;text-align:left;box-shadow:0 4px 0 rgba(0,0,0,.06);transition:transform .1s}
+.grp:hover{transform:translateY(-2px)}
+.groups .grp:nth-child(6n+1){background:#FFEFF4}.groups .grp:nth-child(6n+2){background:#EAF4FF}
+.groups .grp:nth-child(6n+3){background:#FFF6DA}.groups .grp:nth-child(6n+4){background:#E8F8EF}
+.groups .grp:nth-child(6n+5){background:#F2ECFF}.groups .grp:nth-child(6n){background:#FFEFE2}
 .grp b{display:block;font-size:15px;margin-bottom:4px}
 .grp .chars{font-family:var(--hz);font-size:20px;letter-spacing:1px;color:var(--muted)}
-.grp.on{border-color:var(--green);background:#EAF4EE}
+.grp.on{border-color:var(--green)}
 .grp.on .chars{color:var(--ink)}
-.grp.hard{border-style:dashed}
-.link{background:none;border:none;color:var(--green-2);text-decoration:underline;font-size:15px;padding:4px}
-.cards3{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.opt-card{border:2px solid var(--line);background:#fff;border-radius:14px;padding:14px;text-align:left;font-size:15px;color:var(--muted)}
-.opt-card b{display:block;font-size:19px;color:var(--ink);margin-bottom:4px}
-.opt-card .lv{display:inline-block;margin-top:6px;font-size:13px;color:var(--red)}
-.opt-card.on{border-color:var(--green);background:#EAF4EE}
-.opt-card .ico{font-family:var(--emoji);font-size:26px}
+.grp.on::after,.opt-card.on::after{content:"✓";position:absolute;top:-10px;right:-10px;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 0 var(--green-d)}
+.grp.hard{background:#fff!important;border:3px dashed #E0C97A}
+.grp.hard.on{border-color:var(--green)}
+.grp:disabled{opacity:.55}
+.link{background:none;border:none;color:var(--green);text-decoration:underline;font-size:15px;padding:4px}
+.cards3{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.opt-card{position:relative;border:3px solid transparent;background:#F8F6F0;border-radius:20px;padding:14px 16px;text-align:left;font-size:15px;color:var(--muted);box-shadow:0 4px 0 rgba(0,0,0,.06);transition:transform .1s}
+.opt-card:hover{transform:translateY(-3px) rotate(-.5deg)}
+.opt-card b{display:block;font-size:20px;color:var(--ink);margin:4px 0}
+.opt-card .lv{display:inline-block;margin-top:6px;font-size:13px;color:#fff;background:var(--pink);border-radius:999px;padding:1px 10px}
+.opt-card.on{border-color:var(--green);background:#E8F8EF}
+.opt-card .ico{font-family:var(--emoji);font-size:34px}
 .teamnames{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.teamnames input{font:inherit;font-size:16px;padding:7px 10px;border:2px solid var(--line);border-radius:10px;width:150px}
+.teamnames input{font:inherit;font-size:16px;padding:8px 12px;border:3px solid var(--line);border-radius:14px;width:150px}
 .toggle{display:flex;align-items:center;gap:8px;font-size:16px}
-.toggle input{width:20px;height:20px}
+.toggle input{width:22px;height:22px;accent-color:var(--green)}
 .note{color:var(--muted);font-size:14px;margin-top:8px}
-.warn{background:#FCEDEC;color:var(--red);border-radius:10px;padding:10px 14px;margin-bottom:14px}
-.startbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,236,.95);border-top:1px solid var(--line);padding:14px 28px;display:flex;justify-content:center;gap:16px;align-items:center}
+.warn{background:#FFE9E7;color:var(--red);border-radius:14px;padding:10px 14px;margin-bottom:14px}
+.startbar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(6px);padding:14px 28px;display:flex;justify-content:center;gap:16px;align-items:center;box-shadow:0 -4px 20px rgba(0,0,0,.06)}
 .startbar .summary{color:var(--muted);font-size:15px}
-.btn{border:none;border-radius:14px;padding:14px 30px;font-size:20px;font-weight:700;background:var(--green);color:#fff}
-.btn.ghost{background:#fff;color:var(--green);border:2px solid var(--green)}
-.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn{border:none;border-radius:999px;padding:14px 34px;font-size:21px;font-weight:800;background:var(--green);color:#fff;box-shadow:0 6px 0 var(--green-d);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--green-d)}
+#startBtn{background:var(--orange);box-shadow:0 6px 0 var(--orange-d);font-size:24px;padding:14px 46px}
+#startBtn:not(:disabled){animation:wiggle 2.4s ease-in-out infinite}
+@keyframes wiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-4deg)}90%{transform:rotate(4deg)}95%{transform:rotate(-2deg)}}
+.btn.ghost{background:#fff;color:var(--green-d);box-shadow:0 6px 0 #CFE5D8}
+.btn:disabled{opacity:.4;cursor:not-allowed;animation:none}
 
 /* ---------- 游戏页 ---------- */
 #play{display:flex;flex-direction:column;height:100vh;padding:1.6vh 2vw}
 .topbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;white-space:nowrap;font-size:2.2vh;color:var(--muted);min-height:6vh}
-.topbar .title{font-weight:700;color:var(--green)}
+.topbar .title{font-weight:800;color:var(--green-d);background:#fff;border-radius:999px;padding:.6vh 1.2vw;box-shadow:0 .4vh 0 rgba(0,0,0,.06)}
+#progress{background:var(--yellow);color:var(--ink);font-weight:800;border-radius:999px;padding:.5vh 1vw}
 .topbar .sp{flex:1}
-.iconbtn{border:2px solid var(--line);background:#fff;border-radius:12px;padding:.8vh 1.2vw;font-size:2.2vh;color:var(--ink)}
-.iconbtn.on{background:#FFF1C2;border-color:#E8B800}
+.iconbtn{border:none;background:#fff;border-radius:999px;padding:.8vh 1.2vw;font-size:2.2vh;font-weight:700;color:var(--ink);box-shadow:0 .5vh 0 rgba(0,0,0,.08)}
+.iconbtn.on{background:#FFF1C2;box-shadow:0 .5vh 0 #E8B800}
 .iconbtn:disabled{opacity:.4}
 .scores{display:flex;gap:1vw}
-.team{display:flex;align-items:center;gap:.6vw;background:#fff;border:2px solid var(--line);border-radius:14px;padding:.6vh 1vw;font-size:2.4vh}
-.team .em{font-family:var(--emoji)}
-.team .pts{font-size:3.4vh;font-weight:800;color:var(--green);min-width:2.2em;text-align:center}
-.team button{border:none;background:#EEE;border-radius:8px;font-size:2vh;padding:.2vh .6vw}
+.team{display:flex;align-items:center;gap:.6vw;background:#fff;border:.4vh solid transparent;border-radius:999px;padding:.5vh 1vw;font-size:2.4vh;font-weight:700;box-shadow:0 .5vh 0 rgba(0,0,0,.08)}
+.team .em{font-family:var(--emoji);font-size:3vh}
+.team .pts{font-size:3.6vh;font-weight:900;color:var(--orange-d);min-width:2em;text-align:center}
+.team button{border:none;background:#F1EEE6;border-radius:50%;width:3.4vh;height:3.4vh;font-size:2vh;padding:0}
 .team.lead{border-color:var(--green)}
-.team.turn{border-color:#E8B800;background:#FFF1C2;box-shadow:0 0 0 .4vh #F6D96B}
+.team.turn{border-color:var(--yellow);background:#FFF6CF;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 .8vh rgba(255,210,76,.45)}}
 .stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5vh;min-height:0}
 .prompt{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:34vh}
-.bighz{font-family:var(--hz);font-size:30vh;line-height:1;color:var(--ink)}
+/* 田字格 */
+.bighz,.eq .part{font-family:var(--hz);color:var(--ink);background-color:#fff;
+  background-image:linear-gradient(90deg,transparent calc(50% - 1px),#F4B4B0 calc(50% - 1px),#F4B4B0 calc(50% + 1px),transparent calc(50% + 1px)),
+                   linear-gradient(0deg,transparent calc(50% - 1px),#F4B4B0 calc(50% - 1px),#F4B4B0 calc(50% + 1px),transparent calc(50% + 1px));
+  border:.6vh solid var(--red);border-radius:2vh;box-shadow:0 1vh 0 rgba(232,85,78,.18);display:flex;align-items:center;justify-content:center}
+.bighz{width:34vh;height:34vh;font-size:28vh;line-height:1}
 .bigpic{font-family:var(--emoji);font-size:18vh;line-height:1.1}
 .bigpic.mid{font-size:11vh}
-.bigpic.num{font-family:var(--ui);font-weight:800;color:var(--green)}
-.bigen{font-size:6vh;font-weight:700;color:var(--green);text-align:center}
+.bigpic.num{font-family:var(--en);font-weight:800;color:var(--green)}
+.bigen{font-family:var(--en);font-size:6vh;font-weight:700;color:var(--green-d);text-align:center}
 .bigen.mid{font-size:4.6vh}
-.py{font-size:5vh;color:var(--red);min-height:6vh;letter-spacing:1px}
-.info{font-size:3.2vh;color:var(--muted);min-height:4vh;text-align:center}
+.py{font-family:var(--en);font-size:5vh;color:var(--red);min-height:6vh;letter-spacing:1px}
+.info{font-size:3.2vh;color:var(--muted);min-height:4vh;text-align:center;background:rgba(255,255,255,.7);border-radius:999px;padding:0 2vw}
+.info:empty{background:none}
 .info .hz{font-family:var(--hz);color:var(--ink);font-size:4.2vh}
-.speaker{border:none;background:var(--green);color:#fff;border-radius:50%;width:24vh;height:24vh;font-size:12vh;font-family:var(--emoji);box-shadow:0 1vh 0 #154232}
-.speaker:active{transform:translateY(.6vh);box-shadow:0 .4vh 0 #154232}
-/* 算式：女 + 马 = ？ / 组词：大 ？ */
+.speaker{border:none;background:var(--orange);color:#fff;border-radius:50%;width:26vh;height:26vh;font-size:13vh;font-family:var(--emoji);box-shadow:0 1.2vh 0 var(--orange-d);animation:bob 2s ease-in-out infinite}
+.speaker:active{transform:translateY(.8vh);box-shadow:0 .4vh 0 var(--orange-d)}
+/* 算式：？ + 马 = mom / 组词：大 ？ */
 .eq{display:flex;align-items:center;gap:1.5vw;font-family:var(--hz)}
-.eq .part{font-size:20vh;line-height:1.1;min-width:22vh;text-align:center}
-.eq .part.box{border:.6vh dashed #B9C4BE;border-radius:2vh;color:#B9C4BE}
-.eq .part.box.filled{border-style:solid;border-color:#2A9D5C;color:#2A9D5C;background:#E6F6EC}
-.eq .sign{font-family:var(--ui);font-size:9vh;color:var(--muted)}
-.eq .mean{display:flex;flex-direction:column;align-items:center;font-family:var(--ui)}
+.eq .part{width:24vh;height:24vh;font-size:19vh;line-height:1}
+.eq .part.box{border-style:dashed;border-color:#B9C4BE;color:#B9C4BE;box-shadow:none;font-family:var(--en);font-size:13vh}
+.eq .part.box.filled{border-style:solid;border-color:var(--D);color:var(--green);font-family:var(--hz);font-size:19vh;animation:pop .4s}
+.eq .sign{font-family:var(--en);font-size:9vh;color:var(--orange-d);font-weight:800}
+.eq .mean{display:flex;flex-direction:column;align-items:center;font-family:var(--ui);background:#fff;border-radius:3vh;padding:1.5vh 2vw;box-shadow:0 1vh 0 rgba(0,0,0,.06)}
 /* 句子 */
-.sent{font-family:var(--hz);font-size:min(13vh,8vw);line-height:1.2;text-align:center}
-.sent .blank{display:inline-block;min-width:1.2em;border-bottom:.8vh solid var(--green);color:transparent;margin:0 .1em}
-.sent .blank.filled{color:#2A9D5C}
-.senten{font-size:4vh;color:var(--green);font-weight:600;margin-top:1vh}
+.sent{font-family:var(--hz);font-size:min(13vh,8vw);line-height:1.25;text-align:center;background:#fff;border-radius:3vh;padding:1vh 3vw;box-shadow:0 1vh 0 rgba(0,0,0,.06)}
+.sent .blank{display:inline-block;min-width:1.2em;border-bottom:.8vh solid var(--orange);color:transparent;margin:0 .1em;background:#FFF6CF;border-radius:1vh 1vh 0 0}
+.sent .blank.filled{color:var(--green);background:#E8F8EF;border-color:var(--D);animation:pop .4s}
+.senten{font-family:var(--en);font-size:4vh;color:var(--green-d);font-weight:700;margin-top:1.4vh}
 .options{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw;width:100%;max-width:1600px}
-.op{position:relative;background:#fff;border:.5vh solid var(--line);border-radius:2.4vh;min-height:24vh;display:flex;flex-direction:column;align-items:stretch;padding:0;overflow:hidden;transition:transform .12s,opacity .2s}
+.op{position:relative;background:#fff;border:.6vh solid #fff;border-radius:3vh;min-height:24vh;display:flex;flex-direction:column;align-items:stretch;padding:0;overflow:hidden;box-shadow:0 1.2vh 0 rgba(0,0,0,.08);transition:transform .15s,opacity .2s}
 .op .opbody{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1vh 1vw 1.5vh}
-.op:hover{transform:translateY(-.4vh)}
+.op:hover{transform:translateY(-.8vh) rotate(-1deg)}
 .op .hz{font-family:var(--hz);font-size:min(15vh,9vw);line-height:1}
 .op .hz.long{font-size:min(10vh,5vw)}
 .op .pic{font-family:var(--emoji);font-size:10vh;line-height:1.1}
-.op .pic.num{font-family:var(--ui);font-weight:800;color:var(--green)}
-.op .en{font-size:3.6vh;font-weight:600;text-align:center}
+.op .pic.num{font-family:var(--en);font-weight:800;color:var(--green)}
+.op .en{font-family:var(--en);font-size:3.6vh;font-weight:700;text-align:center}
 .op .en.solo{font-size:4.6vh}
 .op .sub{font-size:3vh;color:var(--muted);min-height:3.6vh}
-.op .opy{font-size:3vh;color:var(--red);min-height:3.6vh}
+.op .opy{font-family:var(--en);font-size:3vh;color:var(--red);min-height:3.6vh}
 /* 编号放在卡片顶部的色带里，不会盖住字 */
-.op .tag{display:block;text-align:center;font-weight:800;font-size:3vh;line-height:1.3;padding:.3vh 0;background:#EEF1EF;color:#7C8A83}
-.cardsmode .op .tag{font-size:5.5vh;padding:.4vh 0;color:#fff}
+.op .tag{display:block;text-align:center;font-family:var(--en);font-weight:800;font-size:3vh;line-height:1.3;padding:.3vh 0}
+.options .op:nth-child(1) .tag{background:#FFE1E4;color:#D9475A}.options .op:nth-child(2) .tag{background:#DFEBFF;color:#2F6FD6}
+.options .op:nth-child(3) .tag{background:#FFF0CC;color:#C98A00}.options .op:nth-child(4) .tag{background:#D8F5E7;color:#1E9A61}
+.cardsmode .op .tag{font-size:5.5vh;padding:.4vh 0;color:#fff!important}
 .cardsmode .op{border-width:.8vh}
-.op.right{border-color:#2A9D5C;background:#E6F6EC;transform:scale(1.04)}
-.op.wrong{opacity:.35;animation:shake .35s}
+.op.right{border-color:var(--D);background:#E8F8EF;transform:scale(1.06);animation:pop .45s;box-shadow:0 0 0 1vh rgba(45,190,126,.25),0 1.2vh 0 rgba(0,0,0,.08)}
+.op.wrong{opacity:.35;animation:shake .4s;filter:grayscale(1)}
 .op.dim{opacity:.3}
-@keyframes shake{25%{transform:translateX(-1vw)}75%{transform:translateX(1vw)}}
+@keyframes shake{20%{transform:translateX(-1.2vw) rotate(-3deg)}40%{transform:translateX(1.2vw) rotate(3deg)}60%{transform:translateX(-.8vw)}80%{transform:translateX(.8vw)}}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
 /* 配对翻牌 */
 .board{display:grid;gap:1.4vh 1.2vw;width:100%;max-width:1500px;flex:1;min-height:0;padding:1vh 0}
-.mc{position:relative;border:none;border-radius:2vh;padding:0;perspective:1000px;background:none;min-height:0}
-.mc .in{position:absolute;inset:0;transition:transform .4s;transform-style:preserve-3d}
+.mc{position:relative;border:none;border-radius:2.4vh;padding:0;perspective:1000px;background:none;min-height:0}
+.mc:hover .back{transform:translateY(-.5vh)}
+.mc .in{position:absolute;inset:0;transition:transform .45s;transform-style:preserve-3d}
 .mc.up .in,.mc.done .in{transform:rotateY(180deg)}
-.mc .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:2vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
-.mc .back{background:var(--green);color:#fff;box-shadow:inset 0 0 0 .6vh #2E7D5B}
-.mc .back .n{font-size:7vh;font-weight:800}
-.mc .back .lf{font-family:var(--emoji);font-size:3vh;opacity:.8}
-.mc .front{background:#fff;border:.5vh solid var(--line);transform:rotateY(180deg)}
+.mc .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:2.4vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.mc .back{color:#fff;box-shadow:0 .8vh 0 rgba(0,0,0,.15);transition:transform .15s;
+  background-image:radial-gradient(rgba(255,255,255,.22) 18%,transparent 19%);background-size:3.2vh 3.2vh}
+.board .mc:nth-child(4n+1) .back{background-color:var(--A)}.board .mc:nth-child(4n+2) .back{background-color:var(--B)}
+.board .mc:nth-child(4n+3) .back{background-color:var(--C)}.board .mc:nth-child(4n) .back{background-color:var(--D)}
+.mc .back .n{font-family:var(--en);font-size:6vh;font-weight:900;background:rgba(255,255,255,.95);color:var(--ink);border-radius:50%;width:10vh;height:10vh;display:flex;align-items:center;justify-content:center}
+.mc .back .lf{font-family:var(--emoji);font-size:2.6vh;margin-top:.6vh}
+.mc .front{background:#fff;border:.6vh solid #fff;transform:rotateY(180deg);box-shadow:0 .8vh 0 rgba(0,0,0,.1)}
 .mc .front .hz{font-family:var(--hz);font-size:min(13vh,7vw);line-height:1}
-.mc .front .mpy{font-size:2.4vh;color:var(--red)}
+.mc .front .mpy{font-family:var(--en);font-size:2.4vh;color:var(--red)}
 .mc .front .pic{font-family:var(--emoji);font-size:8vh;line-height:1.1}
-.mc .front .pic.num{font-family:var(--ui);font-weight:800;color:var(--green)}
-.mc .front .en{font-size:2.8vh;font-weight:600;text-align:center;padding:0 .5vw}
-.mc.done .front{border-color:#2A9D5C;background:#E6F6EC}
-.mc.miss .front{border-color:var(--A);animation:shake .35s}
-.turnmsg{font-size:3vh;font-weight:700;color:var(--green)}
+.mc .front .pic.num{font-family:var(--en);font-weight:800;color:var(--green)}
+.mc .front .en{font-family:var(--en);font-size:2.8vh;font-weight:700;text-align:center;padding:0 .5vw}
+.mc.done .front{border-color:var(--D);background:#E8F8EF}
+.mc.miss .front{border-color:var(--A);animation:shake .4s}
+.turnmsg{font-size:3vh;font-weight:800;color:var(--green-d);background:#fff;border-radius:999px;padding:1vh 2vw;box-shadow:0 .6vh 0 rgba(0,0,0,.06)}
 .turnmsg .em{font-family:var(--emoji)}
 .bottombar{display:flex;align-items:center;justify-content:center;gap:1.2vw;min-height:9vh}
-.bottombar .btn{font-size:2.8vh;padding:1.4vh 2.4vw}
-.award{display:flex;gap:1vw;align-items:center;font-size:2.8vh;color:var(--green);font-weight:700}
-.award button{font-size:2.8vh;border:none;border-radius:12px;padding:1.2vh 1.6vw;background:var(--green);color:#fff;font-weight:700}
+.bottombar .btn{font-size:2.8vh;padding:1.4vh 2.6vw}
+.award{display:flex;gap:1vw;align-items:center;font-size:2.8vh;color:var(--green-d);font-weight:800}
+.award button{font-size:2.8vh;border:none;border-radius:999px;padding:1.2vh 1.6vw;background:var(--blue);color:#fff;font-weight:800;box-shadow:0 .6vh 0 #2D7FCC}
 .award button .em{font-family:var(--emoji)}
-.award button.on{background:#FFF1C2;color:var(--green);box-shadow:inset 0 0 0 .4vh #E8B800}
+.award button.on{background:var(--yellow);color:var(--ink);box-shadow:0 .6vh 0 #E0A800}
+
+/* ---------- 答对 / 答错 ---------- */
+#fb{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;pointer-events:none}
+#fb .fbbox{display:flex;flex-direction:column;align-items:center;animation:fbin .45s cubic-bezier(.2,1.6,.4,1)}
+#fb.out .fbbox{animation:fbout .3s forwards}
+#fb .fbpanda{width:34vh;filter:drop-shadow(0 1.5vh 1.5vh rgba(0,0,0,.18))}
+#fb .fbtext{margin-top:-1vh;font-size:9vh;font-weight:900;color:#fff;border-radius:999px;padding:.6vh 4vw;box-shadow:0 1vh 0 rgba(0,0,0,.15)}
+#fb.ok .fbtext{background:var(--orange)}
+#fb.bad .fbtext{background:var(--blue)}
+#fb.bad .fbpanda{animation:sob .5s ease-in-out 2}
+@keyframes fbin{0%{transform:scale(.2) rotate(-10deg);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes fbout{to{transform:scale(.6);opacity:0}}
+@keyframes sob{50%{transform:translateY(1vh) rotate(3deg)}}
+.spark{position:fixed;z-index:19;font-family:var(--emoji);pointer-events:none;animation:spark 1s ease-out forwards}
+@keyframes spark{0%{transform:translate(0,0) scale(.4);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(1.2) rotate(200deg);opacity:0}}
 
 /* ---------- 结束页 ---------- */
-#end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3vh;height:100vh;text-align:center;overflow:hidden;position:relative}
-#end h1{font-family:var(--hz);font-size:12vh;color:var(--green);margin:0}
+#end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.6vh;height:100vh;text-align:center;overflow:hidden}
+#end .endpanda{width:26vh;animation:bob 1.6s ease-in-out infinite}
+#end h1{font-family:var(--hz);font-size:11vh;color:var(--green-d);margin:0;text-shadow:.5vh .5vh 0 #fff}
 .final{display:flex;gap:2vw}
 .final .team{font-size:3.4vh;padding:1.6vh 2vw}
-.final .team.win{background:#FFF1C2;border-color:#E8B800}
-.hardlist{font-family:var(--hz);font-size:6vh;letter-spacing:1vw}
+.final .team.win{background:#FFF1C2;border-color:var(--yellow);transform:scale(1.1)}
+.final .team.win::before{content:"🏆";font-family:var(--emoji);font-size:4vh}
+.hardlist{font-family:var(--hz);font-size:6vh;letter-spacing:1vw;background:#fff;border-radius:3vh;padding:0 3vw}
 .endsub{font-size:3vh;color:var(--muted)}
 .leaf{position:absolute;top:-10vh;font-family:var(--emoji);animation:fall linear forwards;pointer-events:none}
 @keyframes fall{to{transform:translateY(120vh) rotate(540deg)}}
 
 /* 帮助 */
-#help{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:9}
-#help .box{background:#fff;border-radius:18px;padding:26px 32px;max-width:680px;font-size:17px;line-height:1.9}
+#help{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:30}
+#help .box{background:#fff;border-radius:26px;padding:26px 32px;max-width:680px;font-size:17px;line-height:1.9}
 #help kbd{background:#F1EEE6;border:1px solid #D8D2C2;border-radius:6px;padding:1px 8px;font-family:var(--ui)}
 #help h3{margin:0 0 8px;color:var(--green)}
 </style>
 </head>
 <body>
+<div id="scenery"></div>
+<div id="fb" class="hidden"><div class="fbbox"><div class="fbpanda"></div><div class="fbtext"></div></div></div>
 
 <!-- ===================== 设置页 ===================== -->
 <section id="setup" class="screen">
-  <div class="brand"><h1>认汉字 · 课堂游戏</h1><span>Level 1–3</span></div>
-  <p class="sub">选好今天要练的字和玩法，点「开始」。投影时按 <b>F</b> 全屏，按 <b>?</b> 看快捷键。</p>
+  <div class="brand"><div class="mascot" id="mascot"></div>
+    <div><h1>认汉字 · 课堂游戏<span class="lv">Level 1–3</span></h1>
+    <p class="sub">选好今天要练的字和玩法，点「开始」。投影时按 <b>F</b> 全屏，按 <b>?</b> 看快捷键。</p></div></div>
   <div id="voiceWarn" class="warn hidden">这台电脑没有找到中文语音，「听一听」会没有声音。请用 Chrome 或 Edge 打开，或在系统设置里安装中文（简体）语音。</div>
 
   <div class="step">
-    <h2>1. 等级</h2>
+    <h2><span class="num" style="background:var(--pink)">1</span>等级</h2>
     <div class="row" id="levels"></div>
   </div>
 
   <div class="step">
-    <h2>2. 选组 <small>可以多选</small></h2>
+    <h2><span class="num" style="background:var(--blue)">2</span>选组 <small>可以多选</small></h2>
     <div class="groups" id="groups"></div>
     <div class="row" style="margin-top:10px">
       <button class="link" id="allGroups">全选</button>
@@ -186,13 +249,13 @@ button{font-family:inherit;cursor:pointer}
   </div>
 
   <div class="step">
-    <h2>3. 玩法</h2>
+    <h2><span class="num" style="background:var(--orange)">3</span>玩法</h2>
     <div class="cards3" id="games"></div>
     <div class="row" id="dirRow" style="margin-top:12px"></div>
   </div>
 
   <div class="step" id="answerStep">
-    <h2>4. 作答方式</h2>
+    <h2><span class="num" style="background:var(--purple)">4</span>作答方式</h2>
     <div class="cards3" id="answers"></div>
     <div class="note" id="answerNote"></div>
     <div id="teamCfg" class="hidden">
@@ -202,7 +265,7 @@ button{font-family:inherit;cursor:pointer}
   </div>
 
   <div class="step" id="countStep">
-    <h2>5. 其他</h2>
+    <h2><span class="num" style="background:var(--green)">5</span>其他</h2>
     <div class="row">
       <span id="countLabel">题数：</span><span class="row" id="counts"></span>
       <span style="width:24px"></span>
@@ -299,21 +362,100 @@ function pickVoice() {
 }
 if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 const noAudioFile = new Set();
-function tts(text) {
-  if (!("speechSynthesis" in window)) return;
-  speechSynthesis.cancel();
+function tts(text, then) {
+  if (!("speechSynthesis" in window)) return then && then();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = "zh-CN"; if (zhVoice) u.voice = zhVoice; u.rate = 0.75;
+  u.lang = "zh-CN"; if (zhVoice) u.voice = zhVoice; u.rate = 0.8;
+  let fired = false;
+  const next = () => { if (!fired) { fired = true; then && then(); } };
+  u.onend = next; u.onerror = next;
+  setTimeout(next, 600 + text.length * 450);   // 有的浏览器不触发 onend，到时间也接着读
   speechSynthesis.speak(u);
 }
-function say(text) {
-  if (!text) return;
-  if (noAudioFile.has(text)) return tts(text);
+function playOne(text, then) {
+  if (noAudioFile.has(text)) return tts(text, then);
   const a = new Audio("audio/" + encodeURIComponent(text) + ".mp3");
-  let done = false;
-  const fail = () => { if (done) return; done = true; noAudioFile.add(text); tts(text); };
+  let failed = false;
+  const fail = () => { if (failed) return; failed = true; noAudioFile.add(text); tts(text, then); };
   a.onerror = fail;
+  a.onended = () => then && then();
   a.play().catch(fail);
+}
+let seqId = 0;
+function speakSeq(list) {          // 一句读完再读下一句；有新的要读就打断旧的
+  const id = ++seqId;
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  const go = i => { if (id === seqId && i < list.length) playOne(list[i], () => go(i + 1)); };
+  go(0);
+}
+const say = text => text && speakSeq([text]);
+
+/* 「叮」和「咚」两个小音效（不用声音文件） */
+let actx = null;
+function chime(ok) {
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const notes = ok ? [[784, 0], [1047, .12], [1319, .24]] : [[330, 0], [220, .16]];
+    for (const [f, at] of notes) {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = ok ? "sine" : "triangle"; o.frequency.value = f;
+      const t0 = actx.currentTime + at;
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.35, t0 + .02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + (ok ? .35 : .3));
+      o.connect(g).connect(actx.destination); o.start(t0); o.stop(t0 + .4);
+    }
+  } catch {}
+}
+
+/* 熊猫：happy 笑脸 / cry 哭脸 / normal 普通 */
+function pandaSVG(mood) {
+  const K = "#2B2B2B";
+  const eyes = mood === "happy"
+    ? `<path d="M58 99 Q70 84 82 99" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M118 99 Q130 84 142 99" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>`
+    : mood === "cry"
+    ? `<path d="M58 92 Q70 104 82 92" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M118 92 Q130 104 142 92" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+       <path d="M64 108 q-9 16 0 24 q9 -8 0 -24z" fill="#5BC0F8"/><path d="M136 108 q-9 16 0 24 q9 -8 0 -24z" fill="#5BC0F8"/>`
+    : `<circle cx="72" cy="96" r="9" fill="#fff"/><circle cx="73" cy="97" r="5" fill="${K}"/><circle cx="75" cy="94" r="2" fill="#fff"/>
+       <circle cx="128" cy="96" r="9" fill="#fff"/><circle cx="127" cy="97" r="5" fill="${K}"/><circle cx="129" cy="94" r="2" fill="#fff"/>`;
+  const mouth = mood === "happy"
+    ? `<path d="M80 124 Q100 154 120 124 Z" fill="#9B2C2C" stroke="${K}" stroke-width="4" stroke-linejoin="round"/><ellipse cx="100" cy="139" rx="9" ry="5" fill="#FF8FA3"/>`
+    : mood === "cry"
+    ? `<path d="M84 142 Q100 126 116 142" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>`
+    : `<path d="M88 127 Q100 139 112 127" stroke="${K}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  return `<svg viewBox="0 0 200 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="熊猫">
+    <circle cx="46" cy="44" r="25" fill="${K}"/><circle cx="154" cy="44" r="25" fill="${K}"/>
+    <ellipse cx="100" cy="104" rx="80" ry="72" fill="#fff" stroke="${K}" stroke-width="5"/>
+    <ellipse cx="70" cy="97" rx="20" ry="25" transform="rotate(-25 70 97)" fill="${K}"/>
+    <ellipse cx="130" cy="97" rx="20" ry="25" transform="rotate(25 130 97)" fill="${K}"/>
+    ${eyes}
+    <ellipse cx="100" cy="115" rx="10" ry="7" fill="${K}"/>
+    <circle cx="50" cy="126" r="11" fill="#FF9EB1" opacity=".6"/><circle cx="150" cy="126" r="11" fill="#FF9EB1" opacity=".6"/>
+    ${mouth}
+    <text x="134" y="46" font-size="40" transform="rotate(20 152 30)" style="font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif">🍁</text>
+  </svg>`;
+}
+
+/* 答对：笑脸 + 星星 +「太棒了」再读答案；答错：哭脸 +「再想想」 */
+let fbTimer = null;
+function feedback(ok, thenSay) {
+  const fb = $("fb");
+  clearTimeout(fbTimer);
+  fb.className = ok ? "ok" : "bad";
+  fb.querySelector(".fbpanda").innerHTML = pandaSVG(ok ? "happy" : "cry");
+  fb.querySelector(".fbtext").textContent = ok ? "太棒了！" : "再想想～";
+  const box = fb.querySelector(".fbbox");
+  box.style.animation = "none"; void box.offsetWidth; box.style.animation = "";
+  chime(ok);
+  setTimeout(() => speakSeq(ok ? ["太棒了", thenSay].filter(Boolean) : ["再想想"]), 250);
+  if (ok) for (let k = 0; k < 16; k++) {
+    const s = document.createElement("span");
+    s.className = "spark"; s.textContent = ["⭐", "🌟", "✨", "🍁"][k % 4];
+    const a = (k / 16) * Math.PI * 2, r = 28 + Math.random() * 14;
+    s.style.left = "50vw"; s.style.top = "45vh"; s.style.fontSize = 4 + Math.random() * 3 + "vh";
+    s.style.setProperty("--dx", Math.cos(a) * r + "vw"); s.style.setProperty("--dy", Math.sin(a) * r + "vh");
+    document.body.appendChild(s); setTimeout(() => s.remove(), 1100);
+  }
+  fbTimer = setTimeout(() => { fb.classList.add("out"); fbTimer = setTimeout(() => fb.className = "hidden", 300); }, ok ? 1300 : 1100);
 }
 
 /* ---------- 设置页 ---------- */
@@ -687,8 +829,8 @@ function act(a) {
 function pick(k) {
   if (!G || G.mode !== "quiz" || G.revealed) return;
   const q = G.items[G.i]; if (k >= q.opts.length) return;
-  if (q.opts[k].right) act("reveal");
-  else { G.tried.add(k); render(); }
+  if (q.opts[k].right) { G.revealed = true; render(); feedback(true, q.say); }
+  else { G.tried.add(k); render(); feedback(false); }
 }
 // 每队每题可以各加一分；再点一次撤销。加完分由老师按「下一题」
 function award(i) {
@@ -709,12 +851,12 @@ function flip(i) {
   G.flips++;
   const [a, b] = G.open; G.open = [];
   if (a.e === b.e) {
-    a.done = b.done = true; G.last = a.e; say(a.e.word);
+    a.done = b.done = true; G.last = a.e; feedback(true, a.e.word);
     if (G.answer === "team") G.scores[G.turn]++;
     render();
-    if (G.cards.every(x => x.done)) setTimeout(finish, 1400);
+    if (G.cards.every(x => x.done)) setTimeout(finish, 2600);
   } else {
-    a.miss = b.miss = true; G.busy = true; render();
+    a.miss = b.miss = true; G.busy = true; render(); feedback(false);
     setTimeout(() => {
       a.up = b.up = a.miss = b.miss = false; G.busy = false;
       if (G.answer === "team") G.turn = (G.turn + 1) % G.scores.length;
@@ -742,7 +884,7 @@ function home() { G = null; if ("speechSynthesis" in window) speechSynthesis.can
 function finish() {
   if (!G) return;
   const hard = [...G.hardThisRound];
-  let html = "";
+  let html = `<div class="endpanda">${pandaSVG("happy")}</div>`;
   if (G.mode !== "flash" && G.answer === "team") {
     const max = Math.max(...G.scores);
     const winners = G.scores.map((p, i) => p === max ? S.teamNames[i] : null).filter(Boolean);
@@ -785,6 +927,15 @@ document.addEventListener("keydown", ev => {
 });
 $("help").addEventListener("click", () => $("help").classList.add("hidden"));
 
+$("mascot").innerHTML = pandaSVG("normal");
+$("scenery").innerHTML =
+  [[8, 16, 70], [20, 10, 95], [32, 20, 120], [14, 12, 150]].map(([top, w, dur], i) =>
+    `<span class="cloud" style="top:${top}vh;width:${w}vh;animation-duration:${dur}s;animation-delay:-${i * 37}s"><svg viewBox="0 0 120 60" aria-hidden="true"><path d="M22 52 Q2 52 6 37 Q10 24 26 27 Q30 6 54 11 Q70 0 86 16 Q112 12 112 34 Q120 52 100 52 Z" fill="#fff"/></svg></span>`).join("") +
+  `<svg viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
+     <path d="M0 140 L160 60 L260 120 L420 30 L560 130 L700 50 L860 120 L1000 40 L1200 130 L1200 200 L0 200Z" fill="#D7ECF7"/>
+     <path d="M420 30 L470 70 L445 66 L420 80 L398 64 L378 72Z M1000 40 L1046 78 L1022 74 L1000 86 L978 72 L958 80Z M160 60 L200 92 L178 88 L160 98 L142 86Z" fill="#fff"/>
+     <path d="M0 170 Q150 130 300 165 T600 160 T900 165 T1200 155 L1200 200 L0 200Z" fill="#F4FAFD"/>
+   </svg>`;
 renderSetup();
 </script>
 </body>
