@@ -416,6 +416,7 @@ let CUSTOM = load(CKEY, null);
 if (!CUSTOM || !Array.isArray(CUSTOM.lists)) CUSTOM = { nextId: 1, lists: [] };
 const saveCustom = () => store(CKEY, CUSTOM);
 const BUILTIN_WORDS = new Set(ALL.map(e => e.word));
+const BUILTIN_PY = new Map(ALL.map(e => [e.word, e.pinyin]));   // 字库里的字录音是按这个读音录的
 let CUSTOM_WORDS = [], CUSTOM_DECOMP = [], CUSTOM_SENT = [];
 const splitTokens = s => String(s || "").split(/[\s,，、;；/]+/).filter(t => /[㐀-鿿]/.test(t));
 const cleanItem = it => ({ word: "", pinyin: "", english: "", pic: "", example: "", example_pinyin: "", parts: "", ...it });
@@ -434,8 +435,8 @@ function rebuildCustom() {
     const seen = new Set();
     for (const raw of l.items) {
       const it = cleanItem(raw);
-      if (!itemReady(it) || seen.has(it.word)) continue;
-      seen.add(it.word);
+      if (!itemReady(it) || seen.has(it.word + "|" + it.pinyin)) continue;   // 同一个字不同读音（得 de / děi）可以都留着
+      seen.add(it.word + "|" + it.pinyin);
       const e = { level: CUSTOM_LEVEL, group: l.id, group_name: l.name, word: it.word, pinyin: it.pinyin, english: it.english,
                   pic: it.pic, example: it.example, example_pinyin: it.example_pinyin, note: "", custom: true };
       ALL.push(e);
@@ -545,17 +546,23 @@ function pyKey(py) {                // hǎo → hao3，lǜ → lv4，ma → ma5�
   base = base.replace(/ü|u:/g, "v");
   return /^[a-z]+$/.test(base) ? base + tone : null;
 }
-function audioURL(text) {
-  if (RECORDED.has(text)) return "audio/" + encodeURIComponent(text) + ".mp3";
-  const e = byWord.get(text), k = e && [...text].length === 1 && pyKey(e.pinyin);
-  return k ? "audio/py/" + k + ".mp3" : null;
+// 要读的东西：一段文字，或者 { text, py }（单个字带上拼音，多音字才能读对）
+const sayOf = e => e ? { text: e.word, py: e.pinyin } : null;
+function audioURL(text, py) {
+  const single = [...text].length === 1;
+  if (single && !py) py = byWord.get(text)?.pinyin;
+  if (RECORDED.has(text) && (!single || !py || BUILTIN_PY.get(text) === py)) return "audio/" + encodeURIComponent(text) + ".mp3";
+  const k = single && py && pyKey(py);
+  if (k) return "audio/py/" + k + ".mp3";
+  return RECORDED.has(text) ? "audio/" + encodeURIComponent(text) + ".mp3" : null;
 }
-function playOne(text, then) {
-  const url = audioURL(text);
-  if (!url || noAudioFile.has(text)) return tts(text, then);
+function playOne(item, then) {
+  const text = typeof item === "string" ? item : item.text;
+  const url = audioURL(text, item.py);
+  if (!url || noAudioFile.has(url)) return tts(text, then);
   const a = new Audio(url);
   let failed = false;
-  const fail = () => { if (failed) return; failed = true; noAudioFile.add(text); tts(text, then); };
+  const fail = () => { if (failed) return; failed = true; noAudioFile.add(url); tts(text, then); };
   a.onerror = fail;
   a.onended = () => then && then();
   a.play().catch(fail);
@@ -923,7 +930,7 @@ $("importFile").addEventListener("change", async ev => {
 const maxKey = () => key(S.level, Math.max(0, ...S.groups));        // 学到哪里
 function selectedPool() {
   const out = [], seen = new Set();
-  const add = e => { if (e && !seen.has(e.word)) { seen.add(e.word); out.push(e); } };
+  const add = e => { const k = e && e.word + "|" + e.pinyin; if (e && !seen.has(k)) { seen.add(k); out.push(e); } };
   ALL.filter(e => e.level === S.level && S.groups.includes(e.group)).forEach(add);
   if (S.hard) for (const w of hardSet) add(byWord.get(w));
   return out;
@@ -987,7 +994,7 @@ function qBasic(t, type) {          // 选一选、听一听
   if (type === "c2m") prompt = rev => `<div class="bighz">${esc(t.word)}</div><div class="py">${S.showPy || rev ? esc(t.pinyin) : ""}</div>`;
   else if (type === "m2c") prompt = () => picHTML(t.pic, "bigpic") + `<div class="bigen">${esc(t.english)}</div>`;
   else prompt = () => `<button class="speaker" data-act="say" title="再听一遍（S）">🔊</button>`;
-  return { kind: type, target: t, say: t.word, autoSay: type === "listen", prompt, opts,
+  return { kind: type, target: t, say: sayOf(t), autoSay: type === "listen", prompt, opts,
            optStyle: type === "c2m" ? "mean" : "hz",
            info: `<span class="hz">${esc(t.word)}</span> ${esc(t.pinyin)} · ${esc(t.english)}　|　` + infoLine(t) };
 }
@@ -1023,7 +1030,7 @@ function qRadical(d) {              // 偏旁拼字：看意思找缺的偏旁
   // ？ + 马 → mom  选偏旁
   const radOpts = Object.keys(DATA.radicals).filter(r => r !== rad && !radCombos.has(d.rad === 0 ? r + other : other + r));
   const chosen = [rad, ...shuffle(radOpts).slice(0, 3)];
-  return { kind: "rad2", target: ch, say: ch.word, optStyle: "rad",
+  return { kind: "rad2", target: ch, say: sayOf(ch), optStyle: "rad",
     prompt: rev => `<div class="eq">${d.rad === 0 ? part(rad, rev, true) + `<span class="sign">＋</span>` + part(other) : part(other) + `<span class="sign">＋</span>` + part(rad, rev, true)}
         <span class="sign">＝</span>${rev ? `<span class="part" style="color:#2A9D5C">${esc(ch.word)}</span>` : ""}
         <span class="mean">${picHTML(ch.pic, "bigpic mid")}<span class="bigen mid">${esc(ch.english)}</span></span></div>
@@ -1192,7 +1199,7 @@ function renderMatch() {
 function act(a) {
   if (!G) return;
   const cur = curTarget();
-  if (a === "say") return say(G.mode === "quiz" ? G.items[G.i].say : cur?.word);
+  if (a === "say") return say(G.mode === "quiz" ? G.items[G.i].say : sayOf(cur));
   if (a === "hard") {
     if (!cur) return;
     if (hardSet.has(cur.word)) { hardSet.delete(cur.word); G.hardThisRound.delete(cur.word); }
@@ -1201,7 +1208,7 @@ function act(a) {
   }
   if (G.mode === "match") return;
   if (G.mode === "flash") {
-    if (a === "reveal") { if (!G.flipped) { G.flipped = true; say(cur.word); render(); } else act("next"); }
+    if (a === "reveal") { if (!G.flipped) { G.flipped = true; say(sayOf(cur)); render(); } else act("next"); }
     else if (a === "next") { if (!G.flipped) return act("reveal"); if (G.i + 1 >= G.items.length) return finish(); G.i++; G.flipped = false; render(); }
     else if (a === "prev" && G.i > 0) { G.i--; G.flipped = false; render(); }
     return;
@@ -1234,11 +1241,11 @@ function flip(i) {
   const c = G.cards[i];
   if (G.busy || c.up || c.done) return;
   c.up = true; G.open.push(c);
-  if (G.open.length < 2) { say(c.e.word); return render(); }
+  if (G.open.length < 2) { say(sayOf(c.e)); return render(); }
   G.flips++;
   const [a, b] = G.open; G.open = [];
   if (a.e === b.e) {
-    a.done = b.done = true; G.last = a.e; feedback(true, a.e.word);
+    a.done = b.done = true; G.last = a.e; feedback(true, sayOf(a.e));
     if (G.answer === "team") G.scores[G.turn]++;
     render();
     if (G.cards.every(x => x.done)) setTimeout(finish, 2600);

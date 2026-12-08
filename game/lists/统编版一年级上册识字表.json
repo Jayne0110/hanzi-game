@@ -1,0 +1,2611 @@
+{
+ "app": "hanzi-game",
+ "version": 1,
+ "source": "统编版小学语文一年级识字表（2024 修订版）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
+ "lists": [
+  {
+   "name": "一上 第一单元 识字",
+   "items": [
+    {
+     "word": "天",
+     "pinyin": "tiān",
+     "english": "sky; day",
+     "pic": "",
+     "example": "天上",
+     "example_pinyin": "tiānshang",
+     "parts": ""
+    },
+    {
+     "word": "地",
+     "pinyin": "dì",
+     "english": "ground",
+     "pic": "",
+     "example": "地上",
+     "example_pinyin": "dìshang",
+     "parts": "土+也"
+    },
+    {
+     "word": "人",
+     "pinyin": "rén",
+     "english": "person",
+     "pic": "🧍",
+     "example": "大人",
+     "example_pinyin": "dàren",
+     "parts": ""
+    },
+    {
+     "word": "你",
+     "pinyin": "nǐ",
+     "english": "you",
+     "pic": "",
+     "example": "你好",
+     "example_pinyin": "nǐ hǎo",
+     "parts": "亻+尔"
+    },
+    {
+     "word": "我",
+     "pinyin": "wǒ",
+     "english": "I; me",
+     "pic": "",
+     "example": "我们",
+     "example_pinyin": "wǒmen",
+     "parts": ""
+    },
+    {
+     "word": "他",
+     "pinyin": "tā",
+     "english": "he",
+     "pic": "",
+     "example": "他们",
+     "example_pinyin": "tāmen",
+     "parts": "亻+也"
+    },
+    {
+     "word": "一",
+     "pinyin": "yī",
+     "english": "one",
+     "pic": "1",
+     "example": "一个",
+     "example_pinyin": "yí gè",
+     "parts": ""
+    },
+    {
+     "word": "二",
+     "pinyin": "èr",
+     "english": "two (counting)",
+     "pic": "2",
+     "example": "二十",
+     "example_pinyin": "èr shí",
+     "parts": ""
+    },
+    {
+     "word": "三",
+     "pinyin": "sān",
+     "english": "three",
+     "pic": "3",
+     "example": "三天",
+     "example_pinyin": "sān tiān",
+     "parts": ""
+    },
+    {
+     "word": "四",
+     "pinyin": "sì",
+     "english": "four",
+     "pic": "4",
+     "example": "四月",
+     "example_pinyin": "sì yuè",
+     "parts": ""
+    },
+    {
+     "word": "五",
+     "pinyin": "wǔ",
+     "english": "five",
+     "pic": "5",
+     "example": "五个",
+     "example_pinyin": "wǔ gè",
+     "parts": ""
+    },
+    {
+     "word": "上",
+     "pinyin": "shàng",
+     "english": "up; on",
+     "pic": "⬆️",
+     "example": "上山",
+     "example_pinyin": "shàng shān",
+     "parts": ""
+    },
+    {
+     "word": "下",
+     "pinyin": "xià",
+     "english": "down; below",
+     "pic": "⬇️",
+     "example": "下雨",
+     "example_pinyin": "xià yǔ",
+     "parts": ""
+    },
+    {
+     "word": "口",
+     "pinyin": "kǒu",
+     "english": "mouth",
+     "pic": "👄",
+     "example": "口水",
+     "example_pinyin": "kǒushuǐ",
+     "parts": ""
+    },
+    {
+     "word": "耳",
+     "pinyin": "ěr",
+     "english": "ear",
+     "pic": "👂",
+     "example": "耳朵",
+     "example_pinyin": "ěrduo",
+     "parts": ""
+    },
+    {
+     "word": "目",
+     "pinyin": "mù",
+     "english": "eye",
+     "pic": "👁️",
+     "example": "目光",
+     "example_pinyin": "mùguāng",
+     "parts": ""
+    },
+    {
+     "word": "手",
+     "pinyin": "shǒu",
+     "english": "hand",
+     "pic": "✋",
+     "example": "小手",
+     "example_pinyin": "xiǎo shǒu",
+     "parts": ""
+    },
+    {
+     "word": "足",
+     "pinyin": "zú",
+     "english": "foot",
+     "pic": "🦶",
+     "example": "足球",
+     "example_pinyin": "zúqiú",
+     "parts": ""
+    },
+    {
+     "word": "站",
+     "pinyin": "zhàn",
+     "english": "to stand",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "坐",
+     "pinyin": "zuò",
+     "english": "to sit",
+     "pic": "",
+     "example": "坐下",
+     "example_pinyin": "zuòxia",
+     "parts": ""
+    },
+    {
+     "word": "日",
+     "pinyin": "rì",
+     "english": "sun",
+     "pic": "☀️",
+     "example": "日出",
+     "example_pinyin": "rì chū",
+     "parts": ""
+    },
+    {
+     "word": "月",
+     "pinyin": "yuè",
+     "english": "moon",
+     "pic": "🌙",
+     "example": "月亮",
+     "example_pinyin": "yuèliang",
+     "parts": ""
+    },
+    {
+     "word": "山",
+     "pinyin": "shān",
+     "english": "mountain",
+     "pic": "⛰️",
+     "example": "大山",
+     "example_pinyin": "dà shān",
+     "parts": ""
+    },
+    {
+     "word": "川",
+     "pinyin": "chuān",
+     "english": "river",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "水",
+     "pinyin": "shuǐ",
+     "english": "water",
+     "pic": "💧",
+     "example": "喝水",
+     "example_pinyin": "hē shuǐ",
+     "parts": ""
+    },
+    {
+     "word": "火",
+     "pinyin": "huǒ",
+     "english": "fire",
+     "pic": "🔥",
+     "example": "大火",
+     "example_pinyin": "dà huǒ",
+     "parts": ""
+    },
+    {
+     "word": "田",
+     "pinyin": "tián",
+     "english": "field",
+     "pic": "🌾",
+     "example": "田地",
+     "example_pinyin": "tiándì",
+     "parts": ""
+    },
+    {
+     "word": "禾",
+     "pinyin": "hé",
+     "english": "young rice plant",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "六",
+     "pinyin": "liù",
+     "english": "six",
+     "pic": "6",
+     "example": "六月",
+     "example_pinyin": "liù yuè",
+     "parts": ""
+    },
+    {
+     "word": "七",
+     "pinyin": "qī",
+     "english": "seven",
+     "pic": "7",
+     "example": "七天",
+     "example_pinyin": "qī tiān",
+     "parts": ""
+    },
+    {
+     "word": "八",
+     "pinyin": "bā",
+     "english": "eight",
+     "pic": "8",
+     "example": "八个",
+     "example_pinyin": "bā gè",
+     "parts": ""
+    },
+    {
+     "word": "九",
+     "pinyin": "jiǔ",
+     "english": "nine",
+     "pic": "9",
+     "example": "九月",
+     "example_pinyin": "jiǔ yuè",
+     "parts": ""
+    },
+    {
+     "word": "十",
+     "pinyin": "shí",
+     "english": "ten",
+     "pic": "10",
+     "example": "十月",
+     "example_pinyin": "shí yuè",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第二单元 汉语拼音",
+   "items": [
+    {
+     "word": "爸",
+     "pinyin": "bà",
+     "english": "dad",
+     "pic": "",
+     "example": "爸爸",
+     "example_pinyin": "bàba",
+     "parts": ""
+    },
+    {
+     "word": "妈",
+     "pinyin": "mā",
+     "english": "mom",
+     "pic": "",
+     "example": "妈妈",
+     "example_pinyin": "māma",
+     "parts": "女+马"
+    },
+    {
+     "word": "大",
+     "pinyin": "dà",
+     "english": "big",
+     "pic": "",
+     "example": "大山",
+     "example_pinyin": "dà shān",
+     "parts": ""
+    },
+    {
+     "word": "马",
+     "pinyin": "mǎ",
+     "english": "horse",
+     "pic": "🐴",
+     "example": "小马",
+     "example_pinyin": "xiǎo mǎ",
+     "parts": ""
+    },
+    {
+     "word": "路",
+     "pinyin": "lù",
+     "english": "road",
+     "pic": "",
+     "example": "马路",
+     "example_pinyin": "mǎlù",
+     "parts": "⻊+各"
+    },
+    {
+     "word": "土",
+     "pinyin": "tǔ",
+     "english": "soil; earth",
+     "pic": "",
+     "example": "土地",
+     "example_pinyin": "tǔdì",
+     "parts": ""
+    },
+    {
+     "word": "本",
+     "pinyin": "běn",
+     "english": "book; (measure word)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "学",
+     "pinyin": "xué",
+     "english": "learn",
+     "pic": "",
+     "example": "上学",
+     "example_pinyin": "shàng xué",
+     "parts": ""
+    },
+    {
+     "word": "校",
+     "pinyin": "xiào",
+     "english": "school",
+     "pic": "",
+     "example": "学校",
+     "example_pinyin": "xuéxiào",
+     "parts": "木+交"
+    },
+    {
+     "word": "班",
+     "pinyin": "bān",
+     "english": "class",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "级",
+     "pinyin": "jí",
+     "english": "grade; level",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "姓",
+     "pinyin": "xìng",
+     "english": "family name",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "名",
+     "pinyin": "míng",
+     "english": "name",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "王",
+     "pinyin": "wáng",
+     "english": "king",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第三单元 汉语拼音",
+   "items": [
+    {
+     "word": "哥",
+     "pinyin": "gē",
+     "english": "older brother",
+     "pic": "",
+     "example": "哥哥",
+     "example_pinyin": "gēge",
+     "parts": ""
+    },
+    {
+     "word": "弟",
+     "pinyin": "dì",
+     "english": "younger brother",
+     "pic": "",
+     "example": "弟弟",
+     "example_pinyin": "dìdi",
+     "parts": ""
+    },
+    {
+     "word": "画",
+     "pinyin": "huà",
+     "english": "draw",
+     "pic": "",
+     "example": "画画",
+     "example_pinyin": "huà huà",
+     "parts": ""
+    },
+    {
+     "word": "花",
+     "pinyin": "huā",
+     "english": "flower",
+     "pic": "",
+     "example": "红花",
+     "example_pinyin": "hóng huā",
+     "parts": "艹+化"
+    },
+    {
+     "word": "打",
+     "pinyin": "dǎ",
+     "english": "to hit; to play",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "棋",
+     "pinyin": "qí",
+     "english": "chess",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "积",
+     "pinyin": "jī",
+     "english": "to build up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "木",
+     "pinyin": "mù",
+     "english": "wood",
+     "pic": "🌳",
+     "example": "木头",
+     "example_pinyin": "mùtou",
+     "parts": ""
+    },
+    {
+     "word": "字",
+     "pinyin": "zì",
+     "english": "character",
+     "pic": "",
+     "example": "写字",
+     "example_pinyin": "xiě zì",
+     "parts": "宀+子"
+    },
+    {
+     "word": "词",
+     "pinyin": "cí",
+     "english": "word",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "句",
+     "pinyin": "jù",
+     "english": "sentence",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "子",
+     "pinyin": "zǐ",
+     "english": "child",
+     "pic": "🧒",
+     "example": "孩子",
+     "example_pinyin": "háizi",
+     "parts": ""
+    },
+    {
+     "word": "桌",
+     "pinyin": "zhuō",
+     "english": "table",
+     "pic": "",
+     "example": "桌子",
+     "example_pinyin": "zhuōzi",
+     "parts": ""
+    },
+    {
+     "word": "纸",
+     "pinyin": "zhǐ",
+     "english": "paper",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "读",
+     "pinyin": "dú",
+     "english": "read",
+     "pic": "",
+     "example": "读书",
+     "example_pinyin": "dú shū",
+     "parts": "讠+卖"
+    },
+    {
+     "word": "书",
+     "pinyin": "shū",
+     "english": "book",
+     "pic": "📖",
+     "example": "看书",
+     "example_pinyin": "kàn shū",
+     "parts": ""
+    },
+    {
+     "word": "鱼",
+     "pinyin": "yú",
+     "english": "fish",
+     "pic": "🐟",
+     "example": "大鱼",
+     "example_pinyin": "dà yú",
+     "parts": ""
+    },
+    {
+     "word": "鸭",
+     "pinyin": "yā",
+     "english": "duck",
+     "pic": "",
+     "example": "小鸭",
+     "example_pinyin": "xiǎo yā",
+     "parts": "甲+鸟"
+    },
+    {
+     "word": "乌",
+     "pinyin": "wū",
+     "english": "black (as in 乌鸦: crow)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "鸦",
+     "pinyin": "yā",
+     "english": "crow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "午",
+     "pinyin": "wǔ",
+     "english": "noon",
+     "pic": "",
+     "example": "中午",
+     "example_pinyin": "zhōngwǔ",
+     "parts": ""
+    },
+    {
+     "word": "星",
+     "pinyin": "xīng",
+     "english": "star",
+     "pic": "",
+     "example": "星星",
+     "example_pinyin": "xīngxing",
+     "parts": ""
+    },
+    {
+     "word": "期",
+     "pinyin": "qī",
+     "english": "period (as in 星期: week)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "语",
+     "pinyin": "yǔ",
+     "english": "language",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "文",
+     "pinyin": "wén",
+     "english": "writing; language",
+     "pic": "",
+     "example": "中文",
+     "example_pinyin": "Zhōngwén",
+     "parts": ""
+    },
+    {
+     "word": "数",
+     "pinyin": "shù",
+     "english": "number",
+     "pic": "",
+     "example": "数学",
+     "example_pinyin": "shùxué",
+     "parts": ""
+    },
+    {
+     "word": "写",
+     "pinyin": "xiě",
+     "english": "write",
+     "pic": "",
+     "example": "写字",
+     "example_pinyin": "xiě zì",
+     "parts": ""
+    },
+    {
+     "word": "会",
+     "pinyin": "huì",
+     "english": "can; to be able to",
+     "pic": "",
+     "example": "会说",
+     "example_pinyin": "huì shuō",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第四单元 汉语拼音",
+   "items": [
+    {
+     "word": "白",
+     "pinyin": "bái",
+     "english": "white",
+     "pic": "",
+     "example": "白云",
+     "example_pinyin": "bái yún",
+     "parts": ""
+    },
+    {
+     "word": "菜",
+     "pinyin": "cài",
+     "english": "vegetable; dish",
+     "pic": "",
+     "example": "白菜",
+     "example_pinyin": "báicài",
+     "parts": "艹+采"
+    },
+    {
+     "word": "西",
+     "pinyin": "xī",
+     "english": "west",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "瓜",
+     "pinyin": "guā",
+     "english": "melon",
+     "pic": "🍈",
+     "example": "西瓜",
+     "example_pinyin": "xīguā",
+     "parts": ""
+    },
+    {
+     "word": "果",
+     "pinyin": "guǒ",
+     "english": "fruit",
+     "pic": "🍓",
+     "example": "水果",
+     "example_pinyin": "shuǐguǒ",
+     "parts": ""
+    },
+    {
+     "word": "小",
+     "pinyin": "xiǎo",
+     "english": "small",
+     "pic": "",
+     "example": "小鸟",
+     "example_pinyin": "xiǎo niǎo",
+     "parts": ""
+    },
+    {
+     "word": "桥",
+     "pinyin": "qiáo",
+     "english": "bridge",
+     "pic": "",
+     "example": "大桥",
+     "example_pinyin": "dà qiáo",
+     "parts": "木+乔"
+    },
+    {
+     "word": "流",
+     "pinyin": "liú",
+     "english": "to flow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "柳",
+     "pinyin": "liǔ",
+     "english": "willow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "开",
+     "pinyin": "kāi",
+     "english": "open",
+     "pic": "",
+     "example": "开门",
+     "example_pinyin": "kāi mén",
+     "parts": ""
+    },
+    {
+     "word": "雪",
+     "pinyin": "xuě",
+     "english": "snow",
+     "pic": "",
+     "example": "下雪",
+     "example_pinyin": "xià xuě",
+     "parts": ""
+    },
+    {
+     "word": "夜",
+     "pinyin": "yè",
+     "english": "night",
+     "pic": "",
+     "example": "夜里",
+     "example_pinyin": "yèli",
+     "parts": ""
+    },
+    {
+     "word": "色",
+     "pinyin": "sè",
+     "english": "color",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "美",
+     "pinyin": "měi",
+     "english": "beautiful",
+     "pic": "",
+     "example": "很美",
+     "example_pinyin": "hěn měi",
+     "parts": ""
+    },
+    {
+     "word": "蓝",
+     "pinyin": "lán",
+     "english": "blue",
+     "pic": "",
+     "example": "蓝天",
+     "example_pinyin": "lán tiān",
+     "parts": ""
+    },
+    {
+     "word": "云",
+     "pinyin": "yún",
+     "english": "cloud",
+     "pic": "☁️",
+     "example": "白云",
+     "example_pinyin": "bái yún",
+     "parts": ""
+    },
+    {
+     "word": "草",
+     "pinyin": "cǎo",
+     "english": "grass",
+     "pic": "",
+     "example": "小草",
+     "example_pinyin": "xiǎo cǎo",
+     "parts": "艹+早"
+    },
+    {
+     "word": "原",
+     "pinyin": "yuán",
+     "english": "plain (as in 草原: grassland)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "冰",
+     "pinyin": "bīng",
+     "english": "ice",
+     "pic": "🧊",
+     "example": "冰球",
+     "example_pinyin": "bīngqiú",
+     "parts": "冫+水"
+    },
+    {
+     "word": "自",
+     "pinyin": "zì",
+     "english": "self; from",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "行",
+     "pinyin": "xíng",
+     "english": "to go; OK",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "车",
+     "pinyin": "chē",
+     "english": "car",
+     "pic": "🚗",
+     "example": "开车",
+     "example_pinyin": "kāi chē",
+     "parts": ""
+    },
+    {
+     "word": "晚",
+     "pinyin": "wǎn",
+     "english": "evening; late",
+     "pic": "",
+     "example": "晚上",
+     "example_pinyin": "wǎnshang",
+     "parts": "日+免"
+    },
+    {
+     "word": "昨",
+     "pinyin": "zuó",
+     "english": "yesterday",
+     "pic": "",
+     "example": "昨天",
+     "example_pinyin": "zuótiān",
+     "parts": "日+乍"
+    },
+    {
+     "word": "今",
+     "pinyin": "jīn",
+     "english": "today (今天)",
+     "pic": "",
+     "example": "今天",
+     "example_pinyin": "jīntiān",
+     "parts": ""
+    },
+    {
+     "word": "明",
+     "pinyin": "míng",
+     "english": "tomorrow (明天)",
+     "pic": "",
+     "example": "明天",
+     "example_pinyin": "míngtiān",
+     "parts": "日+月"
+    },
+    {
+     "word": "个",
+     "pinyin": "gè",
+     "english": "(measure word)",
+     "pic": "",
+     "example": "一个",
+     "example_pinyin": "yí gè",
+     "parts": ""
+    },
+    {
+     "word": "这",
+     "pinyin": "zhè",
+     "english": "this",
+     "pic": "",
+     "example": "这个",
+     "example_pinyin": "zhège",
+     "parts": "辶+文"
+    },
+    {
+     "word": "去",
+     "pinyin": "qù",
+     "english": "go",
+     "pic": "",
+     "example": "出去",
+     "example_pinyin": "chūqu",
+     "parts": ""
+    },
+    {
+     "word": "年",
+     "pinyin": "nián",
+     "english": "year",
+     "pic": "",
+     "example": "新年",
+     "example_pinyin": "xīnnián",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第五单元 阅读",
+   "items": [
+    {
+     "word": "秋",
+     "pinyin": "qiū",
+     "english": "autumn",
+     "pic": "",
+     "example": "秋天",
+     "example_pinyin": "qiūtiān",
+     "parts": ""
+    },
+    {
+     "word": "气",
+     "pinyin": "qì",
+     "english": "air; weather",
+     "pic": "",
+     "example": "天气",
+     "example_pinyin": "tiānqì",
+     "parts": ""
+    },
+    {
+     "word": "了",
+     "pinyin": "le",
+     "english": "(done; already)",
+     "pic": "",
+     "example": "好了",
+     "example_pinyin": "hǎo le",
+     "parts": ""
+    },
+    {
+     "word": "树",
+     "pinyin": "shù",
+     "english": "tree",
+     "pic": "",
+     "example": "大树",
+     "example_pinyin": "dà shù",
+     "parts": "木+对"
+    },
+    {
+     "word": "叶",
+     "pinyin": "yè",
+     "english": "leaf",
+     "pic": "",
+     "example": "树叶",
+     "example_pinyin": "shùyè",
+     "parts": "口+十"
+    },
+    {
+     "word": "黄",
+     "pinyin": "huáng",
+     "english": "yellow",
+     "pic": "",
+     "example": "黄色",
+     "example_pinyin": "huángsè",
+     "parts": ""
+    },
+    {
+     "word": "片",
+     "pinyin": "piàn",
+     "english": "piece; slice",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "从",
+     "pinyin": "cóng",
+     "english": "from",
+     "pic": "",
+     "example": "从前",
+     "example_pinyin": "cóngqián",
+     "parts": ""
+    },
+    {
+     "word": "来",
+     "pinyin": "lái",
+     "english": "come",
+     "pic": "",
+     "example": "出来",
+     "example_pinyin": "chūlai",
+     "parts": ""
+    },
+    {
+     "word": "飞",
+     "pinyin": "fēi",
+     "english": "fly",
+     "pic": "✈️",
+     "example": "飞机",
+     "example_pinyin": "fēijī",
+     "parts": ""
+    },
+    {
+     "word": "江",
+     "pinyin": "jiāng",
+     "english": "river",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "南",
+     "pinyin": "nán",
+     "english": "south",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "可",
+     "pinyin": "kě",
+     "english": "can; may",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "采",
+     "pinyin": "cǎi",
+     "english": "to pick",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "莲",
+     "pinyin": "lián",
+     "english": "lotus",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "戏",
+     "pinyin": "xì",
+     "english": "to play",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "间",
+     "pinyin": "jiān",
+     "english": "between; room",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "东",
+     "pinyin": "dōng",
+     "english": "east",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "北",
+     "pinyin": "běi",
+     "english": "north",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "的",
+     "pinyin": "de",
+     "english": "of; 's",
+     "pic": "",
+     "example": "我的",
+     "example_pinyin": "wǒ de",
+     "parts": ""
+    },
+    {
+     "word": "家",
+     "pinyin": "jiā",
+     "english": "home; family",
+     "pic": "",
+     "example": "我家",
+     "example_pinyin": "wǒ jiā",
+     "parts": "宀+豕"
+    },
+    {
+     "word": "鸡",
+     "pinyin": "jī",
+     "english": "chicken",
+     "pic": "",
+     "example": "小鸡",
+     "example_pinyin": "xiǎo jī",
+     "parts": "又+鸟"
+    },
+    {
+     "word": "竹",
+     "pinyin": "zhú",
+     "english": "bamboo",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "牙",
+     "pinyin": "yá",
+     "english": "tooth",
+     "pic": "🦷",
+     "example": "刷牙",
+     "example_pinyin": "shuā yá",
+     "parts": ""
+    },
+    {
+     "word": "用",
+     "pinyin": "yòng",
+     "english": "use",
+     "pic": "",
+     "example": "有用",
+     "example_pinyin": "yǒuyòng",
+     "parts": ""
+    },
+    {
+     "word": "几",
+     "pinyin": "jǐ",
+     "english": "how many",
+     "pic": "",
+     "example": "几个",
+     "example_pinyin": "jǐ gè",
+     "parts": ""
+    },
+    {
+     "word": "步",
+     "pinyin": "bù",
+     "english": "step",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "没",
+     "pinyin": "méi",
+     "english": "not have; no",
+     "pic": "",
+     "example": "没有",
+     "example_pinyin": "méiyǒu",
+     "parts": ""
+    },
+    {
+     "word": "参",
+     "pinyin": "cān",
+     "english": "to join",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "加",
+     "pinyin": "jiā",
+     "english": "to add; to join",
+     "pic": "",
+     "example": "加拿大",
+     "example_pinyin": "Jiānádà",
+     "parts": ""
+    },
+    {
+     "word": "鸟",
+     "pinyin": "niǎo",
+     "english": "bird",
+     "pic": "🐦",
+     "example": "小鸟",
+     "example_pinyin": "xiǎo niǎo",
+     "parts": ""
+    },
+    {
+     "word": "说",
+     "pinyin": "shuō",
+     "english": "speak",
+     "pic": "",
+     "example": "说话",
+     "example_pinyin": "shuōhuà",
+     "parts": "讠+兑"
+    },
+    {
+     "word": "是",
+     "pinyin": "shì",
+     "english": "is; am; are",
+     "pic": "",
+     "example": "我是",
+     "example_pinyin": "wǒ shì",
+     "parts": ""
+    },
+    {
+     "word": "春",
+     "pinyin": "chūn",
+     "english": "spring",
+     "pic": "",
+     "example": "春天",
+     "example_pinyin": "chūntiān",
+     "parts": ""
+    },
+    {
+     "word": "青",
+     "pinyin": "qīng",
+     "english": "green; blue",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蛙",
+     "pinyin": "wā",
+     "english": "frog",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "夏",
+     "pinyin": "xià",
+     "english": "summer",
+     "pic": "",
+     "example": "夏天",
+     "example_pinyin": "xiàtiān",
+     "parts": ""
+    },
+    {
+     "word": "着",
+     "pinyin": "zhe",
+     "english": "(-ing)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "皮",
+     "pinyin": "pí",
+     "english": "skin; naughty (顽皮)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "地",
+     "pinyin": "de",
+     "english": "(-ly; adverb marker)",
+     "pic": "",
+     "example": "土地",
+     "example_pinyin": "tǔdì",
+     "parts": "土+也"
+    },
+    {
+     "word": "就",
+     "pinyin": "jiù",
+     "english": "then; right away",
+     "pic": "",
+     "example": "就是",
+     "example_pinyin": "jiù shì",
+     "parts": ""
+    },
+    {
+     "word": "冬",
+     "pinyin": "dōng",
+     "english": "winter",
+     "pic": "",
+     "example": "冬天",
+     "example_pinyin": "dōngtiān",
+     "parts": ""
+    },
+    {
+     "word": "男",
+     "pinyin": "nán",
+     "english": "boy; male",
+     "pic": "👦",
+     "example": "男生",
+     "example_pinyin": "nánshēng",
+     "parts": ""
+    },
+    {
+     "word": "女",
+     "pinyin": "nǚ",
+     "english": "girl; female",
+     "pic": "👧",
+     "example": "女生",
+     "example_pinyin": "nǚshēng",
+     "parts": ""
+    },
+    {
+     "word": "关",
+     "pinyin": "guān",
+     "english": "to close",
+     "pic": "",
+     "example": "关门",
+     "example_pinyin": "guān mén",
+     "parts": ""
+    },
+    {
+     "word": "正",
+     "pinyin": "zhèng",
+     "english": "right; correct",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "反",
+     "pinyin": "fǎn",
+     "english": "opposite",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "先",
+     "pinyin": "xiān",
+     "english": "first",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "后",
+     "pinyin": "hòu",
+     "english": "back; after",
+     "pic": "",
+     "example": "后面",
+     "example_pinyin": "hòumian",
+     "parts": ""
+    },
+    {
+     "word": "内",
+     "pinyin": "nèi",
+     "english": "inside",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "外",
+     "pinyin": "wài",
+     "english": "outside",
+     "pic": "",
+     "example": "外面",
+     "example_pinyin": "wàimian",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第六单元 识字",
+   "items": [
+    {
+     "word": "对",
+     "pinyin": "duì",
+     "english": "right; pair",
+     "pic": "",
+     "example": "对不起",
+     "example_pinyin": "duìbuqǐ",
+     "parts": ""
+    },
+    {
+     "word": "歌",
+     "pinyin": "gē",
+     "english": "song",
+     "pic": "",
+     "example": "唱歌",
+     "example_pinyin": "chàng gē",
+     "parts": ""
+    },
+    {
+     "word": "雨",
+     "pinyin": "yǔ",
+     "english": "rain",
+     "pic": "🌧️",
+     "example": "下雨",
+     "example_pinyin": "xià yǔ",
+     "parts": ""
+    },
+    {
+     "word": "风",
+     "pinyin": "fēng",
+     "english": "wind",
+     "pic": "",
+     "example": "大风",
+     "example_pinyin": "dà fēng",
+     "parts": ""
+    },
+    {
+     "word": "虫",
+     "pinyin": "chóng",
+     "english": "bug",
+     "pic": "🐛",
+     "example": "虫子",
+     "example_pinyin": "chóngzi",
+     "parts": ""
+    },
+    {
+     "word": "清",
+     "pinyin": "qīng",
+     "english": "clear; clean",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "绿",
+     "pinyin": "lǜ",
+     "english": "green",
+     "pic": "",
+     "example": "绿叶",
+     "example_pinyin": "lǜ yè",
+     "parts": "纟+录"
+    },
+    {
+     "word": "桃",
+     "pinyin": "táo",
+     "english": "peach",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "红",
+     "pinyin": "hóng",
+     "english": "red",
+     "pic": "",
+     "example": "红花",
+     "example_pinyin": "hóng huā",
+     "parts": "纟+工"
+    },
+    {
+     "word": "力",
+     "pinyin": "lì",
+     "english": "strength",
+     "pic": "💪",
+     "example": "大力",
+     "example_pinyin": "dàlì",
+     "parts": ""
+    },
+    {
+     "word": "尖",
+     "pinyin": "jiān",
+     "english": "sharp; pointed",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "尘",
+     "pinyin": "chén",
+     "english": "dust",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "众",
+     "pinyin": "zhòng",
+     "english": "crowd; many",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "双",
+     "pinyin": "shuāng",
+     "english": "pair; both",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "林",
+     "pinyin": "lín",
+     "english": "woods",
+     "pic": "",
+     "example": "树林",
+     "example_pinyin": "shùlín",
+     "parts": "木+木"
+    },
+    {
+     "word": "森",
+     "pinyin": "sēn",
+     "english": "forest (as in 森林)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "不",
+     "pinyin": "bù",
+     "english": "not",
+     "pic": "",
+     "example": "不是",
+     "example_pinyin": "bú shì",
+     "parts": ""
+    },
+    {
+     "word": "条",
+     "pinyin": "tiáo",
+     "english": "(measure word for long things)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "心",
+     "pinyin": "xīn",
+     "english": "heart",
+     "pic": "❤️",
+     "example": "开心",
+     "example_pinyin": "kāixīn",
+     "parts": ""
+    },
+    {
+     "word": "金",
+     "pinyin": "jīn",
+     "english": "gold",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "包",
+     "pinyin": "bāo",
+     "english": "bun; bag",
+     "pic": "",
+     "example": "书包",
+     "example_pinyin": "shūbāo",
+     "parts": ""
+    },
+    {
+     "word": "尺",
+     "pinyin": "chǐ",
+     "english": "ruler",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "作",
+     "pinyin": "zuò",
+     "english": "to do; to make",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "业",
+     "pinyin": "yè",
+     "english": "(as in 作业: homework)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "笔",
+     "pinyin": "bǐ",
+     "english": "pen; brush",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "刀",
+     "pinyin": "dāo",
+     "english": "knife",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "宝",
+     "pinyin": "bǎo",
+     "english": "treasure",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "贝",
+     "pinyin": "bèi",
+     "english": "shell",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "少",
+     "pinyin": "shǎo",
+     "english": "few",
+     "pic": "",
+     "example": "多少",
+     "example_pinyin": "duōshao",
+     "parts": ""
+    },
+    {
+     "word": "课",
+     "pinyin": "kè",
+     "english": "lesson",
+     "pic": "",
+     "example": "上课",
+     "example_pinyin": "shàng kè",
+     "parts": "讠+果"
+    },
+    {
+     "word": "早",
+     "pinyin": "zǎo",
+     "english": "morning; early",
+     "pic": "",
+     "example": "早上",
+     "example_pinyin": "zǎoshang",
+     "parts": ""
+    },
+    {
+     "word": "升",
+     "pinyin": "shēng",
+     "english": "to rise",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "国",
+     "pinyin": "guó",
+     "english": "country",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "旗",
+     "pinyin": "qí",
+     "english": "flag",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "中",
+     "pinyin": "zhōng",
+     "english": "middle",
+     "pic": "",
+     "example": "中间",
+     "example_pinyin": "zhōngjiān",
+     "parts": ""
+    },
+    {
+     "word": "们",
+     "pinyin": "men",
+     "english": "(plural: -s)",
+     "pic": "",
+     "example": "我们",
+     "example_pinyin": "wǒmen",
+     "parts": "亻+门"
+    },
+    {
+     "word": "声",
+     "pinyin": "shēng",
+     "english": "sound; voice",
+     "pic": "🔊",
+     "example": "大声",
+     "example_pinyin": "dà shēng",
+     "parts": ""
+    },
+    {
+     "word": "起",
+     "pinyin": "qǐ",
+     "english": "to rise; to get up",
+     "pic": "",
+     "example": "起来",
+     "example_pinyin": "qǐlai",
+     "parts": ""
+    },
+    {
+     "word": "多",
+     "pinyin": "duō",
+     "english": "many",
+     "pic": "",
+     "example": "多少",
+     "example_pinyin": "duōshao",
+     "parts": ""
+    },
+    {
+     "word": "么",
+     "pinyin": "me",
+     "english": "(as in 什么: what)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "向",
+     "pinyin": "xiàng",
+     "english": "toward",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "立",
+     "pinyin": "lì",
+     "english": "to stand",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "老",
+     "pinyin": "lǎo",
+     "english": "old (not young)",
+     "pic": "👴",
+     "example": "老人",
+     "example_pinyin": "lǎorén",
+     "parts": ""
+    },
+    {
+     "word": "师",
+     "pinyin": "shī",
+     "english": "teacher",
+     "pic": "",
+     "example": "老师",
+     "example_pinyin": "lǎoshī",
+     "parts": ""
+    },
+    {
+     "word": "工",
+     "pinyin": "gōng",
+     "english": "work",
+     "pic": "",
+     "example": "工人",
+     "example_pinyin": "gōngrén",
+     "parts": ""
+    },
+    {
+     "word": "厂",
+     "pinyin": "chǎng",
+     "english": "factory",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "医",
+     "pinyin": "yī",
+     "english": "doctor; medical",
+     "pic": "",
+     "example": "医生",
+     "example_pinyin": "yīshēng",
+     "parts": ""
+    },
+    {
+     "word": "院",
+     "pinyin": "yuàn",
+     "english": "yard; hospital (医院)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "生",
+     "pinyin": "shēng",
+     "english": "to be born; student",
+     "pic": "",
+     "example": "学生",
+     "example_pinyin": "xuésheng",
+     "parts": ""
+    },
+    {
+     "word": "门",
+     "pinyin": "mén",
+     "english": "door",
+     "pic": "",
+     "example": "大门",
+     "example_pinyin": "dà mén",
+     "parts": ""
+    },
+    {
+     "word": "卫",
+     "pinyin": "wèi",
+     "english": "to guard",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第七单元 阅读",
+   "items": [
+    {
+     "word": "船",
+     "pinyin": "chuán",
+     "english": "boat",
+     "pic": "",
+     "example": "小船",
+     "example_pinyin": "xiǎo chuán",
+     "parts": ""
+    },
+    {
+     "word": "弯",
+     "pinyin": "wān",
+     "english": "curved",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "儿",
+     "pinyin": "ér",
+     "english": "child; son",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "两",
+     "pinyin": "liǎng",
+     "english": "two (a pair of)",
+     "pic": "",
+     "example": "两个",
+     "example_pinyin": "liǎng gè",
+     "parts": ""
+    },
+    {
+     "word": "头",
+     "pinyin": "tóu",
+     "english": "head",
+     "pic": "",
+     "example": "头发",
+     "example_pinyin": "tóufa",
+     "parts": ""
+    },
+    {
+     "word": "在",
+     "pinyin": "zài",
+     "english": "at; in",
+     "pic": "",
+     "example": "在家",
+     "example_pinyin": "zài jiā",
+     "parts": ""
+    },
+    {
+     "word": "里",
+     "pinyin": "lǐ",
+     "english": "inside",
+     "pic": "",
+     "example": "家里",
+     "example_pinyin": "jiā li",
+     "parts": ""
+    },
+    {
+     "word": "看",
+     "pinyin": "kàn",
+     "english": "look",
+     "pic": "🧐",
+     "example": "看书",
+     "example_pinyin": "kàn shū",
+     "parts": ""
+    },
+    {
+     "word": "见",
+     "pinyin": "jiàn",
+     "english": "see",
+     "pic": "👀",
+     "example": "看见",
+     "example_pinyin": "kànjiàn",
+     "parts": ""
+    },
+    {
+     "word": "闪",
+     "pinyin": "shǎn",
+     "english": "to flash; to sparkle",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "影",
+     "pinyin": "yǐng",
+     "english": "shadow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "前",
+     "pinyin": "qián",
+     "english": "front",
+     "pic": "",
+     "example": "前面",
+     "example_pinyin": "qiánmian",
+     "parts": ""
+    },
+    {
+     "word": "常",
+     "pinyin": "cháng",
+     "english": "often",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "黑",
+     "pinyin": "hēi",
+     "english": "black",
+     "pic": "",
+     "example": "黑夜",
+     "example_pinyin": "hēiyè",
+     "parts": ""
+    },
+    {
+     "word": "狗",
+     "pinyin": "gǒu",
+     "english": "dog",
+     "pic": "",
+     "example": "小狗",
+     "example_pinyin": "xiǎo gǒu",
+     "parts": "犭+句"
+    },
+    {
+     "word": "左",
+     "pinyin": "zuǒ",
+     "english": "left",
+     "pic": "⬅️",
+     "example": "左手",
+     "example_pinyin": "zuǒ shǒu",
+     "parts": ""
+    },
+    {
+     "word": "右",
+     "pinyin": "yòu",
+     "english": "right (side)",
+     "pic": "➡️",
+     "example": "右手",
+     "example_pinyin": "yòu shǒu",
+     "parts": ""
+    },
+    {
+     "word": "它",
+     "pinyin": "tā",
+     "english": "it",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "好",
+     "pinyin": "hǎo",
+     "english": "good",
+     "pic": "👍",
+     "example": "你好",
+     "example_pinyin": "nǐ hǎo",
+     "parts": "女+子"
+    },
+    {
+     "word": "朋",
+     "pinyin": "péng",
+     "english": "friend",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "友",
+     "pinyin": "yǒu",
+     "english": "friend",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "件",
+     "pinyin": "jiàn",
+     "english": "(measure word for things)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "有",
+     "pinyin": "yǒu",
+     "english": "have",
+     "pic": "",
+     "example": "有人",
+     "example_pinyin": "yǒu rén",
+     "parts": ""
+    },
+    {
+     "word": "和",
+     "pinyin": "hé",
+     "english": "and",
+     "pic": "",
+     "example": "你和我",
+     "example_pinyin": "nǐ hé wǒ",
+     "parts": ""
+    },
+    {
+     "word": "做",
+     "pinyin": "zuò",
+     "english": "to do; to make",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "也",
+     "pinyin": "yě",
+     "english": "also; too",
+     "pic": "",
+     "example": "我也",
+     "example_pinyin": "wǒ yě",
+     "parts": ""
+    },
+    {
+     "word": "办",
+     "pinyin": "bàn",
+     "english": "to do; to handle",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "到",
+     "pinyin": "dào",
+     "english": "to arrive; to",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "又",
+     "pinyin": "yòu",
+     "english": "again",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "才",
+     "pinyin": "cái",
+     "english": "only then; just",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "能",
+     "pinyin": "néng",
+     "english": "can",
+     "pic": "",
+     "example": "能来",
+     "example_pinyin": "néng lái",
+     "parts": ""
+    },
+    {
+     "word": "爷",
+     "pinyin": "yé",
+     "english": "grandpa",
+     "pic": "",
+     "example": "爷爷",
+     "example_pinyin": "yéye",
+     "parts": ""
+    },
+    {
+     "word": "奶",
+     "pinyin": "nǎi",
+     "english": "grandma",
+     "pic": "",
+     "example": "奶奶",
+     "example_pinyin": "nǎinai",
+     "parts": "女+乃"
+    },
+    {
+     "word": "叔",
+     "pinyin": "shū",
+     "english": "uncle",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "姐",
+     "pinyin": "jiě",
+     "english": "older sister",
+     "pic": "",
+     "example": "姐姐",
+     "example_pinyin": "jiějie",
+     "parts": "女+且"
+    },
+    {
+     "word": "妹",
+     "pinyin": "mèi",
+     "english": "younger sister",
+     "pic": "",
+     "example": "妹妹",
+     "example_pinyin": "mèimei",
+     "parts": "女+未"
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 第八单元 阅读",
+   "items": [
+    {
+     "word": "比",
+     "pinyin": "bǐ",
+     "english": "to compare",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "尾",
+     "pinyin": "wěi",
+     "english": "tail",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "巴",
+     "pinyin": "bā",
+     "english": "(as in 尾巴: tail)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "谁",
+     "pinyin": "shuí",
+     "english": "who",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": "讠+隹"
+    },
+    {
+     "word": "长",
+     "pinyin": "cháng",
+     "english": "long",
+     "pic": "",
+     "example": "长发",
+     "example_pinyin": "cháng fà",
+     "parts": ""
+    },
+    {
+     "word": "短",
+     "pinyin": "duǎn",
+     "english": "short",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "把",
+     "pinyin": "bǎ",
+     "english": "(hold; measure word)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "伞",
+     "pinyin": "sǎn",
+     "english": "umbrella",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "兔",
+     "pinyin": "tù",
+     "english": "rabbit",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "最",
+     "pinyin": "zuì",
+     "english": "most",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "公",
+     "pinyin": "gōng",
+     "english": "male; public",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "喝",
+     "pinyin": "hē",
+     "english": "drink",
+     "pic": "",
+     "example": "喝水",
+     "example_pinyin": "hē shuǐ",
+     "parts": "口+曷"
+    },
+    {
+     "word": "只",
+     "pinyin": "zhī",
+     "english": "(measure word for animals)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "处",
+     "pinyin": "chù",
+     "english": "place",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "找",
+     "pinyin": "zhǎo",
+     "english": "look for",
+     "pic": "",
+     "example": "找到",
+     "example_pinyin": "zhǎodào",
+     "parts": "扌+戈"
+    },
+    {
+     "word": "着",
+     "pinyin": "zháo",
+     "english": "to touch; to reach",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "许",
+     "pinyin": "xǔ",
+     "english": "maybe; to allow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "石",
+     "pinyin": "shí",
+     "english": "stone",
+     "pic": "",
+     "example": "石头",
+     "example_pinyin": "shítou",
+     "parts": ""
+    },
+    {
+     "word": "出",
+     "pinyin": "chū",
+     "english": "go out",
+     "pic": "",
+     "example": "出口",
+     "example_pinyin": "chūkǒu",
+     "parts": ""
+    },
+    {
+     "word": "法",
+     "pinyin": "fǎ",
+     "english": "way; method",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "放",
+     "pinyin": "fàng",
+     "english": "put",
+     "pic": "",
+     "example": "放下",
+     "example_pinyin": "fàngxia",
+     "parts": ""
+    },
+    {
+     "word": "进",
+     "pinyin": "jìn",
+     "english": "to enter",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "高",
+     "pinyin": "gāo",
+     "english": "tall; high",
+     "pic": "",
+     "example": "高山",
+     "example_pinyin": "gāo shān",
+     "parts": ""
+    },
+    {
+     "word": "点",
+     "pinyin": "diǎn",
+     "english": "dot; drop",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "数",
+     "pinyin": "shǔ",
+     "english": "to count",
+     "pic": "",
+     "example": "数学",
+     "example_pinyin": "shùxué",
+     "parts": ""
+    },
+    {
+     "word": "彩",
+     "pinyin": "cǎi",
+     "english": "color",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "半",
+     "pinyin": "bàn",
+     "english": "half",
+     "pic": "🌓",
+     "example": "一半",
+     "example_pinyin": "yíbàn",
+     "parts": ""
+    },
+    {
+     "word": "空",
+     "pinyin": "kōng",
+     "english": "sky; empty",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "问",
+     "pinyin": "wèn",
+     "english": "to ask",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "回",
+     "pinyin": "huí",
+     "english": "go back",
+     "pic": "",
+     "example": "回家",
+     "example_pinyin": "huí jiā",
+     "parts": ""
+    },
+    {
+     "word": "答",
+     "pinyin": "dá",
+     "english": "to answer",
+     "pic": "",
+     "example": "回答",
+     "example_pinyin": "huídá",
+     "parts": ""
+    },
+    {
+     "word": "方",
+     "pinyin": "fāng",
+     "english": "square; direction",
+     "pic": "🟦",
+     "example": "方形",
+     "example_pinyin": "fāngxíng",
+     "parts": ""
+    },
+    {
+     "word": "久",
+     "pinyin": "jiǔ",
+     "english": "long time",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "更",
+     "pinyin": "gèng",
+     "english": "more; even more",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "长",
+     "pinyin": "zhǎng",
+     "english": "to grow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "牛",
+     "pinyin": "niú",
+     "english": "cow",
+     "pic": "🐮",
+     "example": "牛奶",
+     "example_pinyin": "niúnǎi",
+     "parts": ""
+    },
+    {
+     "word": "羊",
+     "pinyin": "yáng",
+     "english": "sheep",
+     "pic": "🐑",
+     "example": "小羊",
+     "example_pinyin": "xiǎo yáng",
+     "parts": ""
+    },
+    {
+     "word": "爪",
+     "pinyin": "zhuǎ",
+     "english": "claw",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "元",
+     "pinyin": "yuán",
+     "english": "first; dollar",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "拼",
+     "pinyin": "pīn",
+     "english": "to put together",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "音",
+     "pinyin": "yīn",
+     "english": "sound",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  }
+ ]
+}

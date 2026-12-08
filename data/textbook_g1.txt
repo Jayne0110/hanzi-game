@@ -1,0 +1,77 @@
+# 统编版小学语文一年级上下册 识字表（2024 修订版，人教社）
+# 来源：https://www.tihaohao.com/zibiao/shizi/1a 和 /1b（2026-12-08 整理），请以学生手里的课本为准
+# 格式：册|单元|部分|课|字拼音 字拼音 ...
+上|1|识字|1|天tiān 地dì 人rén 你nǐ 我wǒ 他tā
+上|1|识字|2|一yī 二èr 三sān 四sì 五wǔ 上shàng 下xià
+上|1|识字|3|口kǒu 耳ěr 目mù 手shǒu 足zú 站zhàn 坐zuò
+上|1|识字|4|日rì 月yuè 山shān 川chuān 水shuǐ 火huǒ 田tián 禾hé
+上|1|语文园地一|-|六liù 七qī 八bā 九jiǔ 十shí
+上|2|汉语拼音|3|爸bà 妈mā
+上|2|汉语拼音|4|大dà 马mǎ 路lù 土tǔ
+上|2|语文园地二|-|本běn 学xué 校xiào 班bān 级jí 姓xìng 名míng 王wáng
+上|3|汉语拼音|5|哥gē 弟dì 画huà 花huā
+上|3|汉语拼音|6|打dǎ 棋qí 积jī 木mù
+上|3|汉语拼音|7|字zì 词cí 句jù 子zǐ
+上|3|汉语拼音|8|桌zhuō 纸zhǐ 读dú 书shū
+上|3|汉语拼音|9|鱼yú 鸭yā 乌wū 鸦yā
+上|3|语文园地三|-|午wǔ 星xīng 期qī 语yǔ 文wén 数shù 写xiě 会huì
+上|4|汉语拼音|10|白bái 菜cài 西xī 瓜guā 果guǒ
+上|4|汉语拼音|11|小xiǎo 桥qiáo 流liú 柳liǔ
+上|4|汉语拼音|12|开kāi 雪xuě 夜yè 色sè 美měi
+上|4|汉语拼音|13|蓝lán 云yún 草cǎo 原yuán
+上|4|汉语拼音|14|冰bīng 自zì 行xíng 车chē
+上|4|语文园地四|-|晚wǎn 昨zuó 今jīn 明míng 个gè 这zhè 去qù 年nián
+上|5|阅读|1|秋qiū 气qì 了le 树shù 叶yè 黄huáng 片piàn 从cóng 来lái 飞fēi
+上|5|阅读|2|江jiāng 南nán 可kě 采cǎi 莲lián 戏xì 间jiān 东dōng 北běi
+上|5|阅读|3|的de 家jiā 鸡jī 竹zhú 牙yá 用yòng 几jǐ 步bù 没méi 参cān 加jiā
+上|5|阅读|4|鸟niǎo 说shuō 是shì 春chūn 青qīng 蛙wā 夏xià 着zhe 皮pí 地de 就jiù 冬dōng
+上|5|语文园地五|-|男nán 女nǚ 关guān 正zhèng 反fǎn 先xiān 后hòu 内nèi 外wài
+上|6|识字|5|对duì 歌gē 雨yǔ 风fēng 虫chóng 清qīng 绿lǜ 桃táo 红hóng
+上|6|识字|6|力lì 尖jiān 尘chén 众zhòng 双shuāng 林lín 森sēn 不bù 条tiáo 心xīn 金jīn
+上|6|识字|7|包bāo 尺chǐ 作zuò 业yè 笔bǐ 刀dāo 宝bǎo 贝bèi 少shǎo 课kè 早zǎo
+上|6|识字|8|升shēng 国guó 旗qí 中zhōng 们men 声shēng 起qǐ 多duō 么me 向xiàng 立lì
+上|6|语文园地六|-|老lǎo 师shī 工gōng 厂chǎng 医yī 院yuàn 生shēng 门mén 卫wèi
+上|7|阅读|5|船chuán 弯wān 儿ér 两liǎng 头tóu 在zài 里lǐ 看kàn 见jiàn 闪shǎn
+上|7|阅读|6|影yǐng 前qián 常cháng 黑hēi 狗gǒu 左zuǒ 右yòu 它tā 好hǎo 朋péng 友yǒu
+上|7|阅读|7|件jiàn 有yǒu 和hé 做zuò 也yě 办bàn 到dào 又yòu 才cái 能néng
+上|7|语文园地七|-|爷yé 奶nǎi 叔shū 姐jiě 妹mèi
+上|8|阅读|8|比bǐ 尾wěi 巴bā 谁shuí 长cháng 短duǎn 把bǎ 伞sǎn 兔tù 最zuì 公gōng
+上|8|阅读|9|喝hē 只zhī 处chù 找zhǎo 着zháo 许xǔ 石shí 出chū 法fǎ 放fàng 进jìn 高gāo
+上|8|阅读|10|点diǎn 数shǔ 彩cǎi 半bàn 空kōng 问wèn 回huí 答dá 方fāng 久jiǔ 更gèng 长zhǎng
+上|8|语文园地八|-|牛niú 羊yáng 爪zhuǎ 元yuán 拼pīn 音yīn
+下|1|识字|1|霜shuāng 吹chuī 落luò 降jiàng 飘piāo 游yóu 池chí 入rù
+下|1|识字|2|氏shì 什shén 李lǐ 张zhāng 弓gōng 古gǔ 胡hú 吴wú 言yán 孙sūn
+下|1|识字|3|河hé 晴qíng 眼yǎn 睛jīng 保bǎo 护hù 苗miáo 吃chī 事shì 情qíng 请qǐng 让ràng
+下|1|识字|4|猜cāi 边biān 凉liáng 喜xǐ 欢huān 时shí 怕pà 攻gōng 令lìng 感gǎn 动dòng 万wàn 无wú
+下|1|语文园地一|-|识shí 组zǔ 计jì 算suàn 减jiǎn 式shì 图tú 形xíng 卡kǎ 合hé 唱chàng 团tuán
+下|2|阅读|1|热rè 爱ài 共gòng 产chǎn 党dǎng 太tài 阳yáng 光guāng 怀huái 抱bào 幸xìng 福fú 成chéng
+下|2|阅读|2|井jǐng 城chéng 村cūn 毛máo 主zhǔ 席xí 住zhù 乡xiāng 亲qīn 战zhàn 士shì 想xiǎng 念niàn
+下|2|阅读|3|告gào 诉sù 走zǒu 京jīng 座zuò 安ān 广guǎng 场chǎng 非fēi 宽kuān 丽lì 洁jié
+下|2|语文园地二|-|认rèn 连lián 选xuǎn 圈quān 涂tú 填tián 试shì 练liàn
+下|3|阅读|4|玩wán 得de 急jí 直zhí 哭kū 跟gēn 忽hū 然rán 听tīng 喊hǎn 快kuài 己jǐ 背bèi
+下|3|阅读|5|只zhǐ 很hěn 孤gū 单dān 种zhòng 每měi 都dōu 邻lín 居jū 叫jiào 招zhāo 呼hū 乐lè
+下|3|阅读|6|怎zěn 独dú 跳tiào 绳shéng 当dāng 还hái 乐yuè 得děi 羽yǔ 球qiú 劲jìn 轮lún 排pái
+下|3|语文园地三|-|母mǔ 页yè 止zhǐ 斤jīn 寸cùn 丁dīng 千qiān 全quán 旦dàn
+下|4|阅读|7|静jìng 思sī 床chuáng 疑yí 举jǔ 望wàng 低dī 故gù
+下|4|阅读|8|胆dǎn 敢gǎn 勇yǒng 讲jiǎng 窗chuāng 乱luàn 拉lā 样yàng 笑xiào 再zài 睡shuì 觉jiào
+下|4|阅读|9|端duān 粽zòng 节jié 总zǒng 煮zhǔ 盼pàn 米mǐ 枣zǎo 甜tián 分fēn 鲜xiān 肉ròu 了liǎo
+下|4|语文园地四|-|册cè 支zhī 台tái 电diàn 视shì 部bù 机jī 衣yī 裤kù 被bèi
+下|5|识字|5|物wù 捉zhuō 迷mí 藏cáng 造zào 蚂mǎ 蚁yǐ 运yùn 食shí 粮liáng 房fáng 结jié 网wǎng
+下|5|识字|6|圆yuán 严yán 寒hán 酷kù 暑shǔ 暖nuǎn 晨chén 细xì 朝zhāo 霞xiá 夕xī 杨yáng 香xiāng
+下|5|识字|7|操cāo 拔bá 拍pāi 跑pǎo 踢tī 铃líng 真zhēn 闹nào 丢diū 沙shā 身shēn 体tǐ
+下|5|识字|8|之zhī 初chū 相xiāng 近jìn 习xí 远yuǎn 教jiào 道dào 专zhuān 幼yòu 玉yù 知zhī 义yì
+下|5|语文园地五|-|饭fàn 饱bǎo 茶chá 泡pào 轻qīng 穿chuān 袍páo 鞭biān 炮pào
+下|6|阅读|10|诗shī 首shǒu 偷tōu 浮fú 萍píng 泉quán 惜xī 照zhào 柔róu 荷hé 露lù 角jiǎo
+下|6|阅读|11|浪làng 迈mài 悄qiāo 泪lèi 次cì 给gěi 壳ké 虾xiā 装zhuāng 像xiàng 淘táo 娃wá
+下|6|阅读|12|珠zhū 摇yáo 篮lán 亮liàng 晶jīng 停tíng 坪píng 展zhǎn 透tòu 翅chì 膀bǎng 朵duǒ
+下|6|阅读|13|要yào 腰yāo 阴yīn 沉chén 呀ya 忙máng 呢ne 吗ma 面miàn 空kòng 闷mēn 吧ba 消xiāo 息xī
+下|6|语文园地六|-|棍gùn 豆dòu 汤tāng 蚊wén 扇shàn 椅yǐ 牵qiān 织zhī 斗dǒu
+下|7|阅读|14|具jù 铅qiān 新xīn 平píng 盒hé 些xiē 此cǐ 仔zǐ 检jiǎn 查chá 所suǒ 伙huǒ 伴bàn
+下|7|阅读|15|钟zhōng 迟chí 背bēi 灯dēng 等děng 啊a 决jué 定dìng 已yǐ 经jīng 位wèi 表biǎo
+下|7|阅读|16|虎hǔ 熊xióng 通tōng 注zhù 意yì 遍biàn 百bǎi 为wèi 因yīn 舌shé 理lǐ 呀yā 忘wàng 第dì
+下|7|阅读|17|猴hóu 块kuài 结jiē 兴xìng 掰bāi 扛káng 往wǎng 棵kē 满mǎn 扔rēng 摘zhāi 捧pěng 追zhuī
+下|7|语文园地七|-|刷shuā 梳shū 巾jīn 皂zào 洗xǐ 澡zǎo 脸liǎn 盆pén
+下|8|阅读|18|棉mián 姑gū 娘niáng 病bìng 她tā 治zhì 燕yàn 帮bāng 害hài 别bié 干gàn 惊jīng 奇qí
+下|8|阅读|19|咕gū 咚dōng 熟shú 掉diào 湖hú 吓xià 啦la 鹿lù 象xiàng 野yě 拦lán 哪nǎ 那nà 领lǐng
+下|8|阅读|20|壁bì 借jiè 咬yǎo 难nán 哪na 爬pá 您nín 拨bō 赶gǎn 摆bǎi 过guò 孩hái 转zhuǎn
+下|8|语文园地八|-|吵chǎo 现xiàn 顶dǐng 胖pàng 票piào 户hù 交jiāo 父fù
