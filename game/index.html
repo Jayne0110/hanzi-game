@@ -706,7 +706,7 @@ function renderSetup() {
           <span class="chars">${esc(ready.join(" ")) || "还没有字"}</span>${todo ? `<span class="note" style="display:block;margin:0;color:var(--red)">还有 ${todo} 个没填完</span>` : ""}</button>
           <button class="edit" data-edit="${l.id}">✏️ 编辑</button></div>`; }).join("") +
       `<button class="grp newlist" data-newlist="1"><b>＋ 新建字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">按上课进度加字</span></button>` +
-      `<button class="grp newlist" data-textbook="1"><b>📚 课本字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">统编版一年级，按课导入</span></button>`
+      `<button class="grp newlist" data-textbook="1"><b>📚 课本字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">统编版一、二年级，按课导入</span></button>`
     : groupsOf(S.level).map(g =>
     `<button class="grp ${S.groups.includes(g.group) ? "on" : ""}" data-group="${g.group}">
        <b>第 ${g.group} 组 · ${esc(g.name.split(" ")[0])}</b>
@@ -965,15 +965,15 @@ function openTextbook() {
   if (window.TEXTBOOK) return showTextbook();
   tbLoading ||= new Promise(res => {
     const sc = document.createElement("script");
-    sc.src = "lists/textbook_g1.js"; sc.onload = sc.onerror = () => res();
+    sc.src = "lists/textbook.js"; sc.onload = sc.onerror = () => res();
     document.head.appendChild(sc);
   });
   tbLoading.then(() => window.TEXTBOOK ? showTextbook() : alert("课本字表没有加载成功，请检查网络后再试。"));
 }
 function showTextbook() {
-  openPicker({ title: "📚 课本字表 · 统编版语文一年级", checkAll: false,
+  openPicker({ title: "📚 课本字表 · 统编版语文", checkAll: false,
     note: "每一课是一个字表，勾选要用的课。导入后在「✏️ 编辑」里还可以自己加字、改意思、加句子。<br>" +
-          "按 2024 修订版统编教材的识字表整理，请以学生手里的课本为准。",
+          "按修订版统编教材的识字表整理，请以学生手里的课本为准。",
     sections: TEXTBOOK.books.map(b => ({ heading: b.name, units: b.units.map(u => ({ label: u.name, lists: u.lessons })) })) });
 }
 function openPicker(cfg) {
@@ -994,13 +994,15 @@ function renderPicker() {
       <span><b>${esc(l.name)}${have.has(l.name) ? "<em>已导入</em>" : ""}</b>
       <span class="chars">${esc(words.slice(0, 14).join(" "))}${words.length > 14 ? " …" : ""}</span></span></label>`;
   };
-  const body = cfg.sections.map(sec => (sec.heading ? `<h3>${esc(sec.heading)}</h3>` : "") + sec.units.map(u => {
+  const nav = cfg.sections.length > 1 ? `<div class="row" style="margin:8px 0">跳到：${cfg.sections.map((sec, j) =>
+    `<button class="pill" data-pkjump="${j}">${esc(sec.heading)}</button>`).join("")}</div>` : "";
+  const body = cfg.sections.map((sec, j) => (sec.heading ? `<h3 id="pksec${j}">${esc(sec.heading)}</h3>` : "") + sec.units.map(u => {
     const from = k, html = u.lists.map(lessonHTML).join("");
     return (u.label ? `<div class="unit">${esc(u.label)}<button class="link" data-pkunit="${from}-${k}">全选这个单元</button></div>` : "") +
            `<div class="lessons">${html}</div>`;
   }).join("")).join("");
   const n = on.size, chars = [...on].reduce((s, i) => s + flat[i].items.length, 0);
-  $("pkBox").innerHTML = `<h2>${esc(cfg.title)}</h2><div class="note">${cfg.note}</div>${body}
+  $("pkBox").innerHTML = `<h2>${esc(cfg.title)}</h2><div class="note">${cfg.note}</div>${nav}${body}
     <div class="pkfoot"><span class="sum">${n ? `已选 ${n} 个字表，共 ${chars} 个字` : "还没有选"}</span>
       <button class="link" data-pkall="1">全选</button><button class="link" data-pknone="1">清空</button>
       <button class="btn ghost" data-pkclose="1">取消</button>
@@ -1011,6 +1013,7 @@ $("picker").addEventListener("click", ev => {
   const b = ev.target.closest("button"); if (!b || !PK) return;
   const d = b.dataset;
   if (d.pkclose) return closePicker();
+  if (d.pkjump) return $("pksec" + d.pkjump).scrollIntoView({ behavior: "smooth", block: "start" });
   if (d.pkall) PK.flat.forEach((_, i) => PK.on.add(i));
   if (d.pknone) PK.on.clear();
   if (d.pkunit) { const [a, z] = d.pkunit.split("-").map(Number); const all = [...Array(z - a).keys()].every(j => PK.on.has(a + j));

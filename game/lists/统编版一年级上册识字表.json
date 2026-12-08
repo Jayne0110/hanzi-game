@@ -1,7 +1,7 @@
 {
  "app": "hanzi-game",
  "version": 1,
- "source": "统编版小学语文一年级识字表（2024 修订版，人教社）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
+ "source": "统编版小学语文一、二年级识字表（修订版，人教社）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
  "lists": [
   {
    "name": "一上 识字1 天地人",

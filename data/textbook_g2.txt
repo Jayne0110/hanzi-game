@@ -1,0 +1,74 @@
+# 统编版小学语文二年级上下册 识字表（网页标注 2024 修订版，人教社，按现行版整理）
+# 来源：https://www.tihaohao.com/zibiao/shizi/2a 和 /2b（2026-12-08 整理），请以学生手里的课本为准
+# 单元按「语文园地」的位置划分。格式：册|单元|部分|课|字拼音 字拼音 ...
+二上|1|阅读|1|蝌kē 蚪dǒu 脑nǎo 袋dài 灰huī 甩shuǎi 活huó 腿tuǐ 教jiāo 迎yíng 嘴zuǐ 龟guī 披pī 蹲dūn 肚dù 鼓gǔ
+二上|1|阅读|2|汽qì 越yuè 温wēn 滴dī 奔bēn 海hǎi 洋yáng 发fā 坏huài 没mò 庄zhuāng 稼jià 屋wū 带dài 灾zāi 种zhǒng 管guǎn
+二上|1|阅读|3|植zhí 如rú 为wéi 脚jiǎo 旅lǚ 准zhǔn 备bèi 送sòng 纷fēn 挂guà 挺tǐng 钻zuān 底dǐ 炸zhà 离lí 粗cū 得dé
+二上|1|语文园地一|-|朗lǎng 雾wù 暴bào 雷léi 阵zhèn 冻dòng 夹jiā
+二上|2|识字|1|帆fān 港gǎng 湾wān 塘táng 稻dào 行háng 垂chuí 园yuán 溪xī 丛cóng 翠cuì 群qún 队duì 铜tóng 号hào
+二上|2|识字|2|榕róng 壮zhuàng 梧wú 桐tóng 掌zhǎng 枫fēng 松sōng 柏bǎi 桦huà 守shǒu 银yín 杏xìng 杉shān 化huà 桂guì
+二上|2|识字|3|世shì 界jiè 孔kǒng 雀què 锦jǐn 雄xióng 鹰yīng 翔xiáng 雁yàn 深shēn 猛měng 灵líng 休xiū 猫māo
+二上|2|识字|4|季jì 蝴hú 蝶dié 麦mài 嫩nèn 肥féi 农nóng 勤qín 归guī 戴dài 场cháng 谷gǔ 虽suī 辛xīn 苦kǔ 制zhì
+二上|2|语文园地二|-|丑chǒu 恨hèn 诚chéng 虚xū 假jiǎ 漠mò 助zhù 贫pín 富fù 饥jī 永yǒng
+二上|3|阅读|4|虹hóng 浇jiāo 壶hú 提tí 洒sǎ 挑tiāo 镜jìng 拿ná 系jì 荡dàng 裙qún
+二上|3|阅读|5|婆pó 候hòu 趣qù 舅jiù 或huò 留liú 份fèn 喂wèi 逃táo 曲qǔ 者zhě 服fú 扑pū 鼻bí
+二上|3|阅读|6|珍zhēn 碧bì 靠kào 仰yǎng 颗kē 距jù 变biàn 祖zǔ 勺sháo 绕rào 转zhuàn 楚chǔ 汉hàn 刻kè 研yán
+二上|3|语文园地三|-|弹tán 钢gāng 琴qín 捏niē 泥ní 围wéi 滚gǔn 铁tiě 环huán 滑huá 梯tī
+二上|4|阅读|7|登dēng 唐táng 依yī 尽jìn 欲yù 穷qióng 层céng 瀑pù 布bù 炉lú 紫zǐ 烟yān 遥yáo
+二上|4|阅读|8|闻wén 景jǐng 区qū 省shěng 秀xiù 神shén 仙xiān 盘pán 指zhǐ 巨jù 伸shēn 都dū 著zhù 抢qiǎng 状zhuàng 岩yán
+二上|4|阅读|9|潭tán 茂mào 盛shèng 胜shèng 央yāng 岛dǎo 隐yǐn 约yuē 倒dào 映yìng 整zhěng 童tóng 吸xī 引yǐn 客kè
+二上|4|阅读|10|葡pú 萄táo 沟gōu 坡pō 密mì 枝zhī 淡dàn 好hào 族zú 够gòu 收shōu 市shì 干gān 钉dìng 分fèn 颜yán 味wèi
+二上|4|语文园地四|-|订dìng 效xiào 丰fēng 昌chāng 付fù 卧wò 铺pù 改gǎi 签qiān 退tuì 更gēng 维wéi 码mǎ
+二上|5|阅读|11|观guān 沿yán 渴kě 话huà 弄nòng 错cuò 际jì 抬tái 信xìn
+二上|5|阅读|12|号háo 当dàng 鹊què 寻xún 枯kū 却què 劝quàn 刮guā 死sǐ 将jiāng 且qiě 狂kuáng 冷lěng 重chóng 复fù 哀āi 唤huàn
+二上|5|阅读|13|葫hú 芦lú 谢xiè 以yǐ 盯dīng 赛sài 怪guài 慢màn
+二上|5|语文园地五|-|轿jiào 救jiù 摩mó 托tuō 防fáng 渔yú 货huò 科kē 考kǎo 察chá
+二上|6|阅读|14|楼lóu 艰jiān 斗dòu 代dài 临lín 腊là 军jūn 薄báo 章zhāng 握wò 凝níng 觉jué 油yóu 辉huī 革gé 命mìng 利lì
+二上|6|阅读|15|朱zhū 德dé 扁biǎn 担dàn 同tóng 志zhì 伍wǔ 敌dí 根gēn 据jù 抽chōu 陡dǒu 鞋xié 疼téng 敬jìng
+二上|6|阅读|16|泼pō 民mín 度dù 特tè 周zhōu 恩ēn 敲qiāo 铺pū 龙lóng 串chuàn 容róng 踩cǎi 始shǐ 盛chéng 碗wǎn 祝zhù 寿shòu
+二上|6|阅读|17|刘liú 兰lán 派pài 由yóu 于yú 卖mài 员yuán 捕bǔ 买mǎi 似shì 踏tà 烈liè 荣róng 岁suì 题tí
+二上|6|语文园地六|-|锋fēng 蜜mì 峰fēng 蜂fēng 爆bào 争zhēng 抄chāo 炒chǎo 幕mù 墓mù 慕mù
+二上|7|阅读|18|绝jué 径jìng 踪zōng 灭miè 舟zhōu 钓diào 似sì 庐lú 笼lǒng 盖gài 苍cāng 茫máng
+二上|7|阅读|19|论lùn 暗àn 岸àn 街jiē 梁liáng 甚shèn 至zhì 切qiè 躲duǒ 该gāi 悠yōu 闲xián 散sàn 失shī
+二上|7|阅读|20|堆duī 累lèi 添tiān 柴chái 烧shāo 旺wàng 闭bì 哎āi 旁páng 冲chōng 哇wa 终zhōng 浑hún 淋lín 晒shài
+二上|7|语文园地七|-|漱shù 饿è 沼zhǎo 泽zé 宁níng 杠gàng 杆gǎn 栋dòng 库kù 闸zhá 羔gāo 蝗huáng
+二上|8|阅读|21|称chēng 赞zàn 刺cì 猬wèi 板bǎn 凳dèng 但dàn 极jí 傍bàng 苹píng 泄xiè 接jiē 除chú 疲pí 劳láo
+二上|8|阅读|22|筝zhēng 鼠shǔ 折zhé 漂piāo 扎zā 乘chéng 抓zhuā 线xiàn 莓méi 俩liǎ 架jià 受shòu 愿yuàn 朝cháo 取qǔ
+二上|8|阅读|23|撞zhuàng 怨yuàn 软ruǎn 呜wū 慈cí 祥xiáng 量liàng 跌diē 摔shuāi 擦cā 咱zán 推tuī 驶shǐ 坚jiān 硬yìng 冲chòng
+二上|8|语文园地八|-|狼láng 猩xīng 鹤hè 蛇shé 鸽gē 蚕cán 蚯qiū 蚓yǐn 骆luò 驼tuó 狮shī
+二下|1|阅读|1|咏yǒng 贺hè 妆zhuāng 丝sī 裁cái 剪jiǎn 莺yīng 拂fú 堤dī 醉zuì 趁chèn
+二下|1|阅读|2|脱tuō 袄ǎo 遮zhē 掩yǎn 探tàn 眉méi 吐tǔ 芽yá 符fú 解jiě 触chù 杜dù 鹃juān
+二下|1|阅读|3|裹guǒ 颈jǐng 寄jì 粒lì 破pò 漏lòu 懊ào 丧sàng 啊à 巧qiǎo 绚xuàn 狐hú 狸lí 籽zǐ 礼lǐ
+二下|1|阅读|4|邓dèng 坛tán 龄líng 格gé 致zhì 勃bó 挖wā 额é 汗hàn 仍réng 肯kěn 茁zhuó 移yí 挥huī 扶fú
+二下|1|语文园地一|-|亭tíng 咨zī 询xún 剧jù 塔tǎ 餐cān 厅tīng 厕cè
+二下|2|阅读|5|迹jì 曾céng 冒mào 蒙méng 瞧qiáo 泞nìng 窝wō 顺shùn 荆jīng 棘jí 瓣bàn 莹yíng 觅mì 需xū 献xiàn
+二下|2|阅读|6|糕gāo 尝cháng 嘛ma 磨mò 粉fěn 糖táng 料liào 甘gān 蔗zhè 汁zhī 熬áo 销xiāo 售shòu 的dí 确què 应yīng
+二下|2|阅读|7|弱ruò 末mò 亚yà 簇cù 拥yōng 随suí 芬fēn 芳fāng 突tū 紧jǐn 递dì 摸mō 显xiǎn 娇jiāo 掀xiān
+二下|2|语文园地二|-|程chéng 魔mó 术shù 建jiàn 筑zhù 发fà 演yǎn 营yíng 务wù 判pàn 饲sì 养yǎng
+二下|3|识字|1|州zhōu 谣yáo 华huá 涌yǒng 耸sǒng 隔gé 峡xiá 与yǔ 陆lù 各gè 谊yì 浓nóng 齐qí 奋fèn 繁fán
+二下|3|识字|2|传chuán 统tǒng 贴tiē 宵xiāo 巷xiàng 潮cháo 祭jì 扫sǎo 艾ài 堂táng 乞qǐ 郎láng 饼bǐng 赏shǎng 菊jú
+二下|3|识字|3|甲jiǎ 骨gǔ 漂piào 贵guì 饰shì 品pǐn 携xié 易yì 损sǔn 钱qián 币bì 财cái 赚zhuàn 赔péi 购gòu
+二下|3|识字|4|拌bàn 菠bō 煎jiān 腐fǔ 茄qié 烤kǎo 葱cōng 炖dùn 蘑mó 菇gū 蒸zhēng 饺jiǎo 炸zhá 酱jiàng 粥zhōu 蛋dàn
+二下|3|语文园地三|-|津jīn 酸suān 溜liū 辣là 乎hū 喷pēn 腻nì 绵mián 脆cuì 邦bāng
+二下|4|阅读|8|梦mèng 躺tǎng 聊liáo 蹦bèng 郁yù 囱cōng 般bān 精jīng 境jìng 叮dīng 咛níng
+二下|4|阅读|9|匹pǐ 郊jiāo 微wēi 泛fàn 波bō 纹wén 异yì 恋liàn 舍shě 求qiú 株zhū 拾shí 骑qí 骄jiāo 傲ào
+二下|4|阅读|10|渡dù 荫yīn 蔽bì 阿ā 姨yí 撑chēng 便biàn 冈gāng 懂dǒng 案àn
+二下|4|语文园地四|-|倒dǎo 翁wēng 橡xiàng 枪qiāng 控kòng 坦tǎn 克kè 航háng 模mó 型xíng
+二下|5|阅读|11|寓yù 则zé 亡wáng 补bǔ 牢láo 圈juàn 叼diāo 修xiū 堵dǔ 悔huǐ 实shí 焦jiāo 筋jīn 喘chuǎn 费fèi 截jié
+二下|5|阅读|12|室shì 而ér 幅fú 哈hā 审shěn 肃sù 晌shǎng 嘻xī 悦yuè 诲huì
+二下|5|阅读|13|棚péng 驮tuó 坊fáng 挡dǎng 伯bó 浅qiǎn 刚gāng 淹yān 哩li 叹tàn 唉ài 蹄tí 既jì
+二下|5|语文园地五|-|厨chú 柜guì 厢xiāng 商shāng 厦shà 洞dòng 穴xué 窟kū 窿lóng 窖jiào 窄zhǎi
+二下|6|阅读|14|甫fǔ 鸣míng 含hán 岭lǐng 泊bó 晓xiǎo 净jìng 寺sì 宋sòng 毕bì 竟jìng
+二下|6|阅读|15|压yā 蝉chán 蜘zhī 蛛zhū 响xiǎng 哗huā 渐jiàn
+二下|6|阅读|16|慌huāng 针zhēn 辨biàn 忠zhōng 导dǎo 盏zhǎn 永yǒng 闯chuǎng 碰pèng 稠chóu 稀xī 渠qú
+二下|6|阅读|17|宇yǔ 宙zhòu 稳wěn 必bì 须xū 固gù 杯bēi 重zhòng 态tài 即jí 使shǐ 饮yǐn 挤jǐ 浴yù 桶tǒng 简jiǎn
+二下|6|语文园地六|-|博bó 馆guǎn 览lǎn 技jì 育yù 究jiū 哨shào 诊zhěn 律lǜ
+二下|7|阅读|18|耷dā 遇yù 咦yí 竖shù 竿gān 舞wǔ 痛tòng 烦fán 扇shān
+二下|7|阅读|19|店diàn 寂jì 寞mò 罩zhào 牌pái 编biān 顾gù 夫fū 完wán 脖bó 趴pā 袜wà 匆cōng 蜈wú 蚣gōng
+二下|7|阅读|20|烂làn 换huàn 搬bān 喝hè 坑kēng 舒shū 集jí 播bō 茵yīn 砍kǎn 灌guàn 缺quē 栽zāi 泳yǒng 愣lèng
+二下|7|阅读|21|量liáng 昆kūn 怜lián 另lìng 仿fǎng 佛fú 尽jǐn 并bìng 任rèn 何hé 纺fǎng 竭jié 规guī 待dài 醒xǐng 挣zhèng 愉yú
+二下|7|语文园地七|-|扫sào 帚zhǒu 抹mā 拖tuō 簸bò 箕jī 玻bō 璃lí 垃lā 圾jī
+二下|8|阅读|22|射shè 桑sāng 值zhí 熔róng 类lèi 箭jiàn 翻fān 跨kuà 搭dā 裂liè 窜cuàn 炎yán 滋zī 润rùn 腾téng
+二下|8|阅读|23|帝dì 创chuàng 帽mào 启qǐ 召zhào 按àn 设shè 材cái 断duàn 替tì 其qí 待dāi 段duàn 互hù 供gōng 善shàn
+二下|8|阅读|24|洪hóng 滥làn 毁huǐ 毒dú 伤shāng 难nàn 继jì 续xù 败bài 训xùn 疏shū 努nǔ 驱qū 恢huī 功gōng 绩jì
+二下|8|语文园地八|-|钩gōu 铲chǎn 橙chéng 柿shì 源yuán 涨zhǎng 炬jù 灿càn 垮kuǎ 坟fén

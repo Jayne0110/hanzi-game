@@ -1,0 +1,4408 @@
+{
+ "app": "hanzi-game",
+ "version": 1,
+ "source": "统编版小学语文一、二年级识字表（修订版，人教社）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
+ "lists": [
+  {
+   "name": "二下 阅读1 古诗二首",
+   "items": [
+    {
+     "word": "咏",
+     "pinyin": "yǒng",
+     "english": "to chant (咏柳: Ode to the Willow)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "贺",
+     "pinyin": "hè",
+     "english": "to congratulate",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "妆",
+     "pinyin": "zhuāng",
+     "english": "makeup; to dress up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "丝",
+     "pinyin": "sī",
+     "english": "silk; thread",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "裁",
+     "pinyin": "cái",
+     "english": "to cut (cloth)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "剪",
+     "pinyin": "jiǎn",
+     "english": "scissors; to cut",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "莺",
+     "pinyin": "yīng",
+     "english": "oriole; warbler",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "拂",
+     "pinyin": "fú",
+     "english": "to brush gently",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "堤",
+     "pinyin": "dī",
+     "english": "dike",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "醉",
+     "pinyin": "zuì",
+     "english": "intoxicated; charmed",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "趁",
+     "pinyin": "chèn",
+     "english": "while; to take advantage of",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读2 找春天",
+   "items": [
+    {
+     "word": "脱",
+     "pinyin": "tuō",
+     "english": "to shed; to take off",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "袄",
+     "pinyin": "ǎo",
+     "english": "coat; jacket",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "遮",
+     "pinyin": "zhē",
+     "english": "to cover; to block",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "掩",
+     "pinyin": "yǎn",
+     "english": "to cover up; to conceal",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "探",
+     "pinyin": "tàn",
+     "english": "to explore; to search out",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "眉",
+     "pinyin": "méi",
+     "english": "eyebrow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "吐",
+     "pinyin": "tǔ",
+     "english": "to spit out; to put forth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "芽",
+     "pinyin": "yá",
+     "english": "bud; sprout",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "符",
+     "pinyin": "fú",
+     "english": "symbol; to match",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "解",
+     "pinyin": "jiě",
+     "english": "to untie; to solve",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "触",
+     "pinyin": "chù",
+     "english": "to touch; to make contact with sth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "杜",
+     "pinyin": "dù",
+     "english": "(as in 杜鹃: azalea; cuckoo)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "鹃",
+     "pinyin": "juān",
+     "english": "(as in 杜鹃: azalea; cuckoo)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读3 开满鲜花的小路",
+   "items": [
+    {
+     "word": "裹",
+     "pinyin": "guǒ",
+     "english": "to wrap around; bundle",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "颈",
+     "pinyin": "jǐng",
+     "english": "neck",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "寄",
+     "pinyin": "jì",
+     "english": "to mail; to send",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "粒",
+     "pinyin": "lì",
+     "english": "grain; granule",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "破",
+     "pinyin": "pò",
+     "english": "broken; damaged",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "漏",
+     "pinyin": "lòu",
+     "english": "to leak",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "懊",
+     "pinyin": "ào",
+     "english": "upset (懊丧: dejected)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "丧",
+     "pinyin": "sàng",
+     "english": "dejected (懊丧)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "啊",
+     "pinyin": "à",
+     "english": "oh! (realizing)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "巧",
+     "pinyin": "qiǎo",
+     "english": "clever; skillful",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "绚",
+     "pinyin": "xuàn",
+     "english": "bright (绚丽: gorgeous)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "狐",
+     "pinyin": "hú",
+     "english": "fox",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "狸",
+     "pinyin": "lí",
+     "english": "(as in 狐狸: fox)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "籽",
+     "pinyin": "zǐ",
+     "english": "seed (of a plant)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "礼",
+     "pinyin": "lǐ",
+     "english": "gift; manners",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读4 邓小平爷爷植树",
+   "items": [
+    {
+     "word": "邓",
+     "pinyin": "dèng",
+     "english": "(family name Deng)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "坛",
+     "pinyin": "tán",
+     "english": "flower bed (花坛)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "龄",
+     "pinyin": "líng",
+     "english": "age",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "格",
+     "pinyin": "gé",
+     "english": "pattern (格外: especially)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "致",
+     "pinyin": "zhì",
+     "english": "(as in 一致: same)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "勃",
+     "pinyin": "bó",
+     "english": "vigorous (生机勃勃: full of life)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "挖",
+     "pinyin": "wā",
+     "english": "to dig; to excavate",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "额",
+     "pinyin": "é",
+     "english": "forehead",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "汗",
+     "pinyin": "hàn",
+     "english": "perspiration; sweat",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "仍",
+     "pinyin": "réng",
+     "english": "still",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "肯",
+     "pinyin": "kěn",
+     "english": "willing",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "茁",
+     "pinyin": "zhuó",
+     "english": "sturdy (茁壮: strong and healthy)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "移",
+     "pinyin": "yí",
+     "english": "to move; to shift",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "挥",
+     "pinyin": "huī",
+     "english": "to wave; to brandish",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "扶",
+     "pinyin": "fú",
+     "english": "to support with the hand; to help sb up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地一",
+   "items": [
+    {
+     "word": "亭",
+     "pinyin": "tíng",
+     "english": "pavilion; booth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "咨",
+     "pinyin": "zī",
+     "english": "to consult; to seek advice",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "询",
+     "pinyin": "xún",
+     "english": "to ask about; to inquire about",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "剧",
+     "pinyin": "jù",
+     "english": "play; drama",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "塔",
+     "pinyin": "tǎ",
+     "english": "pagoda; tower",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "餐",
+     "pinyin": "cān",
+     "english": "meal; to eat",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "厅",
+     "pinyin": "tīng",
+     "english": "hall; room",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "厕",
+     "pinyin": "cè",
+     "english": "restroom; toilet",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读5 雷锋叔叔，你在哪里",
+   "items": [
+    {
+     "word": "迹",
+     "pinyin": "jì",
+     "english": "trace; mark",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "曾",
+     "pinyin": "céng",
+     "english": "once; ever",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "冒",
+     "pinyin": "mào",
+     "english": "to come out; to brave (the rain)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蒙",
+     "pinyin": "méng",
+     "english": "to cover",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "瞧",
+     "pinyin": "qiáo",
+     "english": "to look at; to see",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "泞",
+     "pinyin": "nìng",
+     "english": "muddy (泥泞)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "窝",
+     "pinyin": "wō",
+     "english": "nest; lair",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "顺",
+     "pinyin": "shùn",
+     "english": "along; smooth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "荆",
+     "pinyin": "jīng",
+     "english": "thorny shrub (荆棘: thorns)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "棘",
+     "pinyin": "jí",
+     "english": "thorns",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "瓣",
+     "pinyin": "bàn",
+     "english": "petal; segment",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "莹",
+     "pinyin": "yíng",
+     "english": "sparkling (晶莹)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "觅",
+     "pinyin": "mì",
+     "english": "to seek; to find",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "需",
+     "pinyin": "xū",
+     "english": "to require; to need",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "献",
+     "pinyin": "xiàn",
+     "english": "to offer; to present",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读6 千人糕",
+   "items": [
+    {
+     "word": "糕",
+     "pinyin": "gāo",
+     "english": "cake",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "尝",
+     "pinyin": "cháng",
+     "english": "to taste; to try (food)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "嘛",
+     "pinyin": "ma",
+     "english": "(particle: obviously)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "磨",
+     "pinyin": "mò",
+     "english": "millstone; to grind",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "粉",
+     "pinyin": "fěn",
+     "english": "powder; flour",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "糖",
+     "pinyin": "táng",
+     "english": "candy",
+     "pic": "",
+     "example": "吃糖",
+     "example_pinyin": "chī táng",
+     "parts": ""
+    },
+    {
+     "word": "料",
+     "pinyin": "liào",
+     "english": "material",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "甘",
+     "pinyin": "gān",
+     "english": "sweet (甘蔗: sugar cane)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蔗",
+     "pinyin": "zhè",
+     "english": "sugar cane",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "汁",
+     "pinyin": "zhī",
+     "english": "juice",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "熬",
+     "pinyin": "áo",
+     "english": "to boil for a long time",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "销",
+     "pinyin": "xiāo",
+     "english": "to sell (销售)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "售",
+     "pinyin": "shòu",
+     "english": "to sell; to retail",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "的",
+     "pinyin": "dí",
+     "english": "really (的确: indeed)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "确",
+     "pinyin": "què",
+     "english": "true; really (的确)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "应",
+     "pinyin": "yīng",
+     "english": "should (应该)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读7",
+   "items": [
+    {
+     "word": "弱",
+     "pinyin": "ruò",
+     "english": "weak; feeble",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "末",
+     "pinyin": "mò",
+     "english": "end; tip",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "亚",
+     "pinyin": "yà",
+     "english": "second; Asia",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "簇",
+     "pinyin": "cù",
+     "english": "cluster",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "拥",
+     "pinyin": "yōng",
+     "english": "to hug; to crowd around (簇拥)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "随",
+     "pinyin": "suí",
+     "english": "to follow; to comply with",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "芬",
+     "pinyin": "fēn",
+     "english": "perfume; fragrance",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "芳",
+     "pinyin": "fāng",
+     "english": "fragrant",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "突",
+     "pinyin": "tū",
+     "english": "sudden (突然)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "紧",
+     "pinyin": "jǐn",
+     "english": "tight; strict",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "递",
+     "pinyin": "dì",
+     "english": "to hand over",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "摸",
+     "pinyin": "mō",
+     "english": "to feel with the hand; to touch",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "显",
+     "pinyin": "xiǎn",
+     "english": "to show",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "娇",
+     "pinyin": "jiāo",
+     "english": "delicate; tender",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "掀",
+     "pinyin": "xiān",
+     "english": "to lift (a cover)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地二",
+   "items": [
+    {
+     "word": "程",
+     "pinyin": "chéng",
+     "english": "journey; process",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "魔",
+     "pinyin": "mó",
+     "english": "magic (魔术)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "术",
+     "pinyin": "shù",
+     "english": "skill; art",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "建",
+     "pinyin": "jiàn",
+     "english": "to establish; to found",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "筑",
+     "pinyin": "zhù",
+     "english": "to build; to construct",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "发",
+     "pinyin": "fà",
+     "english": "hair (理发: haircut)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "演",
+     "pinyin": "yǎn",
+     "english": "to act; to perform",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "营",
+     "pinyin": "yíng",
+     "english": "camp",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "务",
+     "pinyin": "wù",
+     "english": "work; task",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "判",
+     "pinyin": "pàn",
+     "english": "to judge",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "饲",
+     "pinyin": "sì",
+     "english": "to feed (animals)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "养",
+     "pinyin": "yǎng",
+     "english": "to raise (animals)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 识字1 神州谣",
+   "items": [
+    {
+     "word": "州",
+     "pinyin": "zhōu",
+     "english": "region (神州: China)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "谣",
+     "pinyin": "yáo",
+     "english": "ballad; rhyme",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "华",
+     "pinyin": "huá",
+     "english": "China; splendid",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "涌",
+     "pinyin": "yǒng",
+     "english": "to well up; to gush forth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "耸",
+     "pinyin": "sǒng",
+     "english": "to tower",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "隔",
+     "pinyin": "gé",
+     "english": "to separate; to partition",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "峡",
+     "pinyin": "xiá",
+     "english": "gorge",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "与",
+     "pinyin": "yǔ",
+     "english": "and; with",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "陆",
+     "pinyin": "lù",
+     "english": "land",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "各",
+     "pinyin": "gè",
+     "english": "each; every",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "谊",
+     "pinyin": "yì",
+     "english": "friendship",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "浓",
+     "pinyin": "nóng",
+     "english": "concentrated; dense",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "齐",
+     "pinyin": "qí",
+     "english": "neat; even",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "奋",
+     "pinyin": "fèn",
+     "english": "to strive",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "繁",
+     "pinyin": "fán",
+     "english": "many; busy",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 识字2 传统节日",
+   "items": [
+    {
+     "word": "传",
+     "pinyin": "chuán",
+     "english": "to pass on",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "统",
+     "pinyin": "tǒng",
+     "english": "to unite (传统: tradition)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "贴",
+     "pinyin": "tiē",
+     "english": "to stick; to paste",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "宵",
+     "pinyin": "xiāo",
+     "english": "night (元宵: Lantern Festival)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "巷",
+     "pinyin": "xiàng",
+     "english": "lane; alley",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "潮",
+     "pinyin": "cháo",
+     "english": "tide; damp",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "祭",
+     "pinyin": "jì",
+     "english": "to honor (ancestors)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "扫",
+     "pinyin": "sǎo",
+     "english": "to sweep",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "艾",
+     "pinyin": "ài",
+     "english": "mugwort (a plant)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "堂",
+     "pinyin": "táng",
+     "english": "hall; class",
+     "pic": "",
+     "example": "课堂",
+     "example_pinyin": "kètáng",
+     "parts": ""
+    },
+    {
+     "word": "乞",
+     "pinyin": "qǐ",
+     "english": "to beg (乞巧: a festival custom)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "郎",
+     "pinyin": "láng",
+     "english": "young man (牛郎)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "饼",
+     "pinyin": "bǐng",
+     "english": "pancake",
+     "pic": "",
+     "example": "月饼",
+     "example_pinyin": "yuèbing",
+     "parts": "饣+并"
+    },
+    {
+     "word": "赏",
+     "pinyin": "shǎng",
+     "english": "to enjoy; to admire",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "菊",
+     "pinyin": "jú",
+     "english": "chrysanthemum",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 识字3 “贝”的故事",
+   "items": [
+    {
+     "word": "甲",
+     "pinyin": "jiǎ",
+     "english": "shell (甲骨文: oracle bone writing)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "骨",
+     "pinyin": "gǔ",
+     "english": "bone",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "漂",
+     "pinyin": "piào",
+     "english": "pretty (漂亮)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "贵",
+     "pinyin": "guì",
+     "english": "expensive; highly valued",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "饰",
+     "pinyin": "shì",
+     "english": "decoration; ornament",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "品",
+     "pinyin": "pǐn",
+     "english": "article; commodity",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "携",
+     "pinyin": "xié",
+     "english": "to carry; to take along",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "易",
+     "pinyin": "yì",
+     "english": "easy; to trade",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "损",
+     "pinyin": "sǔn",
+     "english": "to damage",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "钱",
+     "pinyin": "qián",
+     "english": "coin; money",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "币",
+     "pinyin": "bì",
+     "english": "money; coins",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "财",
+     "pinyin": "cái",
+     "english": "money; wealth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "赚",
+     "pinyin": "zhuàn",
+     "english": "to earn; to make a profit",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "赔",
+     "pinyin": "péi",
+     "english": "to lose money; to pay for damage",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "购",
+     "pinyin": "gòu",
+     "english": "to buy; to purchase",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 识字4 中国美食",
+   "items": [
+    {
+     "word": "拌",
+     "pinyin": "bàn",
+     "english": "to mix; to mix in",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "菠",
+     "pinyin": "bō",
+     "english": "spinach",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "煎",
+     "pinyin": "jiān",
+     "english": "to pan fry; to sauté",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "腐",
+     "pinyin": "fǔ",
+     "english": "(as in 豆腐: tofu)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "茄",
+     "pinyin": "qié",
+     "english": "eggplant",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "烤",
+     "pinyin": "kǎo",
+     "english": "to roast; to grill",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "葱",
+     "pinyin": "cōng",
+     "english": "scallion; green onion",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "炖",
+     "pinyin": "dùn",
+     "english": "to stew",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蘑",
+     "pinyin": "mó",
+     "english": "mushroom",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "菇",
+     "pinyin": "gū",
+     "english": "mushroom",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蒸",
+     "pinyin": "zhēng",
+     "english": "to steam",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "饺",
+     "pinyin": "jiǎo",
+     "english": "dumpling",
+     "pic": "",
+     "example": "饺子",
+     "example_pinyin": "jiǎozi",
+     "parts": "饣+交"
+    },
+    {
+     "word": "炸",
+     "pinyin": "zhá",
+     "english": "to deep-fry",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "酱",
+     "pinyin": "jiàng",
+     "english": "sauce; paste",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "粥",
+     "pinyin": "zhōu",
+     "english": "porridge",
+     "pic": "",
+     "example": "喝粥",
+     "example_pinyin": "hē zhōu",
+     "parts": ""
+    },
+    {
+     "word": "蛋",
+     "pinyin": "dàn",
+     "english": "egg",
+     "pic": "",
+     "example": "鸡蛋",
+     "example_pinyin": "jīdàn",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地三",
+   "items": [
+    {
+     "word": "津",
+     "pinyin": "jīn",
+     "english": "(as in 津津有味: with great relish)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "酸",
+     "pinyin": "suān",
+     "english": "sour; tart",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "溜",
+     "pinyin": "liū",
+     "english": "to slide; to sneak",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "辣",
+     "pinyin": "là",
+     "english": "hot (spicy); pungent",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "乎",
+     "pinyin": "hū",
+     "english": "(as in 热乎乎: nice and warm)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "喷",
+     "pinyin": "pēn",
+     "english": "to spray; to spurt",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "腻",
+     "pinyin": "nì",
+     "english": "greasy; too oily",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "绵",
+     "pinyin": "mián",
+     "english": "soft (软绵绵)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "脆",
+     "pinyin": "cuì",
+     "english": "crispy",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "邦",
+     "pinyin": "bāng",
+     "english": "country",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读8 彩色的梦",
+   "items": [
+    {
+     "word": "梦",
+     "pinyin": "mèng",
+     "english": "dream; to dream",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "躺",
+     "pinyin": "tǎng",
+     "english": "to lie down; to recline",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "聊",
+     "pinyin": "liáo",
+     "english": "to chat",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蹦",
+     "pinyin": "bèng",
+     "english": "to jump; to bounce",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "郁",
+     "pinyin": "yù",
+     "english": "lush (葱郁)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "囱",
+     "pinyin": "cōng",
+     "english": "(as in 烟囱: chimney)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "般",
+     "pinyin": "bān",
+     "english": "sort; kind",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "精",
+     "pinyin": "jīng",
+     "english": "fine; spirit",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "境",
+     "pinyin": "jìng",
+     "english": "place; area",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "叮",
+     "pinyin": "dīng",
+     "english": "(as in 叮咛: to urge again and again)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "咛",
+     "pinyin": "níng",
+     "english": "(as in 叮咛: to urge again and again)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读9 一匹出色的马",
+   "items": [
+    {
+     "word": "匹",
+     "pinyin": "pǐ",
+     "english": "(measure word for horses)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "郊",
+     "pinyin": "jiāo",
+     "english": "suburbs; outskirts",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "微",
+     "pinyin": "wēi",
+     "english": "tiny; miniature",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "泛",
+     "pinyin": "fàn",
+     "english": "to spread (泛起: to rise)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "波",
+     "pinyin": "bō",
+     "english": "wave",
+     "pic": "",
+     "example": "水波",
+     "example_pinyin": "shuǐbō",
+     "parts": ""
+    },
+    {
+     "word": "纹",
+     "pinyin": "wén",
+     "english": "line; trace",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "异",
+     "pinyin": "yì",
+     "english": "different; other",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "恋",
+     "pinyin": "liàn",
+     "english": "to be attached to",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "舍",
+     "pinyin": "shě",
+     "english": "to give up (舍不得: hate to part with)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "求",
+     "pinyin": "qiú",
+     "english": "to seek; to look for",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "株",
+     "pinyin": "zhū",
+     "english": "(measure word for plants)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "拾",
+     "pinyin": "shí",
+     "english": "to pick up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "骑",
+     "pinyin": "qí",
+     "english": "to ride",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "骄",
+     "pinyin": "jiāo",
+     "english": "proud",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "傲",
+     "pinyin": "ào",
+     "english": "proud",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读10",
+   "items": [
+    {
+     "word": "渡",
+     "pinyin": "dù",
+     "english": "to cross; to pass through",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "荫",
+     "pinyin": "yīn",
+     "english": "shade (of a tree)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蔽",
+     "pinyin": "bì",
+     "english": "to cover; to shield",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "阿",
+     "pinyin": "ā",
+     "english": "(as in 阿姨: auntie)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "姨",
+     "pinyin": "yí",
+     "english": "mother's sister; aunt",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "撑",
+     "pinyin": "chēng",
+     "english": "to support; to prop up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "便",
+     "pinyin": "biàn",
+     "english": "convenient; then",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "冈",
+     "pinyin": "gāng",
+     "english": "hill; ridge",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "懂",
+     "pinyin": "dǒng",
+     "english": "to understand; to comprehend",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "案",
+     "pinyin": "àn",
+     "english": "case (答案: answer)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地四",
+   "items": [
+    {
+     "word": "倒",
+     "pinyin": "dǎo",
+     "english": "to fall over (不倒翁)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "翁",
+     "pinyin": "wēng",
+     "english": "old man (不倒翁: roly-poly toy)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "橡",
+     "pinyin": "xiàng",
+     "english": "rubber; oak (橡皮: eraser)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "枪",
+     "pinyin": "qiāng",
+     "english": "gun",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "控",
+     "pinyin": "kòng",
+     "english": "to control",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "坦",
+     "pinyin": "tǎn",
+     "english": "flat (坦克: tank)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "克",
+     "pinyin": "kè",
+     "english": "(as in 坦克: tank); gram",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "航",
+     "pinyin": "háng",
+     "english": "to sail; to fly (航模: model plane)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "模",
+     "pinyin": "mó",
+     "english": "model (模型)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "型",
+     "pinyin": "xíng",
+     "english": "model; type",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读11 寓言二则",
+   "items": [
+    {
+     "word": "寓",
+     "pinyin": "yù",
+     "english": "(as in 寓言: fable)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "则",
+     "pinyin": "zé",
+     "english": "rule; (measure word for fables)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "亡",
+     "pinyin": "wáng",
+     "english": "to lose; to die",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "补",
+     "pinyin": "bǔ",
+     "english": "to repair; to patch",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "牢",
+     "pinyin": "láo",
+     "english": "pen (for animals)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "圈",
+     "pinyin": "juàn",
+     "english": "pen (for animals)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "叼",
+     "pinyin": "diāo",
+     "english": "to hold in the mouth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "修",
+     "pinyin": "xiū",
+     "english": "to repair",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "堵",
+     "pinyin": "dǔ",
+     "english": "to block up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "悔",
+     "pinyin": "huǐ",
+     "english": "to regret; to repent",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "实",
+     "pinyin": "shí",
+     "english": "real; solid",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "焦",
+     "pinyin": "jiāo",
+     "english": "anxious (焦急); burnt",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "筋",
+     "pinyin": "jīn",
+     "english": "(as in 筋疲力尽: exhausted)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "喘",
+     "pinyin": "chuǎn",
+     "english": "to gasp; to pant",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "费",
+     "pinyin": "fèi",
+     "english": "to cost; to spend",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "截",
+     "pinyin": "jié",
+     "english": "to cut off (a length); to stop",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读12 画杨桃",
+   "items": [
+    {
+     "word": "室",
+     "pinyin": "shì",
+     "english": "room",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "而",
+     "pinyin": "ér",
+     "english": "and; as well as",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "幅",
+     "pinyin": "fú",
+     "english": "(measure word for paintings)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "哈",
+     "pinyin": "hā",
+     "english": "ha (laughing)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "审",
+     "pinyin": "shěn",
+     "english": "to examine",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "肃",
+     "pinyin": "sù",
+     "english": "solemn (严肃: serious)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "晌",
+     "pinyin": "shǎng",
+     "english": "(as in 半晌: a long while)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "嘻",
+     "pinyin": "xī",
+     "english": "hee hee (laughing)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "悦",
+     "pinyin": "yuè",
+     "english": "pleased; to please",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "诲",
+     "pinyin": "huì",
+     "english": "to teach (教诲)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读13 小马过河",
+   "items": [
+    {
+     "word": "棚",
+     "pinyin": "péng",
+     "english": "shed; canopy",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "驮",
+     "pinyin": "tuó",
+     "english": "to carry on the back",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "坊",
+     "pinyin": "fáng",
+     "english": "mill; workshop (磨坊)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "挡",
+     "pinyin": "dǎng",
+     "english": "to block",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "伯",
+     "pinyin": "bó",
+     "english": "uncle (伯伯)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "浅",
+     "pinyin": "qiǎn",
+     "english": "shallow; light (color)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "刚",
+     "pinyin": "gāng",
+     "english": "just; a moment ago",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "淹",
+     "pinyin": "yān",
+     "english": "to flood; to submerge",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "哩",
+     "pinyin": "li",
+     "english": "(particle, like 呢)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "叹",
+     "pinyin": "tàn",
+     "english": "to sigh",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "唉",
+     "pinyin": "ài",
+     "english": "(sigh) alas",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蹄",
+     "pinyin": "tí",
+     "english": "hoof",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "既",
+     "pinyin": "jì",
+     "english": "already; since",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地五",
+   "items": [
+    {
+     "word": "厨",
+     "pinyin": "chú",
+     "english": "kitchen",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "柜",
+     "pinyin": "guì",
+     "english": "cupboard; cabinet",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "厢",
+     "pinyin": "xiāng",
+     "english": "carriage (车厢)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "商",
+     "pinyin": "shāng",
+     "english": "trade; shop",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "厦",
+     "pinyin": "shà",
+     "english": "tall building",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "洞",
+     "pinyin": "dòng",
+     "english": "cave; hole",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "穴",
+     "pinyin": "xué",
+     "english": "cave; cavity",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "窟",
+     "pinyin": "kū",
+     "english": "cave; hole",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "窿",
+     "pinyin": "lóng",
+     "english": "(as in 窟窿: hole)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "窖",
+     "pinyin": "jiào",
+     "english": "cellar",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "窄",
+     "pinyin": "zhǎi",
+     "english": "narrow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读14 古诗二首",
+   "items": [
+    {
+     "word": "甫",
+     "pinyin": "fǔ",
+     "english": "(杜甫: a poet's name)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "鸣",
+     "pinyin": "míng",
+     "english": "to chirp; to sing (birds)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "含",
+     "pinyin": "hán",
+     "english": "to hold in the mouth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "岭",
+     "pinyin": "lǐng",
+     "english": "mountain range; mountain ridge",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "泊",
+     "pinyin": "bó",
+     "english": "to moor (a boat)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "晓",
+     "pinyin": "xiǎo",
+     "english": "dawn; to know",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "净",
+     "pinyin": "jìng",
+     "english": "clean",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "寺",
+     "pinyin": "sì",
+     "english": "temple",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "宋",
+     "pinyin": "sòng",
+     "english": "Song dynasty; (family name Song)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "毕",
+     "pinyin": "bì",
+     "english": "to finish (毕竟: after all)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "竟",
+     "pinyin": "jìng",
+     "english": "(as in 毕竟: after all)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读15 雷雨",
+   "items": [
+    {
+     "word": "压",
+     "pinyin": "yā",
+     "english": "to press",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蝉",
+     "pinyin": "chán",
+     "english": "cicada",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蜘",
+     "pinyin": "zhī",
+     "english": "(as in 蜘蛛: spider)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蛛",
+     "pinyin": "zhū",
+     "english": "(as in 蜘蛛: spider)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "响",
+     "pinyin": "xiǎng",
+     "english": "loud; sound",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "哗",
+     "pinyin": "huā",
+     "english": "(sound of rushing water: whoosh)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "渐",
+     "pinyin": "jiàn",
+     "english": "gradual; gradually",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读16 要是你在野外迷了路",
+   "items": [
+    {
+     "word": "慌",
+     "pinyin": "huāng",
+     "english": "panicky",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "针",
+     "pinyin": "zhēn",
+     "english": "needle; pin",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "辨",
+     "pinyin": "biàn",
+     "english": "to tell apart",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "忠",
+     "pinyin": "zhōng",
+     "english": "loyal",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "导",
+     "pinyin": "dǎo",
+     "english": "to guide",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "盏",
+     "pinyin": "zhǎn",
+     "english": "(measure word for lamps)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "永",
+     "pinyin": "yǒng",
+     "english": "forever; always",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "闯",
+     "pinyin": "chuǎng",
+     "english": "to rush; to dash",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "碰",
+     "pinyin": "pèng",
+     "english": "to bump; to meet",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "稠",
+     "pinyin": "chóu",
+     "english": "thick; dense",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "稀",
+     "pinyin": "xī",
+     "english": "sparse; scattered",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "渠",
+     "pinyin": "qú",
+     "english": "ditch; canal",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读17 太空生活趣事多",
+   "items": [
+    {
+     "word": "宇",
+     "pinyin": "yǔ",
+     "english": "universe (宇宙)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "宙",
+     "pinyin": "zhòu",
+     "english": "universe (宇宙)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "稳",
+     "pinyin": "wěn",
+     "english": "steady",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "必",
+     "pinyin": "bì",
+     "english": "must; necessarily",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "须",
+     "pinyin": "xū",
+     "english": "must (必须)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "固",
+     "pinyin": "gù",
+     "english": "firm (固定: fixed)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "杯",
+     "pinyin": "bēi",
+     "english": "cup",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "重",
+     "pinyin": "zhòng",
+     "english": "heavy",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "态",
+     "pinyin": "tài",
+     "english": "state; attitude",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "即",
+     "pinyin": "jí",
+     "english": "even if (即使)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "使",
+     "pinyin": "shǐ",
+     "english": "to make; to use",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "饮",
+     "pinyin": "yǐn",
+     "english": "to drink",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "挤",
+     "pinyin": "jǐ",
+     "english": "crowded; to squeeze",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "浴",
+     "pinyin": "yù",
+     "english": "bath",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "桶",
+     "pinyin": "tǒng",
+     "english": "bucket; barrel",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "简",
+     "pinyin": "jiǎn",
+     "english": "simple",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地六",
+   "items": [
+    {
+     "word": "博",
+     "pinyin": "bó",
+     "english": "rich; broad (博物馆: museum)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "馆",
+     "pinyin": "guǎn",
+     "english": "building; hall",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "览",
+     "pinyin": "lǎn",
+     "english": "to view (展览: exhibition)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "技",
+     "pinyin": "jì",
+     "english": "skill",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "育",
+     "pinyin": "yù",
+     "english": "to raise; to educate (体育: P.E.)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "究",
+     "pinyin": "jiū",
+     "english": "(as in 研究: to study)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "哨",
+     "pinyin": "shào",
+     "english": "whistle",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "诊",
+     "pinyin": "zhěn",
+     "english": "to examine (a patient)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "律",
+     "pinyin": "lǜ",
+     "english": "law; rule",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读18 大象的耳朵",
+   "items": [
+    {
+     "word": "耷",
+     "pinyin": "dā",
+     "english": "to droop (耷拉)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "遇",
+     "pinyin": "yù",
+     "english": "to encounter; to happen upon",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "咦",
+     "pinyin": "yí",
+     "english": "huh? (surprise)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "竖",
+     "pinyin": "shù",
+     "english": "upright",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "竿",
+     "pinyin": "gān",
+     "english": "pole; rod",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "舞",
+     "pinyin": "wǔ",
+     "english": "to dance",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "痛",
+     "pinyin": "tòng",
+     "english": "pain",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "烦",
+     "pinyin": "fán",
+     "english": "annoyed; worried",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "扇",
+     "pinyin": "shān",
+     "english": "to fan",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读19 蜘蛛开店",
+   "items": [
+    {
+     "word": "店",
+     "pinyin": "diàn",
+     "english": "shop",
+     "pic": "",
+     "example": "书店",
+     "example_pinyin": "shūdiàn",
+     "parts": ""
+    },
+    {
+     "word": "寂",
+     "pinyin": "jì",
+     "english": "quiet; lonely (寂寞)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "寞",
+     "pinyin": "mò",
+     "english": "lonely (寂寞)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "罩",
+     "pinyin": "zhào",
+     "english": "cover; to cover",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "牌",
+     "pinyin": "pái",
+     "english": "sign; board",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "编",
+     "pinyin": "biān",
+     "english": "to weave; to knit",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "顾",
+     "pinyin": "gù",
+     "english": "customer (顾客); to look after",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "夫",
+     "pinyin": "fū",
+     "english": "man; husband",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "完",
+     "pinyin": "wán",
+     "english": "to finish; to be over",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "脖",
+     "pinyin": "bó",
+     "english": "neck",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "趴",
+     "pinyin": "pā",
+     "english": "to lie on one's stomach",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "袜",
+     "pinyin": "wà",
+     "english": "socks; stockings",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "匆",
+     "pinyin": "cōng",
+     "english": "in a hurry",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蜈",
+     "pinyin": "wú",
+     "english": "(as in 蜈蚣: centipede)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "蚣",
+     "pinyin": "gōng",
+     "english": "(as in 蜈蚣: centipede)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读20 青蛙卖泥塘",
+   "items": [
+    {
+     "word": "烂",
+     "pinyin": "làn",
+     "english": "rotten; worn out",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "换",
+     "pinyin": "huàn",
+     "english": "to exchange; to change (clothes etc)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "搬",
+     "pinyin": "bān",
+     "english": "to move (things)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "喝",
+     "pinyin": "hè",
+     "english": "to shout (吆喝: to call out selling)",
+     "pic": "",
+     "example": "喝水",
+     "example_pinyin": "hē shuǐ",
+     "parts": "口+曷"
+    },
+    {
+     "word": "坑",
+     "pinyin": "kēng",
+     "english": "pit; hole",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "舒",
+     "pinyin": "shū",
+     "english": "comfortable (舒服)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "集",
+     "pinyin": "jí",
+     "english": "to gather; to collect",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "播",
+     "pinyin": "bō",
+     "english": "to broadcast; to sow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "茵",
+     "pinyin": "yīn",
+     "english": "(as in 绿草如茵: like a green carpet)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "砍",
+     "pinyin": "kǎn",
+     "english": "to chop; to cut down",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "灌",
+     "pinyin": "guàn",
+     "english": "to irrigate; to pour",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "缺",
+     "pinyin": "quē",
+     "english": "to lack",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "栽",
+     "pinyin": "zāi",
+     "english": "to plant; to grow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "泳",
+     "pinyin": "yǒng",
+     "english": "swimming; to swim",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "愣",
+     "pinyin": "lèng",
+     "english": "to be stunned",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读21 小毛虫",
+   "items": [
+    {
+     "word": "量",
+     "pinyin": "liáng",
+     "english": "to measure",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "昆",
+     "pinyin": "kūn",
+     "english": "(as in 昆虫: insect)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "怜",
+     "pinyin": "lián",
+     "english": "to pity (可怜)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "另",
+     "pinyin": "lìng",
+     "english": "other; another",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "仿",
+     "pinyin": "fǎng",
+     "english": "(as in 仿佛: as if)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "佛",
+     "pinyin": "fú",
+     "english": "(as in 仿佛: as if)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "尽",
+     "pinyin": "jǐn",
+     "english": "as much as possible",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "并",
+     "pinyin": "bìng",
+     "english": "and; actually",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "任",
+     "pinyin": "rèn",
+     "english": "any (任何)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "何",
+     "pinyin": "hé",
+     "english": "what; any (任何)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "纺",
+     "pinyin": "fǎng",
+     "english": "to spin (thread)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "竭",
+     "pinyin": "jié",
+     "english": "to use up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "规",
+     "pinyin": "guī",
+     "english": "rule",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "待",
+     "pinyin": "dài",
+     "english": "to wait; to treat",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "醒",
+     "pinyin": "xǐng",
+     "english": "to wake up; to be awake",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "挣",
+     "pinyin": "zhèng",
+     "english": "to struggle free",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "愉",
+     "pinyin": "yú",
+     "english": "happy (愉快)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地七",
+   "items": [
+    {
+     "word": "扫",
+     "pinyin": "sào",
+     "english": "(as in 扫帚: broom)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "帚",
+     "pinyin": "zhǒu",
+     "english": "(as in 扫帚: broom)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "抹",
+     "pinyin": "mā",
+     "english": "to wipe (抹布: cloth)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "拖",
+     "pinyin": "tuō",
+     "english": "to drag; to mop",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "簸",
+     "pinyin": "bò",
+     "english": "(as in 簸箕: dustpan)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "箕",
+     "pinyin": "jī",
+     "english": "(as in 簸箕: dustpan)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "玻",
+     "pinyin": "bō",
+     "english": "(as in 玻璃: glass)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "璃",
+     "pinyin": "lí",
+     "english": "(as in 玻璃: glass)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "垃",
+     "pinyin": "lā",
+     "english": "(as in 垃圾: garbage)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "圾",
+     "pinyin": "jī",
+     "english": "(as in 垃圾: garbage)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读22 羿射九日",
+   "items": [
+    {
+     "word": "射",
+     "pinyin": "shè",
+     "english": "to shoot",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "桑",
+     "pinyin": "sāng",
+     "english": "mulberry tree",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "值",
+     "pinyin": "zhí",
+     "english": "value; worth",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "熔",
+     "pinyin": "róng",
+     "english": "to melt",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "类",
+     "pinyin": "lèi",
+     "english": "kind; type",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "箭",
+     "pinyin": "jiàn",
+     "english": "arrow",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "翻",
+     "pinyin": "fān",
+     "english": "to turn over; to flip over",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "跨",
+     "pinyin": "kuà",
+     "english": "to step across; to stride over",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "搭",
+     "pinyin": "dā",
+     "english": "to build; to put up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "裂",
+     "pinyin": "liè",
+     "english": "to split; to crack",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "窜",
+     "pinyin": "cuàn",
+     "english": "to dart",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "炎",
+     "pinyin": "yán",
+     "english": "hot; scorching",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "滋",
+     "pinyin": "zī",
+     "english": "to nourish (滋润)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "润",
+     "pinyin": "rùn",
+     "english": "moist",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "腾",
+     "pinyin": "téng",
+     "english": "to rise; to soar",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读23",
+   "items": [
+    {
+     "word": "帝",
+     "pinyin": "dì",
+     "english": "emperor",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "创",
+     "pinyin": "chuàng",
+     "english": "to create",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "帽",
+     "pinyin": "mào",
+     "english": "hat",
+     "pic": "",
+     "example": "帽子",
+     "example_pinyin": "màozi",
+     "parts": ""
+    },
+    {
+     "word": "启",
+     "pinyin": "qǐ",
+     "english": "to open; to start",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "召",
+     "pinyin": "zhào",
+     "english": "to call together",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "按",
+     "pinyin": "àn",
+     "english": "to press",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "设",
+     "pinyin": "shè",
+     "english": "to set up",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "材",
+     "pinyin": "cái",
+     "english": "material",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "断",
+     "pinyin": "duàn",
+     "english": "to break; to snap",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "替",
+     "pinyin": "tì",
+     "english": "to replace; for",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "其",
+     "pinyin": "qí",
+     "english": "his; her; its; that",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "待",
+     "pinyin": "dāi",
+     "english": "to stay",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "段",
+     "pinyin": "duàn",
+     "english": "section; part",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "互",
+     "pinyin": "hù",
+     "english": "each other",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "供",
+     "pinyin": "gōng",
+     "english": "to supply",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "善",
+     "pinyin": "shàn",
+     "english": "kind; good",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 阅读24 大禹治水",
+   "items": [
+    {
+     "word": "洪",
+     "pinyin": "hóng",
+     "english": "flood",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "滥",
+     "pinyin": "làn",
+     "english": "to overflow (泛滥: to flood)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "毁",
+     "pinyin": "huǐ",
+     "english": "to destroy",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "毒",
+     "pinyin": "dú",
+     "english": "poison",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "伤",
+     "pinyin": "shāng",
+     "english": "to hurt; injury",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "难",
+     "pinyin": "nàn",
+     "english": "disaster; trouble",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "继",
+     "pinyin": "jì",
+     "english": "to continue; to follow after",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "续",
+     "pinyin": "xù",
+     "english": "to continue; to replenish",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "败",
+     "pinyin": "bài",
+     "english": "to lose; to fail",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "训",
+     "pinyin": "xùn",
+     "english": "to train; to teach",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "疏",
+     "pinyin": "shū",
+     "english": "to dredge; to clear",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "努",
+     "pinyin": "nǔ",
+     "english": "to try hard (努力)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "驱",
+     "pinyin": "qū",
+     "english": "to drive away",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "恢",
+     "pinyin": "huī",
+     "english": "to restore (恢复)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "功",
+     "pinyin": "gōng",
+     "english": "merit; achievement",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "绩",
+     "pinyin": "jì",
+     "english": "achievement",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "二下 语文园地八",
+   "items": [
+    {
+     "word": "钩",
+     "pinyin": "gōu",
+     "english": "hook",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "铲",
+     "pinyin": "chǎn",
+     "english": "spade; shovel",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "橙",
+     "pinyin": "chéng",
+     "english": "orange tree; orange (color)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "柿",
+     "pinyin": "shì",
+     "english": "persimmon",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "源",
+     "pinyin": "yuán",
+     "english": "source",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "涨",
+     "pinyin": "zhǎng",
+     "english": "to rise (water, prices)",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "炬",
+     "pinyin": "jù",
+     "english": "torch",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "灿",
+     "pinyin": "càn",
+     "english": "bright; brilliant",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "垮",
+     "pinyin": "kuǎ",
+     "english": "to collapse",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    },
+    {
+     "word": "坟",
+     "pinyin": "fén",
+     "english": "grave",
+     "pic": "",
+     "example": "",
+     "example_pinyin": "",
+     "parts": ""
+    }
+   ],
+   "sents": []
+  }
+ ]
+}
