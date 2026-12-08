@@ -94,13 +94,29 @@ button{font-family:inherit;cursor:pointer}
 .iconbtn{border:none;background:#fff;border-radius:999px;padding:.8vh 1.2vw;font-size:2.2vh;font-weight:700;color:var(--ink);box-shadow:0 .5vh 0 rgba(0,0,0,.08)}
 .iconbtn.on{background:#FFF1C2;box-shadow:0 .5vh 0 #E8B800}
 .iconbtn:disabled{opacity:.4}
-.scores{display:flex;gap:1vw}
-.team{display:flex;align-items:center;gap:.6vw;background:#fff;border:.4vh solid transparent;border-radius:999px;padding:.5vh 1vw;font-size:2.4vh;font-weight:700;box-shadow:0 .5vh 0 rgba(0,0,0,.08)}
-.team .em{font-family:var(--emoji);font-size:3vh}
+.scores{display:flex;gap:1vw;flex-wrap:wrap}
+.team{display:flex;align-items:center;gap:.6vw;background:#fff;border:.4vh solid transparent;border-radius:999px;padding:.3vh 1vw .3vh .4vw;font-size:2.8vh;font-weight:800;font-family:var(--en);box-shadow:0 .5vh 0 rgba(0,0,0,.08)}
+.team .em,.award .em,.turnmsg .em,.teamnames .em{font-family:var(--emoji);display:inline-block;line-height:1;filter:drop-shadow(0 .3vh 0 rgba(0,0,0,.15))}
+.team .em{font-size:6.4vh;margin:-1vh 0;animation:bob 2.4s ease-in-out infinite}
+.team:nth-child(2) .em{animation-delay:.3s}.team:nth-child(3) .em{animation-delay:.6s}.team:nth-child(4) .em{animation-delay:.9s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-.5vh) rotate(4deg)}}
+.award button{font-family:var(--en)}
+.award button .em{font-size:4.4vh;vertical-align:middle}
+.turnmsg .em{font-size:5vh;vertical-align:middle}
+.teamnames .em{font-size:34px;vertical-align:middle;margin-right:4px}
+.teamnames input{font-family:var(--en)}
+.final .team .em{font-size:8vh}
 .team .pts{font-size:3.6vh;font-weight:900;color:var(--orange-d);min-width:2em;text-align:center}
 .team button{border:none;background:#F1EEE6;border-radius:50%;width:3.4vh;height:3.4vh;font-size:2vh;padding:0}
-.team.lead{border-color:var(--green)}
-.team.turn{border-color:var(--yellow);background:#FFF6CF;animation:pulse 1.2s ease-in-out infinite}
+.team{--tc:#ccc;--tb:#fff;background:var(--tb);border-color:var(--tc);border-width:.5vh;color:var(--ink)}
+.team:nth-child(1),.award button:nth-child(1){--tc:#F25C66;--tb:#FFE4E6}
+.team:nth-child(2),.award button:nth-child(2){--tc:#B9773F;--tb:#F6E7D6}
+.team:nth-child(3),.award button:nth-child(3){--tc:#E0A800;--tb:#FFF3C4}
+.team:nth-child(4),.award button:nth-child(4){--tc:#3D8BFD;--tb:#DDEBFF}
+.team .pts{color:var(--tc);filter:brightness(.8)}
+.team.lead{transform:scale(1.08);box-shadow:0 .6vh 0 var(--tc)}
+.team.lead::after{content:"⭐";font-family:var(--emoji);font-size:3vh}
+.team.turn{box-shadow:0 0 0 .6vh #FFE066;animation:pulse 1.2s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 .8vh rgba(255,210,76,.45)}}
 .stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5vh;min-height:0}
 .prompt{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:34vh}
@@ -182,9 +198,9 @@ button{font-family:inherit;cursor:pointer}
 .bottombar{display:flex;align-items:center;justify-content:center;gap:1.2vw;min-height:9vh}
 .bottombar .btn{font-size:2.8vh;padding:1.4vh 2.6vw}
 .award{display:flex;gap:1vw;align-items:center;font-size:2.8vh;color:var(--green-d);font-weight:800}
-.award button{font-size:2.8vh;border:none;border-radius:999px;padding:1.2vh 1.6vw;background:var(--blue);color:#fff;font-weight:800;box-shadow:0 .6vh 0 #2D7FCC}
+.award button{font-size:2.8vh;border:.5vh solid var(--tc,#3D8BFD);border-radius:999px;padding:.6vh 1.6vw .6vh .8vw;background:var(--tb,#fff);color:var(--ink);font-weight:800;box-shadow:0 .6vh 0 var(--tc,#2D7FCC)}
 .award button .em{font-family:var(--emoji)}
-.award button.on{background:var(--yellow);color:var(--ink);box-shadow:0 .6vh 0 #E0A800}
+.award button.on{background:var(--tc);color:#fff;transform:translateY(.3vh);box-shadow:0 .3vh 0 rgba(0,0,0,.25)}
 
 /* ---------- 答对 / 答错 ---------- */
 #fb{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;pointer-events:none}
@@ -344,9 +360,12 @@ const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; 
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const SKEY = "hanzi.settings.v1", HKEY = "hanzi.hard.v1";
 const DEFAULT = { level: 1, groups: [1], game: "choose", dir: "mix", answer: "shout", teams: 2,
-  teamNames: ["枫叶队", "黑熊队", "驯鹿队", "雪狼队"], count: 10, pairs: 6, showPy: true, hard: false };
+  teamNames: ["Maple", "Bears", "Caribou", "Wolves"], count: 10, pairs: 6, showPy: true, hard: false };
 const TEAM_EMOJI = ["🍁", "🐻", "🦌", "🐺"];
 let S = Object.assign({}, DEFAULT, load(SKEY, {}));
+// 旧版本存的中文默认队名换成英文；老师自己改过的名字不动
+const OLD_NAMES = ["枫叶队", "黑熊队", "驯鹿队", "雪狼队"];
+S.teamNames = DEFAULT.teamNames.map((d, i) => { const n = (S.teamNames || [])[i]; return !n || OLD_NAMES.includes(n) || /^第\d队$/.test(n) ? d : n; });
 const save = () => store(SKEY, S);
 let hardSet = new Set(load(HKEY, []).filter(w => byWord.has(w)));
 const saveHard = () => store(HKEY, [...hardSet]);
@@ -525,8 +544,8 @@ function renderSetup() {
   $("teamCount").innerHTML = "<span>几队：</span>" + [2, 3, 4].map(n =>
     `<button class="pill ${S.teams === n ? "on" : ""}" data-teams="${n}">${n} 队</button>`).join("");
   $("teamNames").innerHTML = S.teamNames.slice(0, S.teams).map((n, i) =>
-    `<label><span style="font-family:var(--emoji)">${TEAM_EMOJI[i]}</span>
-       <input data-tname="${i}" value="${esc(n)}" maxlength="8"></label>`).join("");
+    `<label><span class="em">${TEAM_EMOJI[i]}</span>
+       <input data-tname="${i}" value="${esc(n)}" maxlength="12"></label>`).join("");
   const isMatch = S.game === "match";
   $("countLabel").textContent = isMatch ? "几对牌：" : "题数：";
   $("counts").innerHTML = isMatch
@@ -563,7 +582,7 @@ $("setup").addEventListener("click", ev => {
   save(); renderSetup();
 });
 $("setup").addEventListener("input", ev => {
-  if (ev.target.dataset.tname) { S.teamNames[+ev.target.dataset.tname] = ev.target.value || `第${+ev.target.dataset.tname + 1}队`; save(); }
+  if (ev.target.dataset.tname) { S.teamNames[+ev.target.dataset.tname] = ev.target.value || `Team ${+ev.target.dataset.tname + 1}`; save(); }
   if (ev.target.id === "showPy") { S.showPy = ev.target.checked; save(); }
 });
 
