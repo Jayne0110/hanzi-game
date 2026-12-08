@@ -36,6 +36,7 @@ button{font-family:inherit;cursor:pointer}
 .mascot{width:110px;flex:none;animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px) rotate(-3deg)}}
 .brand h1{margin:0;font-size:48px;color:var(--green-d);font-family:var(--hz);text-shadow:3px 3px 0 #fff,-2px -2px 0 #fff,2px -2px 0 #fff,-2px 2px 0 #fff}
+.brand .btn.ghost{white-space:nowrap;font-size:17px;padding:10px 22px;flex:none}
 .brand h1 .lv{font-family:var(--en);font-size:18px;color:#fff;background:var(--orange);border-radius:999px;padding:3px 12px;vertical-align:middle;margin-left:10px;text-shadow:none}
 .sub{color:var(--muted);margin:6px 0 0;font-size:15px;background:#fff;display:inline-block;padding:6px 14px;border-radius:14px;box-shadow:0 3px 0 rgba(0,0,0,.05)}
 .step{background:#fff;border-radius:26px;padding:20px 22px;margin-bottom:18px;box-shadow:0 6px 0 rgba(31,107,66,.08),0 10px 24px rgba(0,0,0,.04)}
@@ -79,8 +80,8 @@ button{font-family:inherit;cursor:pointer}
 .btn{border:none;border-radius:999px;padding:14px 34px;font-size:21px;font-weight:800;background:var(--green);color:#fff;box-shadow:0 6px 0 var(--green-d);transition:transform .1s,box-shadow .1s}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--green-d)}
-#startBtn{background:var(--orange);box-shadow:0 6px 0 var(--orange-d);font-size:24px;padding:14px 46px}
-#startBtn:not(:disabled){animation:wiggle 2.4s ease-in-out infinite}
+#startBtn,#pyStartBtn{background:var(--orange);box-shadow:0 6px 0 var(--orange-d);font-size:24px;padding:14px 46px}
+#startBtn:not(:disabled),#pyStartBtn:not(:disabled){animation:wiggle 2.4s ease-in-out infinite}
 @keyframes wiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-4deg)}90%{transform:rotate(4deg)}95%{transform:rotate(-2deg)}}
 .btn.ghost{background:#fff;color:var(--green-d);box-shadow:0 6px 0 #CFE5D8}
 .btn:disabled{opacity:.4;cursor:not-allowed;animation:none}
@@ -279,6 +280,40 @@ button{font-family:inherit;cursor:pointer}
 .ed .chip{display:inline-block;border-radius:999px;padding:0 10px;margin:0 4px 0 0;background:#DFF3E7;color:var(--green-d);font-weight:700}
 .ed .chip.no{background:#F3EFE6;color:#A59E90;font-weight:400}
 
+/* ---------- 首页 ---------- */
+#home{max-width:1100px;margin:0 auto;padding:4vh 28px;display:flex;flex-direction:column;align-items:center}
+.homemascot{width:150px;animation:bob 2.6s ease-in-out infinite}
+.hometitle{margin:8px 0 26px;font-size:56px;color:var(--green-d);font-family:var(--hz);text-shadow:3px 3px 0 #fff,-2px -2px 0 #fff,2px -2px 0 #fff,-2px 2px 0 #fff}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:34px;width:100%}
+.appcard{border:5px solid #fff;border-radius:36px;padding:30px 24px 34px;background:#FFF6DA;display:flex;flex-direction:column;align-items:center;gap:12px;font-size:19px;line-height:1.6;color:var(--muted);box-shadow:0 12px 0 #EAD9A4;transition:transform .15s}
+.appcard.py{background:#EAF4FF;box-shadow:0 12px 0 #BCD7F5}
+.appcard:hover{transform:translateY(-6px) rotate(-1deg)}
+.appcard b{font-size:44px;color:var(--green-d)}
+.appbig{display:flex;align-items:center;justify-content:center;width:190px;height:190px;font-size:140px;line-height:1;border-radius:28px;background:#fff;color:var(--ink)}
+.appbig.hzbox{font-family:var(--hz);border:6px solid var(--red)}
+.appbig.pyt{font-size:96px;border:6px solid var(--blue);color:var(--blue)}
+
+/* ---------- 拼音 ---------- */
+:root{--pyf:"Comic Sans MS","Century Gothic","Segoe UI",sans-serif}
+.pyt{font-family:var(--pyf);font-weight:700;font-style:normal}
+#pysetup{max-width:1120px;margin:0 auto;padding:22px 28px 130px}
+#pysetup .grp .chars{font-size:22px;letter-spacing:0}
+.t-ini{color:#2F6FD6;font-style:normal;font-weight:700}.t-fin{color:#D9475A;font-style:normal;font-weight:700}.t-whole{color:#1E9A61;font-style:normal;font-weight:700}
+.note .t-ini,.note .t-fin,.note .t-whole{font-family:var(--ui)}
+.bigpy{font-family:var(--pyf);font-weight:700;font-size:26vh;line-height:1.15;background:#fff;border:.6vh solid currentColor;border-radius:4vh;padding:0 6vh;min-width:40vh;text-align:center;box-shadow:0 1.2vh 0 rgba(0,0,0,.08)}
+.pytype{font-size:4vh;font-weight:800;color:var(--muted);min-height:6vh;margin-top:1.4vh}
+.pychip{border:.5vh solid #DDEBFF;background:#fff;border-radius:2.4vh;padding:1vh 2vw;display:flex;flex-direction:column;align-items:center;box-shadow:0 .8vh 0 rgba(0,0,0,.06)}
+.pychip .pyt{font-size:7vh;color:var(--ink)}
+.pychip small{font-family:var(--pyf);font-size:2.6vh;color:var(--muted)}
+.op .osub{font-size:2.8vh;color:var(--muted);font-weight:700}
+.op .pyo{font-family:var(--pyf);font-weight:700;font-size:min(12vh,6.5vw);line-height:1.25}
+.eq .part.pyp{font-family:var(--pyf);font-weight:700;background-image:none;border-color:var(--blue);box-shadow:0 1vh 0 rgba(61,139,253,.18);width:auto;min-width:22vh;padding:0 3vh;font-size:14vh}
+.eq .part.pyp.box{border-color:#B9C4BE;color:#B9C4BE;font-family:var(--pyf)}
+.eq .part.pyp.box.filled{border-style:solid;border-color:var(--D);color:var(--green);font-family:var(--pyf);font-size:14vh}
+.eq .part.pyp.res{border-color:var(--orange)}
+.speaker.small{width:20vh;height:20vh;font-size:10vh}
+.mc .front .mpyt{font-size:min(9vh,4.6vw);text-align:center;line-height:1.2}
+
 /* 帮助 */
 #help{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:30}
 #help .box{background:#fff;border-radius:26px;padding:26px 32px;max-width:680px;font-size:17px;line-height:1.9}
@@ -290,11 +325,27 @@ button{font-family:inherit;cursor:pointer}
 <div id="scenery"></div>
 <div id="fb" class="hidden"><div class="fbbox"><div class="fbpanda"></div><div class="fbtext"></div></div></div>
 
+<!-- ===================== 首页：两个入口 ===================== -->
+<section id="home" class="screen hidden">
+  <div class="homemascot" id="homeMascot"></div>
+  <h1 class="hometitle">中文课堂游戏</h1>
+  <div class="apps">
+    <button class="appcard" data-app="hanzi"><span class="appbig hzbox">字</span><b>认汉字</b>
+      <span>Level 1–3 · 课堂同步 · 课本字表<br>七种玩法</span></button>
+    <button class="appcard py" data-app="pinyin"><span class="appbig pyt">ɑ ō</span><b>学拼音</b>
+      <span>统编版一上 13 课<br>声母 · 韵母 · 声调 · 拼读</span></button>
+  </div>
+</section>
+
+<!-- ===================== 拼音设置页（内容由 renderPySetup 画） ===================== -->
+<section id="pysetup" class="screen hidden"></section>
+
 <!-- ===================== 设置页 ===================== -->
-<section id="setup" class="screen">
+<section id="setup" class="screen hidden">
   <div class="brand"><div class="mascot" id="mascot"></div>
     <div><h1>认汉字 · 课堂游戏<span class="lv">Level 1–3</span></h1>
-    <p class="sub">选好今天要练的字和玩法，点「开始」。投影时按 <b>F</b> 全屏，按 <b>?</b> 看快捷键。</p></div></div>
+    <p class="sub">选好今天要练的字和玩法，点「开始」。投影时按 <b>F</b> 全屏，按 <b>?</b> 看快捷键。</p></div>
+    <span style="flex:1"></span><button class="btn ghost" id="homeApp">⌂ 首页</button></div>
   <div id="voiceWarn" class="warn hidden">这台电脑没有找到中文语音，「听一听」会没有声音。请用 Chrome 或 Edge 打开，或在系统设置里安装中文（简体）语音。</div>
 
   <div class="step">
@@ -386,6 +437,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 
 <script src="wordlist.js"></script>
+<script src="pinyin.js"></script>
 <script>
 "use strict";
 const DATA = window.WORDLIST;
@@ -418,7 +470,8 @@ const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; 
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const SKEY = "hanzi.settings.v1", HKEY = "hanzi.hard.v1";
 const DEFAULT = { level: 1, groups: [1], game: "choose", dir: "mix", answer: "shout", teams: 2,
-  teamNames: ["Maple", "Bears", "Elk", "Wolves"], count: 10, pairs: 6, showPy: true, hard: false };
+  teamNames: ["Maple", "Bears", "Elk", "Wolves"], count: 10, pairs: 6, showPy: true, hard: false,
+  app: "", pyLessons: [1], pyGame: "flash", pyDir: "mix" };
 const TEAM_EMOJI = ["🍁", "🐻", "🦌", "🐺"];
 let S = Object.assign({}, DEFAULT, load(SKEY, {}));
 // 旧版本存的中文默认队名换成英文；老师自己改过的名字不动
@@ -566,7 +619,7 @@ function pyKey(py) {                // hǎo → hao3，lǜ → lv4，ma → ma5�
   return /^[a-z]+$/.test(base) ? base + tone : null;
 }
 // 要读的东西：一段文字，或者 { text, py }（单个字带上拼音，多音字才能读对）
-const sayOf = e => e ? { text: e.word, py: e.pinyin } : null;
+const sayOf = e => e ? (e.say || { text: e.word, py: e.pinyin }) : null;   // 拼音的字条自带 say：{ text, url }
 function audioURL(text, py) {
   const single = [...text].length === 1;
   if (single && !py) py = byWord.get(text)?.pinyin;
@@ -577,7 +630,7 @@ function audioURL(text, py) {
 }
 function playOne(item, then) {
   const text = typeof item === "string" ? item : item.text;
-  const url = audioURL(text, item.py);
+  const url = item.url || audioURL(text, item.py);
   if (!url || noAudioFile.has(url)) return tts(text, then);
   const a = new Audio(url);
   let failed = false;
@@ -1194,6 +1247,7 @@ let G = null;
 
 function start() {
   save();
+  if (S.app === "pinyin") return pyStart();
   const mode = answerMode();
   if (S.game === "flash") {
     const items = selectedPool().slice().sort((a, b) => a.level - b.level || a.group - b.group);
@@ -1209,9 +1263,9 @@ function start() {
   render();
   onQuestionShown();   // 听一听第一题：老师点了「开始」之后浏览器才允许出声
 }
-function show(id) { for (const s of ["setup", "play", "end"]) $(s).classList.toggle("hidden", s !== id); }
+function show(id) { for (const s of ["home", "setup", "pysetup", "play", "end"]) $(s).classList.toggle("hidden", s !== id); }
 const curTarget = () => G.mode === "flash" ? G.items[G.i] : G.mode === "match" ? G.last : G.items[G.i].target;
-const gameName = () => GAMES.find(g => g.id === S.game).name;
+const gameName = () => G?.app === "pinyin" ? PY_GAMES.find(g => g.id === S.pyGame).name : GAMES.find(g => g.id === S.game).name;
 
 /* ---------- 画面 ---------- */
 function render() {
@@ -1220,10 +1274,11 @@ function render() {
   $("progress").textContent = G.mode === "match"
     ? `已配对 ${G.cards.filter(c => c.done).length / 2} / ${G.cards.length / 2}`
     : `${G.i + 1} / ${G.items.length}`;
+  $("hardBtn").classList.toggle("hidden", G.app === "pinyin");
   $("hardBtn").disabled = !cur;
   $("hardBtn").classList.toggle("on", !!cur && hardSet.has(cur.word));
   renderScores();
-  if (G.mode === "flash") return renderFlash();
+  if (G.mode === "flash") return G.app === "pinyin" ? renderPyFlash() : renderFlash();
   if (G.mode === "match") return renderMatch();
   renderQuiz();
 }
@@ -1261,6 +1316,7 @@ function renderQuiz() {
     const tag = G.answer === "cards" ? `<span class="tag" style="background:var(--${LETTERS[k]})">${LETTERS[k]}</span>` : `<span class="tag">${LETTERS[k]}</span>`;
     let body;
     if (q.optStyle === "mean") body = picHTML(o.pic, "pic") + `<div class="en ${o.pic ? "" : "solo"}">${esc(o.en)}</div>`;
+    else if (q.optStyle === "py") body = `<div class="pyo">${esc(o.hz)}</div>${o.sub ? `<div class="osub">${esc(o.sub)}</div>` : ""}`;
     else if (q.optStyle === "rad") body = `<div class="hz">${esc(o.hz)}</div><div class="en">${esc(o.en)}</div><div class="sub">${rev ? esc(o.sub) : ""}</div>`;
     else body = `<div class="hz ${[...o.hz].length > 1 ? "long" : ""}">${esc(o.hz)}</div><div class="opy">${rev ? esc(o.py || "") : ""}</div>`;
     return `<button class="op ${cls}" data-op="${k}">${tag}<div class="opbody">${body}</div></button>`;
@@ -1285,7 +1341,7 @@ function renderMatch() {
   const n = G.cards.length, cols = n <= 12 ? 4 : n <= 16 ? 4 : 5, rows = Math.ceil(n / cols);
   $("stage").className = "stage";
   $("stage").innerHTML = `<div class="board" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${G.cards.map((c, i) => {
-    const front = c.face === "hz"
+    const front = c.text ? `<div class="pyt mpyt">${esc(c.text)}</div>` : c.face === "hz"
       ? `<div class="hz">${esc(c.e.word)}</div><div class="mpy">${S.showPy || c.done ? esc(c.e.pinyin) : ""}</div>`
       : picHTML(c.e.pic, "pic") + `<div class="en">${esc(c.e.english)}</div>`;
     return `<button class="mc ${c.up ? "up" : ""} ${c.done ? "done" : ""} ${c.miss ? "miss" : ""}" data-card="${i}">
@@ -1302,7 +1358,7 @@ function act(a) {
   const cur = curTarget();
   if (a === "say") return say(G.mode === "quiz" ? G.items[G.i].say : sayOf(cur));
   if (a === "hard") {
-    if (!cur) return;
+    if (!cur || G.app === "pinyin") return;
     if (hardSet.has(cur.word)) { hardSet.delete(cur.word); G.hardThisRound.delete(cur.word); }
     else { hardSet.add(cur.word); G.hardThisRound.add(cur.word); }
     saveHard(); return render();
@@ -1335,7 +1391,7 @@ function award(i) {
   render();
 }
 function onQuestionShown() {
-  if (G.mode === "quiz" && G.items[G.i].autoSay) setTimeout(() => say(G.items[G.i].say), 350);
+  if (G.mode === "quiz" && G.items[G.i].autoSay) { const q = G.items[G.i]; setTimeout(() => G && G.items?.[G.i] === q && say(q.say), 350); };
 }
 // 翻牌：配上了，这一队加分、接着翻；没配上，两张翻回去，轮到下一队
 function flip(i) {
@@ -1366,6 +1422,7 @@ $("play").addEventListener("click", ev => {
   if (d.act) act(d.act);
   else if (d.op) pick(+d.op);
   else if (d.card) flip(+d.card);
+  else if (d.ex) say(G.ex?.[+d.ex]?.say);
   else if (d.award) award(+d.award);
   else if (d.minus) { G.scores[+d.minus] = Math.max(0, G.scores[+d.minus] - 1); renderScores(); }
   else if (b.id === "hardBtn") act("hard");
@@ -1374,7 +1431,10 @@ $("play").addEventListener("click", ev => {
 });
 
 function toggleFs() { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); }
-function home() { G = null; if ("speechSynthesis" in window) speechSynthesis.cancel(); show("setup"); renderSetup(); }
+function home() {
+  const py = G?.app === "pinyin"; G = null; if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (py) { show("pysetup"); renderPySetup(); } else { show("setup"); renderSetup(); }
+}
 
 function finish() {
   if (!G) return;
@@ -1387,7 +1447,7 @@ function finish() {
       <div class="final">${G.scores.map((p, i) => `<div class="team ${p === max && max > 0 ? "win" : ""}">
         <span class="em">${TEAM_EMOJI[i]}</span>${esc(S.teamNames[i])}<span class="pts">${p}</span></div>`).join("")}</div>`;
   } else html += `<h1>${G.mode === "flash" ? "认完了！" : "完成！真棒！"}</h1>`;
-  const total = G.mode === "flash" ? `共 ${G.items.length} 个字` : G.mode === "match" ? `${G.cards.length / 2} 对全部配上，翻了 ${G.flips} 次` : `共 ${G.items.length} 题`;
+  const total = G.mode === "flash" ? `共 ${G.items.length} ${G.app === "pinyin" ? "张卡" : "个字"}` : G.mode === "match" ? `${G.cards.length / 2} 对全部配上，翻了 ${G.flips} 次` : `共 ${G.items.length} 题`;
   html += hard.length ? `<div class="endsub">这一轮标记的难字（下次可选「难字复习」）</div><div class="hardlist">${esc(hard.join(" "))}</div>`
                       : `<div class="endsub">${total}</div>`;
   html += `<div class="row"><button class="btn" id="againBtn">再来一轮</button><button class="btn ghost" id="backBtn">回到设置</button></div>`;
@@ -1400,9 +1460,319 @@ function finish() {
     s.style.animationDuration = 3 + Math.random() * 3 + "s"; s.style.animationDelay = Math.random() * 1.5 + "s";
     $("end").appendChild(s);
   }
-  $("againBtn").onclick = start;
+  const app = G.app;
+  $("againBtn").onclick = () => { S.app = app || "hanzi"; start(); };
   $("backBtn").onclick = home;
 }
+
+/* =====================================================================
+   拼音乐园：按统编版一年级上册的拼音顺序，13 课。
+   出题、作答、分组计分、结束页都和认汉字共用；题目格式一样（见「出题」）。
+   ===================================================================== */
+const PYD = window.PINYIN || { syl: {}, file: {} };
+const PY_LESSONS = [
+  { n: 1,  ini: [], fin: ["a", "o", "e"], whole: [] },
+  { n: 2,  ini: ["y", "w"], fin: ["i", "u", "ü"], whole: ["yi", "wu", "yu"] },
+  { n: 3,  ini: ["b", "p", "m", "f"] },
+  { n: 4,  ini: ["d", "t", "n", "l"] },
+  { n: 5,  ini: ["g", "k", "h"] },
+  { n: 6,  ini: ["j", "q", "x"] },
+  { n: 7,  ini: ["z", "c", "s"], whole: ["zi", "ci", "si"] },
+  { n: 8,  ini: ["zh", "ch", "sh", "r"], whole: ["zhi", "chi", "shi", "ri"] },
+  { n: 9,  fin: ["ai", "ei", "ui"] },
+  { n: 10, fin: ["ao", "ou", "iu"] },
+  { n: 11, fin: ["ie", "üe", "er"], whole: ["ye", "yue"] },
+  { n: 12, fin: ["an", "en", "in", "un", "ün"], whole: ["yuan", "yin", "yun"] },
+  { n: 13, fin: ["ang", "eng", "ing", "ong"], whole: ["ying"] },
+].map(l => ({ ini: [], fin: [], whole: [], ...l }));
+const PY_TYPE = { ini: "声母", fin: "韵母", whole: "整体认读音节" };
+const TONE_NAME = ["", "第一声", "第二声", "第三声", "第四声"];
+// 声母按课本的呼读音读（b 读 bō，f 读 fó…）；韵母 i u ü 读 yī wū yū；ong 没有对应的字，用单独录的音
+const LETTER_SAY = { b: "bo1", p: "po1", m: "mo1", f: "fo2", d: "de2", t: "te4", n: "ne4", l: "le4", g: "ge1", k: "ke1", h: "he1",
+  j: "ji1", q: "qi1", x: "xi1", zh: "zhi1", ch: "chi1", sh: "shi1", r: "ri4", z: "zi1", c: "ci1", s: "si1", y: "yi1", w: "wu1",
+  a: "a1", o: "o1", e: "e1", i: "yi1", u: "wu1", "ü": "yu1", ai: "ai1", ei: "ei1", ui: "wei1", ao: "ao1", ou: "ou1", iu: "you1",
+  ie: "ye1", "üe": "yue1", er: "er2", an: "an1", en: "en1", in: "yin1", un: "wen1", "ün": "yun1", ang: "ang1", eng: "eng1", ing: "ying1" };
+const PY_LETTERS = new Map();      // 字母 → { word, type, lesson, say }
+const pyFileOf = k => "audio/" + (PYD.file?.[k] || "py/" + k + ".mp3");
+const sylSay = k => ({ text: PYD.syl[k] || "", url: pyFileOf(k) });
+for (const l of PY_LESSONS) for (const type of ["ini", "fin", "whole"]) for (const w of l[type]) {
+  let k = LETTER_SAY[w];
+  if (type === "whole") k = [1, 2, 3, 4].map(t => w.replace(/ü/g, "v") + t).find(x => PYD.syl[x]);
+  const say = w === "ong" ? { text: "嗡", url: "audio/letter/ong.mp3" } : sylSay(k);
+  PY_LETTERS.set(w, { word: w, type, lesson: l.n, say, py: true });
+}
+const PY_INITIALS = PY_LESSONS.flatMap(l => l.ini), PY_FINALS = new Set(PY_LESSONS.flatMap(l => l.fin)), PY_WHOLE = new Set(PY_LESSONS.flatMap(l => l.whole));
+// 字典里有、但课本不教的音节
+const PY_SKIP = new Set(["lo", "yo", "den", "nou", "kei", "zhei", "shei", "dia", "fiao", "bia", "pia", "nen", "tei", "sei", "cei", "rua", "lüan"]);
+function parseSyl(b) {             // bā 的底子 ba → { parts:["b","a"], ini, med, fin }；jun → j + ün；三拼 guā → g + u + a
+  if (PY_WHOLE.has(b)) return { parts: [b], whole: true };
+  const ini = ["zh", "ch", "sh"].find(p => b.startsWith(p)) || (PY_INITIALS.includes(b[0]) ? b[0] : "");
+  let rest = b.slice(ini.length);
+  if (/^[jqxy]$/.test(ini) && rest[0] === "u") rest = "ü" + rest.slice(1);    // j q x y 后面的 u 其实是 ü
+  if (PY_FINALS.has(rest)) return { parts: ini ? [ini, rest] : [rest], ini, med: "", fin: rest };
+  if (ini && /^[iuü]/.test(rest) && PY_FINALS.has(rest.slice(1))) return { parts: [ini, rest[0], rest.slice(1)], ini, med: rest[0], fin: rest.slice(1) };
+  return null;
+}
+const PY_BASES = new Map();        // ba → { base, tones:[1,2,3,4], parts, lesson, letters }
+for (const k of Object.keys(PYD.syl)) {
+  const m = k.match(/^([a-z]+)([1-4])$/); if (!m) continue;
+  const b = m[1].replace(/v/g, "ü");
+  if (PY_SKIP.has(b)) continue;
+  if (!PY_BASES.has(b)) {
+    const p = parseSyl(b); if (!p) continue;
+    const letters = p.parts.map(x => x === "i" || x === "u" || x === "ü" ? x : x);
+    if (!letters.every(x => PY_LETTERS.has(x))) continue;
+    PY_BASES.set(b, { base: b, tones: [], ...p, letters, lesson: Math.max(...letters.map(x => PY_LETTERS.get(x).lesson)) });
+  }
+  PY_BASES.get(b).tones.push(+m[2]);
+}
+for (const B of PY_BASES.values()) B.tones.sort();
+// 一个带调的音节，当作一张「字条」
+function sylEntry(B, t) {
+  const key = B.base.replace(/ü/g, "v") + t;
+  const word = toneSyl(B.base, t);
+  const shown = B.whole ? [word] : B.parts.map((p, i) => i === B.parts.length - 1 ? toneSyl(p, t) : p);
+  return { word, base: B.base, tone: t, B, parts: shown, say: sylSay(key), py: true };
+}
+// 容易混的字母：做干扰项时优先用
+const PY_CONFUSE = [["b", "d", "p", "q"], ["m", "n"], ["f", "t"], ["n", "l"], ["g", "k", "h"], ["j", "q", "x"], ["z", "zh"], ["c", "ch"], ["s", "sh"],
+  ["r", "l"], ["u", "ü"], ["i", "ü"], ["e", "er"], ["ai", "ei"], ["ao", "ou"], ["ie", "üe"], ["ui", "iu"], ["an", "ang"], ["en", "eng"],
+  ["in", "ing"], ["un", "ün"], ["ong", "eng"], ["zi", "zhi"], ["ci", "chi"], ["si", "shi"], ["yu", "wu"], ["yi", "yu"], ["yin", "ying"], ["yun", "yue"]];
+const confuseOf = w => new Set(PY_CONFUSE.filter(g => g.includes(w)).flat().filter(x => x !== w));
+
+const PY_GAMES = [
+  { id: "flash",  ico: "🃏", name: "拼音闪卡", desc: "上课认读：大字母，点一下就读，翻面看例子。" },
+  { id: "listen", ico: "👂", name: "听音选拼音", desc: "听一个声母、韵母或音节，在四个里选对的。" },
+  { id: "tone",   ico: "🎵", name: "声调抢答", desc: "听音节，选第几声。可以配合手势一起比划。" },
+  { id: "spell",  ico: "🧩", name: "拼一拼", desc: "b + ā = ？ 拼出音节，或者找出缺的声母、韵母。" },
+  { id: "match",  ico: "🎴", name: "找朋友", desc: "翻两张牌：「b + ā」和「bā」配成一对。分队轮流翻。" },
+];
+const PY_DIRS = {
+  listen: [["mix", "混合"], ["letter", "听字母"], ["syl", "听音节"]],
+  spell: [["mix", "混合"], ["join", "拼出音节"], ["split", "找缺的字母"]],
+};
+const pySel = () => S.pyLessons.filter(n => n >= 1 && n <= 13);
+const pyMax = () => Math.max(0, ...pySel());
+// 这次练的字母（勾选的课）；学过的字母（到勾选的最后一课为止）
+function pyLetters(onlyFocus) {
+  const sel = new Set(pySel()), max = pyMax();
+  return [...PY_LETTERS.values()].filter(L => onlyFocus ? sel.has(L.lesson) : L.lesson <= max);
+}
+// 学过的音节；优先含有这次练的字母的
+function pyBases(filter, min = 4) {
+  const max = pyMax(), focus = new Set(pyLetters(true).map(L => L.word));
+  const learned = [...PY_BASES.values()].filter(B => B.lesson <= max && filter(B));
+  const f = learned.filter(B => B.letters.some(x => focus.has(x)));
+  return f.length >= min ? f : learned;
+}
+const spellable = B => !B.whole && B.parts.length >= 2;
+const toneable = B => B.tones.length === 4;
+function pyPool() {
+  const g = S.pyGame;
+  if (g === "flash") return pyLetters(true).sort((a, b) => a.lesson - b.lesson);
+  if (g === "tone") return pyBases(toneable, 1);
+  if (g === "spell" || g === "match") return pyBases(spellable, g === "match" ? 3 : 1);
+  if (S.pyDir === "letter") return pyLetters(true);
+  if (S.pyDir === "syl") return pyBases(() => true, 1);
+  return [...pyLetters(true), ...pyBases(() => true, 1)];
+}
+const randTone = B => B.tones[Math.random() * B.tones.length | 0];
+// 从候选里挑干扰项：先挑「容易混的」，再挑别的；显示的字不能重复
+function pickDistract(right, cands, prefer, n = 3) {
+  const out = [], seen = new Set([right]);
+  for (const list of [shuffle(cands.filter(prefer)), shuffle(cands)]) for (const c of list) {
+    if (out.length >= n) break;
+    const w = typeof c === "string" ? c : c.word;
+    if (!seen.has(w)) { seen.add(w); out.push(c); }
+  }
+  return out;
+}
+const pyOpt = (word, right, sub = "") => ({ hz: word, right, sub });
+const speakerHTML = `<button class="speaker" data-act="say" title="再听一遍（S）">🔊</button>`;
+
+function qPyListenLetter(L) {
+  const same = pyLetters(false).filter(x => x.type === L.type || (L.type !== "ini" && x.type !== "ini"));
+  const cands = same.length >= 4 ? same : pyLetters(false);     // 只用学过的；第 1 课只有 a o e，就三个选项
+  const conf = confuseOf(L.word);
+  const ds = pickDistract(L.word, cands, x => conf.has(x.word));
+  return { kind: "pylisten", target: L, say: L.say, autoSay: true, optStyle: "py", prompt: () => speakerHTML,
+    opts: shuffle([L, ...ds]).map(x => pyOpt(x.word, x === L, "")),
+    info: `<span class="pyt">${esc(L.word)}</span>　${PY_TYPE[L.type]}` };
+}
+function qPyListenSyl(B) {
+  const t = randTone(B), e = sylEntry(B, t);
+  // 干扰项：同一个声调、只差声母或只差韵母的音节最难分
+  const cands = [...PY_BASES.values()].filter(x => x.lesson <= pyMax() && x.base !== B.base && x.tones.includes(t));
+  const near = x => !B.whole && !x.whole && (x.ini === B.ini || x.fin === B.fin);
+  const ds = pickDistract(e.word, cands.map(x => sylEntry(x, t)), x => near(x.B));
+  return { kind: "pylisten", target: e, say: e.say, autoSay: true, optStyle: "py", prompt: () => speakerHTML,
+    opts: shuffle([e, ...ds]).map(x => pyOpt(x.word, x === e)),
+    info: `<span class="pyt">${esc(e.parts.join(" + "))}${B.whole ? "" : " → " + esc(e.word)}</span>　${TONE_NAME[t]}` };
+}
+function qPyTone(B) {               // 四个选项按 一二三四声 排好，不打乱，方便配合手势
+  const t = randTone(B), e = sylEntry(B, t);
+  return { kind: "pytone", target: e, say: e.say, autoSay: true, optStyle: "py", prompt: () => speakerHTML,
+    opts: [1, 2, 3, 4].map(k => pyOpt(toneSyl(B.base, k), k === t, TONE_NAME[k] + " " + "ˉˊˇˋ"[k - 1])),
+    info: `<span class="pyt">${esc(e.word)}</span>　${TONE_NAME[t]}` };
+}
+function qPySpell(B, i) {
+  const t = randTone(B), e = sylEntry(B, t);
+  const dir = S.pyDir === "mix" ? (i % 2 ? "split" : "join") : S.pyDir;
+  const part = (p, cls = "") => `<span class="part pyp ${cls}">${esc(p)}</span>`;
+  const plus = `<span class="sign">＋</span>`, eqs = `<span class="sign">＝</span>`;
+  const info = `<span class="pyt">${esc(e.parts.join(" + "))} → ${esc(e.word)}</span>　${TONE_NAME[t]}`;
+  if (dir === "join") {
+    // 干扰项：换一个声调、换声母、换韵母
+    const learned = [...PY_BASES.values()].filter(x => x.lesson <= pyMax() && spellable(x) && x.base !== B.base);
+    const ds = [];
+    const other = B.tones.filter(x => x !== t); if (other.length) ds.push(sylEntry(B, other[Math.random() * other.length | 0]));
+    ds.push(...pickDistract(e.word, learned.filter(x => x.tones.includes(t)).map(x => sylEntry(x, t)).filter(x => !ds.some(d => d.word === x.word)),
+      x => x.B.ini === B.ini || x.B.fin === B.fin, 3 - ds.length));
+    return { kind: "pyspell", target: e, say: e.say, optStyle: "py",
+      prompt: rev => `<div class="eq">${e.parts.map(p => part(p)).join(plus)}${eqs}${rev ? part(e.word, "box filled") : part("？", "box")}</div>`,
+      opts: shuffle([e, ...ds]).map(x => pyOpt(x.word, x === e)), info };
+  }
+  // 找缺的字母：挖掉声母或韵母
+  const hole = Math.random() < 0.5 ? 0 : e.parts.length - 1;
+  const ans = e.parts[hole];
+  let cands;
+  if (hole === 0) cands = pyLetters(false).filter(L => L.type === "ini").map(L => L.word);
+  else cands = pyLetters(false).filter(L => L.type === "fin").map(L => toneSyl(L.word, t));
+  if (cands.length < 4) cands = hole === 0 ? PY_INITIALS.slice() : [...PY_FINALS].map(f => toneSyl(f, t));
+  // j q x 后面的 ü 写成 u：不能让 u 和 ü 同时出现，不然两个都「对」
+  const plain = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ü/g, "u");
+  cands = cands.filter(c => plain(c) !== plain(ans));
+  const conf = confuseOf(hole === 0 ? B.ini : B.fin);
+  const ds = pickDistract(ans, cands, c => conf.has(plain(c)) || [...conf].some(x => toneSyl(x, t) === c));
+  // 不写出整个音节（不然一看就知道缺什么）：听读音，找出缺的那个
+  return { kind: "pyspell", target: e, say: e.say, autoSay: true, optStyle: "py",
+    prompt: rev => `<div class="eq">${e.parts.map((p, k) => k === hole ? (rev ? part(p, "box filled") : part("？", "box")) : part(p)).join(plus)}${eqs}${rev
+      ? part(e.word, "res") : `<button class="speaker small" data-act="say" title="再听一遍（S）">🔊</button>`}</div>`,
+    opts: shuffle([ans, ...ds]).map(x => pyOpt(x, x === ans)), info };
+}
+function buildPyQuiz() {
+  const pool = pyPool(), items = [];
+  while (items.length < S.count && pool.length) for (const x of shuffle(pool)) {
+    if (items.length >= S.count) break;
+    if (items[items.length - 1] !== x) items.push(x);
+  }
+  return items.map((x, i) => {
+    if (S.pyGame === "tone") return qPyTone(x);
+    if (S.pyGame === "spell") return qPySpell(x, i);
+    return x.base ? qPyListenSyl(x) : qPyListenLetter(x);
+  });
+}
+function buildPyMatch() {
+  const chosen = shuffle(pyPool()).slice(0, S.pairs).map(B => sylEntry(B, randTone(B)));
+  return shuffle(chosen.flatMap(e => [{ e, face: "parts", text: e.parts.join(" + ") }, { e, face: "syl", text: e.word }]))
+    .map((c, i) => ({ ...c, n: i + 1, up: false, done: false }));
+}
+const pyAnswerMode = () => S.pyGame === "match" && S.answer === "cards" ? "shout" : S.answer;
+function pyStart() {
+  const mode = pyAnswerMode();
+  if (S.pyGame === "flash") G = { app: "pinyin", mode: "flash", items: pyPool(), i: 0, flipped: false, hardThisRound: new Set() };
+  else if (S.pyGame === "match") G = { app: "pinyin", mode: "match", cards: buildPyMatch(), open: [], busy: false, turn: 0, flips: 0, last: null,
+      scores: Array(S.teams).fill(0), hardThisRound: new Set(), answer: mode };
+  else G = { app: "pinyin", mode: "quiz", items: buildPyQuiz(), i: 0, revealed: false, tried: new Set(),
+      scores: Array(S.teams).fill(0), awarded: new Set(), hardThisRound: new Set(), answer: mode };
+  show("play"); render(); onQuestionShown();
+}
+// 闪卡：正面大字母；翻面读音，并列出几个学过的例子音节（点一下就读）
+function renderPyFlash() {
+  const L = G.items[G.i];
+  const ex = L.type === "whole" ? [] : shuffle([...PY_BASES.values()].filter(B => B.lesson <= pyMax() && !B.whole && B.letters.includes(L.word))).slice(0, 4)
+    .map(B => sylEntry(B, randTone(B)));
+  G.ex = ex;
+  $("stage").className = "stage";
+  $("stage").innerHTML = `
+    <div class="prompt"><div class="bigpy t-${L.type}">${esc(L.word)}</div>
+      <div class="pytype">${G.flipped ? PY_TYPE[L.type] : ""}</div></div>
+    <div class="row" style="justify-content:center;gap:1.4vw;min-height:12vh">${G.flipped ? ex.map((e, k) =>
+      `<button class="pychip" data-ex="${k}"><span class="pyt">${esc(e.word)}</span><small>${esc(e.parts.join(" + "))}</small></button>`).join("") : ""}</div>`;
+  $("bottom").innerHTML = `
+    <button class="btn ghost" data-act="prev" ${G.i ? "" : "disabled"}>← 上一张</button>
+    <button class="btn ghost" data-act="say">🔊 读音</button>
+    <button class="btn" data-act="${G.flipped ? "next" : "reveal"}">${G.flipped ? (G.i + 1 < G.items.length ? "下一张 →" : "完成 ✓") : "翻面（空格）"}</button>`;
+}
+
+/* 拼音乐园的设置页 */
+function renderPySetup() {
+  const sel = new Set(pySel());
+  const games = PY_GAMES.map(g => `<button class="opt-card ${S.pyGame === g.id ? "on" : ""}" data-pygame="${g.id}">
+      <span class="ico">${g.ico}</span><b>${g.name}</b>${g.desc}</button>`).join("");
+  const dirs = PY_DIRS[S.pyGame];
+  if (dirs && !dirs.some(d => d[0] === S.pyDir)) S.pyDir = "mix";
+  const answers = (S.pyGame === "match" ? ANSWERS.filter(a => a.id !== "cards") : ANSWERS).map(a =>
+    `<button class="opt-card ${pyAnswerMode() === a.id ? "on" : ""}" data-answer="${a.id}"><span class="ico">${a.ico}</span><b>${a.name}</b>${a.desc}</button>`).join("");
+  const isMatch = S.pyGame === "match", isFlash = S.pyGame === "flash";
+  const pool = sel.size ? pyPool() : [];
+  const need = isMatch ? 3 : 1;
+  const why = !sel.size ? "请至少选一课" : S.pyGame === "spell" || isMatch ? "学到第 2 课以后才有可以拼的音节（比如 y + a）" :
+    S.pyGame === "tone" ? "这几课还没有四个声调都齐的音节，请多选几课" : "这几课没有可以练的内容";
+  const unit = isFlash || (S.pyGame === "listen" && S.pyDir === "letter") ? "个字母" : S.pyGame === "listen" && S.pyDir === "mix" ? "个字母和音节" : "个音节";
+  $("pysetup").innerHTML = `
+  <div class="brand"><div class="mascot">${pandaSVG("normal")}</div>
+    <div><h1>学拼音 · 课堂游戏<span class="lv">统编版一上</span></h1>
+    <p class="sub">勾选这几天在学的课：游戏只用这几课和前面学过的字母。投影时按 <b>F</b> 全屏。</p></div>
+    <span class="sp" style="flex:1"></span><button class="btn ghost" data-gohome="1">⌂ 首页</button></div>
+  <div class="step">
+    <h2><span class="num" style="background:var(--blue)">1</span>选课 <small>可以多选</small></h2>
+    <div class="groups">${PY_LESSONS.map(l => `<button class="grp ${sel.has(l.n) ? "on" : ""}" data-pyl="${l.n}">
+      <b>第 ${l.n} 课</b><span class="chars pyt">${[...l.ini.map(x => `<i class="t-ini">${esc(x)}</i>`), ...l.fin.map(x => `<i class="t-fin">${esc(x)}</i>`),
+        ...l.whole.map(x => `<i class="t-whole">${esc(x)}</i>`)].join(" ")}</span></button>`).join("")}</div>
+    <div class="row" style="margin-top:10px"><button class="link" data-pyall="1">全选</button><button class="link" data-pynone="1">清空</button>
+      <span class="note" style="margin:0 0 0 12px"><i class="t-ini">声母</i>　<i class="t-fin">韵母</i>　<i class="t-whole">整体认读音节</i></span></div>
+  </div>
+  <div class="step">
+    <h2><span class="num" style="background:var(--orange)">2</span>玩法</h2>
+    <div class="cards3">${games}</div>
+    <div class="row" style="margin-top:12px">${dirs ? "<span>出题方式：</span>" + dirs.map(([id, n]) => `<button class="pill ${S.pyDir === id ? "on" : ""}" data-pydir="${id}">${n}</button>`).join("") : ""}</div>
+  </div>
+  ${isFlash ? "" : `<div class="step">
+    <h2><span class="num" style="background:var(--purple)">3</span>作答方式</h2>
+    <div class="cards3">${answers}</div>
+    ${pyAnswerMode() === "team" ? `<div class="row" style="margin-top:12px"><span>几队：</span>${[2, 3, 4].map(n => `<button class="pill ${S.teams === n ? "on" : ""}" data-teams="${n}">${n} 队</button>`).join("")}</div>
+      <div class="teamnames">${S.teamNames.slice(0, S.teams).map((n, i) => `<label><span class="em">${TEAM_EMOJI[i]}</span><input data-tname="${i}" value="${esc(n)}" maxlength="12"></label>`).join("")}</div>` : ""}
+  </div>
+  <div class="step">
+    <h2><span class="num" style="background:var(--green)">4</span>${isMatch ? "几对牌" : "题数"}</h2>
+    <div class="row">${isMatch ? [6, 8, 10].map(n => `<button class="pill ${S.pairs === n ? "on" : ""}" data-pairs="${n}">${n} 对</button>`).join("")
+      : [10, 15, 20].map(n => `<button class="pill ${S.count === n ? "on" : ""}" data-count="${n}">${n} 题</button>`).join("")}</div>
+  </div>`}
+  <div class="startbar"><span class="summary">${pool.length >= need ? `可用 ${pool.length} ${unit}` : why}</span>
+    <button class="btn" id="pyStartBtn" data-pystart="1" ${pool.length >= need ? "" : "disabled"}>开始 ▶</button></div>`;
+}
+$("pysetup").addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  const d = b.dataset;
+  if (d.gohome) return goHome();
+  if (d.pystart) return start();
+  if (d.pyl) { const n = +d.pyl; S.pyLessons = S.pyLessons.includes(n) ? S.pyLessons.filter(x => x !== n) : [...S.pyLessons, n].sort((a, b) => a - b); }
+  else if (d.pyall) S.pyLessons = PY_LESSONS.map(l => l.n);
+  else if (d.pynone) S.pyLessons = [];
+  else if (d.pygame) S.pyGame = d.pygame;
+  else if (d.pydir) S.pyDir = d.pydir;
+  else if (d.answer) S.answer = d.answer;
+  else if (d.teams) S.teams = +d.teams;
+  else if (d.count) S.count = +d.count;
+  else if (d.pairs) S.pairs = +d.pairs;
+  else return;
+  save(); renderPySetup();
+});
+$("pysetup").addEventListener("input", ev => {
+  if (ev.target.dataset.tname) { S.teamNames[+ev.target.dataset.tname] = ev.target.value || `Team ${+ev.target.dataset.tname + 1}`; save(); }
+});
+
+/* 首页：认汉字 / 学拼音 两个入口；网址加 #hanzi 或 #pinyin 可以直接进 */
+function openApp(app) {
+  S.app = app; save();
+  history.replaceState(null, "", "#" + app);
+  if (app === "pinyin") { renderPySetup(); show("pysetup"); } else { renderSetup(); show("setup"); }
+  window.scrollTo(0, 0);
+}
+function goHome() { G = null; history.replaceState(null, "", location.pathname); show("home"); }
+$("home").addEventListener("click", ev => { const b = ev.target.closest("[data-app]"); if (b) openApp(b.dataset.app); });
+$("homeApp").addEventListener("click", goHome);
 
 /* ---------- 键盘 ---------- */
 document.addEventListener("keydown", ev => {
@@ -1425,6 +1795,7 @@ document.addEventListener("keydown", ev => {
 $("help").addEventListener("click", () => $("help").classList.add("hidden"));
 
 $("mascot").innerHTML = pandaSVG("normal");
+$("homeMascot").innerHTML = pandaSVG("happy");
 $("scenery").innerHTML =
   [[8, 16, 70], [20, 10, 95], [32, 20, 120], [14, 12, 150]].map(([top, w, dur], i) =>
     `<span class="cloud" style="top:${top}vh;width:${w}vh;animation-duration:${dur}s;animation-delay:-${i * 37}s"><svg viewBox="0 0 120 60" aria-hidden="true"><path d="M22 52 Q2 52 6 37 Q10 24 26 27 Q30 6 54 11 Q70 0 86 16 Q112 12 112 34 Q120 52 100 52 Z" fill="#fff"/></svg></span>`).join("") +
@@ -1434,6 +1805,7 @@ $("scenery").innerHTML =
      <path d="M0 170 Q150 130 300 165 T600 160 T900 165 T1200 155 L1200 200 L0 200Z" fill="#F4FAFD"/>
    </svg>`;
 renderSetup();
+if (location.hash === "#pinyin" || location.hash === "#hanzi") openApp(location.hash.slice(1)); else show("home");
 </script>
 </body>
 </html>

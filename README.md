@@ -36,6 +36,16 @@ python data/make_audio.py
 
 `game/audio/py/` 里是 1142 个「音节+声调」的录音（hao3.mp3、lv4.mp3……）。课堂同步里加的新字，游戏按它的拼音放对应的音节录音。
 
+## 学拼音
+
+首页有「认汉字」和「学拼音」两个入口（网址后面加 `#pinyin` 可以直接进学拼音）。
+学拼音按统编版一年级上册的 13 课拼音分课，五种玩法：拼音闪卡、听音选拼音、声调抢答、拼一拼、找朋友。
+勾选这几天在学的课，游戏只用这几课和前面学过的字母。
+
+- `game/pinyin.js`：有录音的音节清单，由 `python data/build_pinyin.py` 按 `game/audio/py/` 生成。
+- 声母按呼读音读（b 读 bō），用的是音节录音；单独的 o、ei、ang、eng 和 ong 用 `data/make_pinyin_audio.py` 补录。
+- 单独的 a o e 的四个声调（ā á ǎ à……）语音合成读不准，用 `data/tone_synth.js` 按声调曲线合成，存成 `audio/py/a1.wav` 等。
+
 ## 字典
 
 课堂同步加字时自动填的拼音和英文意思来自 [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)（CC BY-SA 4.0）。
