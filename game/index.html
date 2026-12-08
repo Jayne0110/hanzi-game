@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>认汉字 · 课堂游戏</title>
+<style>
+:root{
+  --green:#1F5C45; --green-2:#2E7D5B; --red:#C0392B; --cream:#FFF8EC; --paper:#FFFFFF;
+  --ink:#1E2A24; --muted:#6B7A72; --line:#E6E0D2;
+  --A:#E04A3A; --B:#2E78D6; --C:#F2B70F; --D:#2A9D5C;
+  --hz:"KaiTi","STKaiti","楷体","Kaiti SC","BiauKai",serif;
+  --ui:"Microsoft YaHei","PingFang SC","Noto Sans SC","Segoe UI",sans-serif;
+  --emoji:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--cream);color:var(--ink);font-family:var(--ui)}
+button{font-family:inherit;cursor:pointer}
+.hidden{display:none!important}
+.screen{min-height:100vh}
+
+/* ---------- 设置页 ---------- */
+#setup{max-width:1100px;margin:0 auto;padding:28px 28px 120px}
+.brand{display:flex;align-items:baseline;gap:16px;margin-bottom:6px}
+.brand h1{margin:0;font-size:40px;color:var(--green);font-family:var(--hz)}
+.brand span{color:var(--red);font-weight:600}
+.sub{color:var(--muted);margin:0 0 22px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:16px}
+.step h2{margin:0 0 12px;font-size:19px;color:var(--green)}
+.step h2 small{color:var(--muted);font-weight:400;font-size:14px;margin-left:8px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pill{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-size:17px;color:var(--ink)}
+.pill.on{border-color:var(--green);background:var(--green);color:#fff}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.grp{border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;text-align:left}
+.grp b{display:block;font-size:15px;margin-bottom:4px}
+.grp .chars{font-family:var(--hz);font-size:20px;letter-spacing:1px;color:var(--muted)}
+.grp.on{border-color:var(--green);background:#EAF4EE}
+.grp.on .chars{color:var(--ink)}
+.grp.hard{border-style:dashed}
+.link{background:none;border:none;color:var(--green-2);text-decoration:underline;font-size:15px;padding:4px}
+.cards3{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.opt-card{border:2px solid var(--line);background:#fff;border-radius:14px;padding:14px;text-align:left;font-size:15px;color:var(--muted)}
+.opt-card b{display:block;font-size:19px;color:var(--ink);margin-bottom:4px}
+.opt-card .lv{display:inline-block;margin-top:6px;font-size:13px;color:var(--red)}
+.opt-card.on{border-color:var(--green);background:#EAF4EE}
+.opt-card .ico{font-family:var(--emoji);font-size:26px}
+.teamnames{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.teamnames input{font:inherit;font-size:16px;padding:7px 10px;border:2px solid var(--line);border-radius:10px;width:150px}
+.toggle{display:flex;align-items:center;gap:8px;font-size:16px}
+.toggle input{width:20px;height:20px}
+.note{color:var(--muted);font-size:14px;margin-top:8px}
+.warn{background:#FCEDEC;color:var(--red);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.startbar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,236,.95);border-top:1px solid var(--line);padding:14px 28px;display:flex;justify-content:center;gap:16px;align-items:center}
+.startbar .summary{color:var(--muted);font-size:15px}
+.btn{border:none;border-radius:14px;padding:14px 30px;font-size:20px;font-weight:700;background:var(--green);color:#fff}
+.btn.ghost{background:#fff;color:var(--green);border:2px solid var(--green)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+
+/* ---------- 游戏页 ---------- */
+#play{display:flex;flex-direction:column;height:100vh;padding:1.6vh 2vw}
+.topbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;white-space:nowrap;font-size:2.2vh;color:var(--muted);min-height:6vh}
+.topbar .title{font-weight:700;color:var(--green)}
+.topbar .sp{flex:1}
+.iconbtn{border:2px solid var(--line);background:#fff;border-radius:12px;padding:.8vh 1.2vw;font-size:2.2vh;color:var(--ink)}
+.iconbtn.on{background:#FFF1C2;border-color:#E8B800}
+.iconbtn:disabled{opacity:.4}
+.scores{display:flex;gap:1vw}
+.team{display:flex;align-items:center;gap:.6vw;background:#fff;border:2px solid var(--line);border-radius:14px;padding:.6vh 1vw;font-size:2.4vh}
+.team .em{font-family:var(--emoji)}
+.team .pts{font-size:3.4vh;font-weight:800;color:var(--green);min-width:2.2em;text-align:center}
+.team button{border:none;background:#EEE;border-radius:8px;font-size:2vh;padding:.2vh .6vw}
+.team.lead{border-color:var(--green)}
+.team.turn{border-color:#E8B800;background:#FFF1C2;box-shadow:0 0 0 .4vh #F6D96B}
+.stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5vh;min-height:0}
+.prompt{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:34vh}
+.bighz{font-family:var(--hz);font-size:30vh;line-height:1;color:var(--ink)}
+.bigpic{font-family:var(--emoji);font-size:18vh;line-height:1.1}
+.bigpic.mid{font-size:11vh}
+.bigpic.num{font-family:var(--ui);font-weight:800;color:var(--green)}
+.bigen{font-size:6vh;font-weight:700;color:var(--green);text-align:center}
+.bigen.mid{font-size:4.6vh}
+.py{font-size:5vh;color:var(--red);min-height:6vh;letter-spacing:1px}
+.info{font-size:3.2vh;color:var(--muted);min-height:4vh;text-align:center}
+.info .hz{font-family:var(--hz);color:var(--ink);font-size:4.2vh}
+.speaker{border:none;background:var(--green);color:#fff;border-radius:50%;width:24vh;height:24vh;font-size:12vh;font-family:var(--emoji);box-shadow:0 1vh 0 #154232}
+.speaker:active{transform:translateY(.6vh);box-shadow:0 .4vh 0 #154232}
+/* 算式：女 + 马 = ？ / 组词：大 ？ */
+.eq{display:flex;align-items:center;gap:1.5vw;font-family:var(--hz)}
+.eq .part{font-size:20vh;line-height:1.1;min-width:22vh;text-align:center}
+.eq .part.box{border:.6vh dashed #B9C4BE;border-radius:2vh;color:#B9C4BE}
+.eq .part.box.filled{border-style:solid;border-color:#2A9D5C;color:#2A9D5C;background:#E6F6EC}
+.eq .sign{font-family:var(--ui);font-size:9vh;color:var(--muted)}
+.eq .mean{display:flex;flex-direction:column;align-items:center;font-family:var(--ui)}
+/* 句子 */
+.sent{font-family:var(--hz);font-size:min(13vh,8vw);line-height:1.2;text-align:center}
+.sent .blank{display:inline-block;min-width:1.2em;border-bottom:.8vh solid var(--green);color:transparent;margin:0 .1em}
+.sent .blank.filled{color:#2A9D5C}
+.senten{font-size:4vh;color:var(--green);font-weight:600;margin-top:1vh}
+.options{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw;width:100%;max-width:1600px}
+.op{position:relative;background:#fff;border:.5vh solid var(--line);border-radius:2.4vh;min-height:24vh;display:flex;flex-direction:column;align-items:stretch;padding:0;overflow:hidden;transition:transform .12s,opacity .2s}
+.op .opbody{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1vh 1vw 1.5vh}
+.op:hover{transform:translateY(-.4vh)}
+.op .hz{font-family:var(--hz);font-size:min(15vh,9vw);line-height:1}
+.op .hz.long{font-size:min(10vh,5vw)}
+.op .pic{font-family:var(--emoji);font-size:10vh;line-height:1.1}
+.op .pic.num{font-family:var(--ui);font-weight:800;color:var(--green)}
+.op .en{font-size:3.6vh;font-weight:600;text-align:center}
+.op .en.solo{font-size:4.6vh}
+.op .sub{font-size:3vh;color:var(--muted);min-height:3.6vh}
+.op .opy{font-size:3vh;color:var(--red);min-height:3.6vh}
+/* 编号放在卡片顶部的色带里，不会盖住字 */
+.op .tag{display:block;text-align:center;font-weight:800;font-size:3vh;line-height:1.3;padding:.3vh 0;background:#EEF1EF;color:#7C8A83}
+.cardsmode .op .tag{font-size:5.5vh;padding:.4vh 0;color:#fff}
+.cardsmode .op{border-width:.8vh}
+.op.right{border-color:#2A9D5C;background:#E6F6EC;transform:scale(1.04)}
+.op.wrong{opacity:.35;animation:shake .35s}
+.op.dim{opacity:.3}
+@keyframes shake{25%{transform:translateX(-1vw)}75%{transform:translateX(1vw)}}
+/* 配对翻牌 */
+.board{display:grid;gap:1.4vh 1.2vw;width:100%;max-width:1500px;flex:1;min-height:0;padding:1vh 0}
+.mc{position:relative;border:none;border-radius:2vh;padding:0;perspective:1000px;background:none;min-height:0}
+.mc .in{position:absolute;inset:0;transition:transform .4s;transform-style:preserve-3d}
+.mc.up .in,.mc.done .in{transform:rotateY(180deg)}
+.mc .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:2vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.mc .back{background:var(--green);color:#fff;box-shadow:inset 0 0 0 .6vh #2E7D5B}
+.mc .back .n{font-size:7vh;font-weight:800}
+.mc .back .lf{font-family:var(--emoji);font-size:3vh;opacity:.8}
+.mc .front{background:#fff;border:.5vh solid var(--line);transform:rotateY(180deg)}
+.mc .front .hz{font-family:var(--hz);font-size:min(13vh,7vw);line-height:1}
+.mc .front .mpy{font-size:2.4vh;color:var(--red)}
+.mc .front .pic{font-family:var(--emoji);font-size:8vh;line-height:1.1}
+.mc .front .pic.num{font-family:var(--ui);font-weight:800;color:var(--green)}
+.mc .front .en{font-size:2.8vh;font-weight:600;text-align:center;padding:0 .5vw}
+.mc.done .front{border-color:#2A9D5C;background:#E6F6EC}
+.mc.miss .front{border-color:var(--A);animation:shake .35s}
+.turnmsg{font-size:3vh;font-weight:700;color:var(--green)}
+.turnmsg .em{font-family:var(--emoji)}
+.bottombar{display:flex;align-items:center;justify-content:center;gap:1.2vw;min-height:9vh}
+.bottombar .btn{font-size:2.8vh;padding:1.4vh 2.4vw}
+.award{display:flex;gap:1vw;align-items:center;font-size:2.8vh;color:var(--green);font-weight:700}
+.award button{font-size:2.8vh;border:none;border-radius:12px;padding:1.2vh 1.6vw;background:var(--green);color:#fff;font-weight:700}
+.award button .em{font-family:var(--emoji)}
+.award button.on{background:#FFF1C2;color:var(--green);box-shadow:inset 0 0 0 .4vh #E8B800}
+
+/* ---------- 结束页 ---------- */
+#end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3vh;height:100vh;text-align:center;overflow:hidden;position:relative}
+#end h1{font-family:var(--hz);font-size:12vh;color:var(--green);margin:0}
+.final{display:flex;gap:2vw}
+.final .team{font-size:3.4vh;padding:1.6vh 2vw}
+.final .team.win{background:#FFF1C2;border-color:#E8B800}
+.hardlist{font-family:var(--hz);font-size:6vh;letter-spacing:1vw}
+.endsub{font-size:3vh;color:var(--muted)}
+.leaf{position:absolute;top:-10vh;font-family:var(--emoji);animation:fall linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(120vh) rotate(540deg)}}
+
+/* 帮助 */
+#help{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:9}
+#help .box{background:#fff;border-radius:18px;padding:26px 32px;max-width:680px;font-size:17px;line-height:1.9}
+#help kbd{background:#F1EEE6;border:1px solid #D8D2C2;border-radius:6px;padding:1px 8px;font-family:var(--ui)}
+#help h3{margin:0 0 8px;color:var(--green)}
+</style>
+</head>
+<body>
+
+<!-- ===================== 设置页 ===================== -->
+<section id="setup" class="screen">
+  <div class="brand"><h1>认汉字 · 课堂游戏</h1><span>Level 1–3</span></div>
+  <p class="sub">选好今天要练的字和玩法，点「开始」。投影时按 <b>F</b> 全屏，按 <b>?</b> 看快捷键。</p>
+  <div id="voiceWarn" class="warn hidden">这台电脑没有找到中文语音，「听一听」会没有声音。请用 Chrome 或 Edge 打开，或在系统设置里安装中文（简体）语音。</div>
+
+  <div class="step">
+    <h2>1. 等级</h2>
+    <div class="row" id="levels"></div>
+  </div>
+
+  <div class="step">
+    <h2>2. 选组 <small>可以多选</small></h2>
+    <div class="groups" id="groups"></div>
+    <div class="row" style="margin-top:10px">
+      <button class="link" id="allGroups">全选</button>
+      <button class="link" id="noGroups">清空</button>
+      <span class="sp"></span>
+      <button class="link" id="clearHard">清空难字记录</button>
+    </div>
+  </div>
+
+  <div class="step">
+    <h2>3. 玩法</h2>
+    <div class="cards3" id="games"></div>
+    <div class="row" id="dirRow" style="margin-top:12px"></div>
+  </div>
+
+  <div class="step" id="answerStep">
+    <h2>4. 作答方式</h2>
+    <div class="cards3" id="answers"></div>
+    <div class="note" id="answerNote"></div>
+    <div id="teamCfg" class="hidden">
+      <div class="row" style="margin-top:12px" id="teamCount"></div>
+      <div class="teamnames" id="teamNames"></div>
+    </div>
+  </div>
+
+  <div class="step" id="countStep">
+    <h2>5. 其他</h2>
+    <div class="row">
+      <span id="countLabel">题数：</span><span class="row" id="counts"></span>
+      <span style="width:24px"></span>
+      <label class="toggle"><input type="checkbox" id="showPy"> 题目里显示拼音</label>
+    </div>
+  </div>
+
+  <div class="startbar">
+    <span class="summary" id="summary"></span>
+    <button class="btn" id="startBtn">开始 ▶</button>
+  </div>
+</section>
+
+<!-- ===================== 游戏页 ===================== -->
+<section id="play" class="screen hidden">
+  <div class="topbar">
+    <button class="iconbtn" id="homeBtn" title="回到设置">⌂ 设置</button>
+    <span class="title" id="playTitle"></span>
+    <span id="progress"></span>
+    <span class="sp"></span>
+    <div class="scores" id="scores"></div>
+    <span class="sp"></span>
+    <button class="iconbtn" id="hardBtn" title="标记为难字（H）">⭐ 难字</button>
+    <button class="iconbtn" id="fsBtn" title="全屏（F）">⛶</button>
+  </div>
+  <div class="stage" id="stage"></div>
+  <div class="bottombar" id="bottom"></div>
+</section>
+
+<!-- ===================== 结束页 ===================== -->
+<section id="end" class="screen hidden"></section>
+
+<div id="help" class="hidden">
+  <div class="box">
+    <h3>快捷键</h3>
+    <kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> 选答案
+    <kbd>空格</kbd> 揭晓答案 / 闪卡翻面<br>
+    <kbd>→</kbd> 或 <kbd>回车</kbd> 下一题　<kbd>←</kbd> 上一张（闪卡）<br>
+    <kbd>1</kbd>–<kbd>4</kbd> 揭晓后给第 1–4 队加一分，再按一次撤销（几队都能加）<br>
+    <kbd>S</kbd> 再读一遍　<kbd>H</kbd> 标记难字　<kbd>F</kbd> 全屏　<kbd>Esc</kbd> 关闭本窗口<br>
+    <p style="color:#6B7A72;margin:10px 0 0">配对翻牌：孩子喊卡片背面的号码，老师点那张卡。配对成功的队加一分并继续翻；没配上就轮到下一队。<br>
+    答错不扣分：点错的选项会变灰，可以继续猜。标记为「难字」的字记在这台电脑上，下次在「选组」里勾选「难字复习」就能专门练。</p>
+  </div>
+</div>
+
+<script src="wordlist.js"></script>
+<script>
+"use strict";
+const DATA = window.WORDLIST;
+const ALL = DATA.entries;
+const byWord = new Map(ALL.map(e => [e.word, e]));
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const LETTERS = ["A", "B", "C", "D"];
+const key = (lv, g) => lv * 100 + g;           // 学习顺序：等级、组
+
+/* ---------- 出题规则 ---------- */
+const similarOf = new Map();   // 字 -> 意思相近的字
+for (const g of DATA.similar_meaning) for (const w of g) {
+  if (!similarOf.has(w)) similarOf.set(w, new Set());
+  g.forEach(x => x !== w && similarOf.get(w).add(x));
+}
+const lookOf = new Map();      // 字 -> 形近字
+for (const g of DATA.lookalike) for (const w of g) {
+  if (!lookOf.has(w)) lookOf.set(w, new Set());
+  g.forEach(x => x !== w && byWord.has(x) && lookOf.get(w).add(x));
+}
+// 认识的双字词（组词时干扰项不能凑成其中任何一个，免得出现第二个对的答案）
+const KNOWN_WORDS = new Set([...DATA.words.map(w => w.word), ...ALL.map(e => e.example), ...ALL.map(e => e.word)]);
+const decompOf = new Map(DATA.decomp.map(d => [d.char, d]));
+const radCombos = new Set(DATA.decomp.map(d => d.parts.join("")));
+
+/* ---------- 保存设置和难字（浏览器不让存时照样能玩） ---------- */
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const SKEY = "hanzi.settings.v1", HKEY = "hanzi.hard.v1";
+const DEFAULT = { level: 1, groups: [1], game: "choose", dir: "mix", answer: "shout", teams: 2,
+  teamNames: ["枫叶队", "黑熊队", "驯鹿队", "雪狼队"], count: 10, pairs: 6, showPy: true, hard: false };
+const TEAM_EMOJI = ["🍁", "🐻", "🦌", "🐺"];
+let S = Object.assign({}, DEFAULT, load(SKEY, {}));
+const save = () => store(SKEY, S);
+let hardSet = new Set(load(HKEY, []).filter(w => byWord.has(w)));
+const saveHard = () => store(HKEY, [...hardSet]);
+
+/* ---------- 声音：有录音用录音（game/audio/字.mp3），没有就用电脑语音 ---------- */
+let zhVoice = null;
+function pickVoice() {
+  const vs = speechSynthesis.getVoices();
+  const zh = vs.filter(v => /^zh[-_]CN/i.test(v.lang) || /普通话|Mandarin|Chinese \(Simplified|Xiaoxiao|Yunxi/i.test(v.name));
+  const rank = v => (/Xiaoxiao|Natural|Online/i.test(v.name) ? 3 : 0) + (/Google/i.test(v.name) ? 2 : 0) + (/^zh[-_]CN/i.test(v.lang) ? 1 : 0);
+  zhVoice = zh.sort((a, b) => rank(b) - rank(a))[0] || null;
+  $("voiceWarn").classList.toggle("hidden", !!zhVoice || vs.length === 0);
+}
+if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+const noAudioFile = new Set();
+function tts(text) {
+  if (!("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "zh-CN"; if (zhVoice) u.voice = zhVoice; u.rate = 0.75;
+  speechSynthesis.speak(u);
+}
+function say(text) {
+  if (!text) return;
+  if (noAudioFile.has(text)) return tts(text);
+  const a = new Audio("audio/" + encodeURIComponent(text) + ".mp3");
+  let done = false;
+  const fail = () => { if (done) return; done = true; noAudioFile.add(text); tts(text); };
+  a.onerror = fail;
+  a.play().catch(fail);
+}
+
+/* ---------- 设置页 ---------- */
+const GAMES = [
+  { id: "flash",  ico: "🃏", name: "闪卡 · 认新字", desc: "先看字，再翻出拼音、意思和读音。" },
+  { id: "choose", ico: "👆", name: "选一选", desc: "看字选意思，或看意思选字。" },
+  { id: "listen", ico: "👂", name: "听一听", desc: "听读音，在四个字里选对的那个。" },
+  { id: "match",  ico: "🎴", name: "配对翻牌", desc: "翻两张牌，汉字和意思配成一对。分队轮流翻。" },
+  { id: "word",   ico: "🧩", name: "组词", desc: "大 + ？ = 大人：选一个字把词组完整。", lv: "适合 Level 2 起" },
+  { id: "radical",ico: "🔧", name: "偏旁拼字", desc: "？ + 马 = mom：看意思，找出缺的偏旁。", lv: "适合 Level 2–3" },
+  { id: "sentence",ico: "📝", name: "句子补缺字", desc: "我 ___ 好。读句子，选出缺的字。", lv: "Level 1 第 6 组起" },
+];
+const ANSWERS = [
+  { id: "team", ico: "🏆", name: "分组抢答", desc: "分 2–4 队，老师给答对的队加分。" },
+  { id: "shout", ico: "📣", name: "全班一起喊", desc: "全班一起说答案，老师点击揭晓。" },
+  { id: "cards", ico: "🟥🟦🟨🟩", name: "举卡片", desc: "每人举 A/B/C/D 卡片，老师一眼看出谁还不会。" },
+];
+const DIRS = { choose: [["mix", "混合"], ["c2m", "看字选意思"], ["m2c", "看意思选字"]] };
+
+function groupsOf(level) {
+  const m = new Map();
+  for (const e of ALL) if (e.level === level) {
+    if (!m.has(e.group)) m.set(e.group, { group: e.group, name: e.group_name, words: [] });
+    m.get(e.group).words.push(e.word);
+  }
+  return [...m.values()];
+}
+const answerMode = () => S.game === "match" && S.answer === "cards" ? "shout" : S.answer;
+
+function renderSetup() {
+  $("levels").innerHTML = [1, 2, 3].map(l =>
+    `<button class="pill ${S.level === l ? "on" : ""}" data-level="${l}">Level ${l}</button>`).join("");
+  const gs = groupsOf(S.level);
+  $("groups").innerHTML = gs.map(g =>
+    `<button class="grp ${S.groups.includes(g.group) ? "on" : ""}" data-group="${g.group}">
+       <b>第 ${g.group} 组 · ${esc(g.name.split(" ")[0])}</b>
+       <span class="chars">${esc(g.words.join(" "))}</span></button>`).join("") +
+    `<button class="grp hard ${S.hard ? "on" : ""}" data-hard="1" ${hardSet.size ? "" : "disabled"}>
+       <b>⭐ 难字复习（${hardSet.size} 个）</b>
+       <span class="chars">${esc([...hardSet].slice(0, 12).join(" ")) || "还没有标记难字"}</span></button>`;
+  $("games").innerHTML = GAMES.map(g =>
+    `<button class="opt-card ${S.game === g.id ? "on" : ""}" data-game="${g.id}">
+       <span class="ico">${g.ico}</span><b>${g.name}</b>${g.desc}${g.lv ? `<br><span class="lv">${g.lv}</span>` : ""}</button>`).join("");
+  const dirs = DIRS[S.game];
+  if (dirs && !dirs.some(d => d[0] === S.dir)) S.dir = "mix";
+  $("dirRow").innerHTML = dirs ? "<span>出题方式：</span>" + dirs.map(([id, n]) =>
+    `<button class="pill ${S.dir === id ? "on" : ""}" data-dir="${id}">${n}</button>`).join("") : "";
+  const answers = S.game === "match" ? ANSWERS.filter(a => a.id !== "cards") : ANSWERS;
+  $("answers").innerHTML = answers.map(a =>
+    `<button class="opt-card ${answerMode() === a.id ? "on" : ""}" data-answer="${a.id}">
+       <span class="ico">${a.ico}</span><b>${a.name}</b>${a.desc}</button>`).join("");
+  $("answerNote").textContent = S.game === "match" ? "配对翻牌不用举卡片：分组时各队轮流翻牌，全班一起时大家一起喊号码。" : "";
+  $("answerStep").classList.toggle("hidden", S.game === "flash");
+  $("teamCfg").classList.toggle("hidden", answerMode() !== "team");
+  $("teamCount").innerHTML = "<span>几队：</span>" + [2, 3, 4].map(n =>
+    `<button class="pill ${S.teams === n ? "on" : ""}" data-teams="${n}">${n} 队</button>`).join("");
+  $("teamNames").innerHTML = S.teamNames.slice(0, S.teams).map((n, i) =>
+    `<label><span style="font-family:var(--emoji)">${TEAM_EMOJI[i]}</span>
+       <input data-tname="${i}" value="${esc(n)}" maxlength="8"></label>`).join("");
+  const isMatch = S.game === "match";
+  $("countLabel").textContent = isMatch ? "几对牌：" : "题数：";
+  $("counts").innerHTML = isMatch
+    ? [6, 8, 10].map(n => `<button class="pill ${S.pairs === n ? "on" : ""}" data-pairs="${n}">${n} 对</button>`).join("")
+    : [10, 15, 20].map(n => `<button class="pill ${S.count === n ? "on" : ""}" data-count="${n}">${n} 题</button>`).join("");
+  $("countStep").classList.toggle("hidden", S.game === "flash");
+  $("showPy").checked = S.showPy;
+  const n = gamePool().length;
+  const unit = { word: "个词", radical: "个字可以拆", sentence: "个句子" }[S.game] || "个字";
+  const why = { word: "这几组还组不成词，请多选几组或换 Level 2", radical: "这几组没有适合拆偏旁的字，请选 Level 2 或 3",
+                sentence: "这几组还没有句子，请选 Level 1 第 6 组以后" }[S.game] || "请至少选一组";
+  const enough = S.game === "match" ? n >= 3 : n > 0;
+  $("summary").textContent = enough ? `可用 ${n} ${unit}` : why;
+  $("startBtn").disabled = !enough;
+}
+
+$("setup").addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  const d = b.dataset;
+  if (d.level) { S.level = +d.level; S.groups = [1]; }
+  else if (d.group) { const g = +d.group; S.groups = S.groups.includes(g) ? S.groups.filter(x => x !== g) : [...S.groups, g].sort((a, b) => a - b); }
+  else if (d.hard) S.hard = !S.hard;
+  else if (d.game) S.game = d.game;
+  else if (d.dir) S.dir = d.dir;
+  else if (d.answer) S.answer = d.answer;
+  else if (d.teams) S.teams = +d.teams;
+  else if (d.count) S.count = +d.count;
+  else if (d.pairs) S.pairs = +d.pairs;
+  else if (b.id === "allGroups") S.groups = groupsOf(S.level).map(g => g.group);
+  else if (b.id === "noGroups") { S.groups = []; S.hard = false; }
+  else if (b.id === "clearHard") { if (hardSet.size && confirm(`清空 ${hardSet.size} 个难字记录？`)) { hardSet.clear(); saveHard(); S.hard = false; } }
+  else if (b.id === "startBtn") return start();
+  else return;
+  save(); renderSetup();
+});
+$("setup").addEventListener("input", ev => {
+  if (ev.target.dataset.tname) { S.teamNames[+ev.target.dataset.tname] = ev.target.value || `第${+ev.target.dataset.tname + 1}队`; save(); }
+  if (ev.target.id === "showPy") { S.showPy = ev.target.checked; save(); }
+});
+
+/* ---------- 题目来源 ---------- */
+const maxKey = () => key(S.level, Math.max(0, ...S.groups));        // 学到哪里
+const inFocus = e => (e.level === S.level && S.groups.includes(e.group)) || (S.hard && hardSet.has(e.word));
+function selectedPool() {
+  const out = ALL.filter(e => e.level === S.level && S.groups.includes(e.group));
+  if (S.hard) for (const w of hardSet) { const e = byWord.get(w); if (!out.includes(e)) out.push(e); }
+  return out;
+}
+// 组词、偏旁、句子：先用选中的组；太少就扩大到「已经学过的」
+function focusOrLearned(items, isFocus, isLearned, min) {
+  const f = items.filter(isFocus);
+  return f.length >= min ? f : items.filter(x => isFocus(x) || isLearned(x));
+}
+function gamePool() {
+  const learned = x => key(x.level, x.group) <= maxKey() && S.groups.length > 0;
+  if (S.game === "word") return focusOrLearned(DATA.words,
+    w => [...w.word].some(c => inFocus(byWord.get(c))), learned, 4);
+  if (S.game === "radical") return focusOrLearned(DATA.decomp, d => inFocus(byWord.get(d.char)), learned, 4);
+  if (S.game === "sentence") return focusOrLearned(DATA.sentences,
+    s => (s.level === S.level && S.groups.includes(s.group)) || (S.hard && hardSet.has(s.blank)), learned, 2);
+  return selectedPool();
+}
+// 干扰项只用学过的字（同一等级、学到这一组为止；不够再放宽）
+function learnedChars(t) {
+  const mk = Math.max(key(t.level, t.group), t.level === S.level ? maxKey() : 0);
+  let c = ALL.filter(e => e.word.length === 1 && e.level === t.level && key(e.level, e.group) <= mk);
+  if (c.length < 12) c = ALL.filter(e => e.word.length === 1 && key(e.level, e.group) <= Math.max(mk, key(t.level, 10)));
+  return c;
+}
+
+/* ---------- 出题：每道题都是同一种格式 ----------
+   { kind, target(用来标难字), say(读什么), prompt(rev)->HTML, opts:[{hz|pic,en,sub,py,right}], optStyle, info } */
+function conflict(a, b, type) {
+  if (a.word === b.word) return true;
+  if (similarOf.get(a.word)?.has(b.word)) return true;
+  if (type === "c2m") return a.english === b.english || (a.pic && a.pic === b.pic);
+  return a.pinyin === b.pinyin;   // 同音字：听一听里分不出来
+}
+const picHTML = (pic, cls) => pic ? `<div class="${cls} ${/^\d+$/.test(pic) ? "num" : ""}">${esc(pic)}</div>` : "";
+const infoLine = e => `<span class="hz">${esc(e.example)}</span> ${esc(e.example_pinyin)}${e.note && /多音字|变调|轻声/.test(e.note) ? " · " + esc(e.note) : ""}`;
+const charOpt = (e, right) => ({ hz: e.word, py: e.pinyin, right, entry: e });
+
+function qBasic(t, type) {          // 选一选、听一听
+  const chosen = [t];
+  const ok = e => chosen.every(c => !conflict(c, e, type));
+  if (type !== "c2m" && Math.random() < 0.6) {          // 用一个形近字做干扰项，练看清字形
+    const looks = shuffle([...(lookOf.get(t.word) || [])].map(w => byWord.get(w))).filter(ok);
+    if (looks.length) chosen.push(looks[0]);
+  }
+  const lvPool = ALL.filter(e => e.level === t.level && key(e.level, e.group) <= Math.max(key(t.level, t.group), t.level === S.level ? maxKey() : 0));
+  for (const e of shuffle(lvPool.length >= 12 ? lvPool : ALL.filter(e => e.level === t.level))) { if (chosen.length >= 4) break; if (ok(e)) chosen.push(e); }
+  for (const e of shuffle(ALL)) { if (chosen.length >= 4) break; if (ok(e)) chosen.push(e); }
+  const opts = shuffle(chosen).map(e => type === "c2m"
+    ? { pic: e.pic, en: e.english, right: e === t, entry: e } : charOpt(e, e === t));
+  let prompt;
+  if (type === "c2m") prompt = rev => `<div class="bighz">${esc(t.word)}</div><div class="py">${S.showPy || rev ? esc(t.pinyin) : ""}</div>`;
+  else if (type === "m2c") prompt = () => picHTML(t.pic, "bigpic") + `<div class="bigen">${esc(t.english)}</div>`;
+  else prompt = () => `<button class="speaker" data-act="say" title="再听一遍（S）">🔊</button>`;
+  return { kind: type, target: t, say: t.word, autoSay: type === "listen", prompt, opts,
+           optStyle: type === "c2m" ? "mean" : "hz",
+           info: `<span class="hz">${esc(t.word)}</span> ${esc(t.pinyin)} · ${esc(t.english)}　|　` + infoLine(t) };
+}
+
+function qWord(w) {                 // 组词：大 ？ → 人
+  const b = Math.random() < 0.5 ? 0 : 1;
+  const ans = byWord.get(w.word[b]), given = w.word[1 - b];
+  const make = c => b === 0 ? c + given : given + c;
+  const chosen = [ans];
+  const ok = e => !chosen.includes(e) && e.word !== given && !KNOWN_WORDS.has(make(e.word)) && e.pinyin !== ans.pinyin;
+  const looks = [...(lookOf.get(ans.word) || [])].map(x => byWord.get(x)).filter(ok);
+  if (looks.length && Math.random() < 0.5) chosen.push(shuffle(looks)[0]);
+  for (const e of shuffle(learnedChars(ans))) { if (chosen.length >= 4) break; if (ok(e)) chosen.push(e); }
+  const box = rev => `<span class="part box ${rev ? "filled" : ""}">${rev ? esc(ans.word) : "？"}</span>`;
+  const giv = `<span class="part">${esc(given)}</span>`;
+  return { kind: "word", target: ans, say: w.word, optStyle: "hz",
+    prompt: rev => `<div class="eq">${b === 0 ? box(rev) + giv : giv + box(rev)}
+        <span class="sign">→</span><span class="mean">${picHTML(w.pic, "bigpic mid")}<span class="bigen mid">${esc(w.english)}</span></span></div>
+        <div class="py">${rev ? esc(w.pinyin) : ""}</div>`,
+    opts: shuffle(chosen).map(e => charOpt(e, e === ans)),
+    info: `<span class="hz">${esc(w.word)}</span> ${esc(w.pinyin)} · ${esc(w.english)}` };
+}
+
+function qRadical(d) {              // 偏旁拼字：看意思找缺的偏旁
+  const ch = byWord.get(d.char), rad = d.parts[d.rad], other = d.parts[1 - d.rad];
+  const R = DATA.radicals[rad];
+  const radName = `${esc(rad)} ${esc(R.name)}（${esc(R.english)}）`;
+  const part = (p, rev, isQ) => isQ ? `<span class="part box ${rev ? "filled" : ""}">${rev ? esc(p) : "？"}</span>` : `<span class="part">${esc(p)}</span>`;
+  // ？ + 马 → mom  选偏旁
+  const radOpts = Object.keys(DATA.radicals).filter(r => r !== rad && !radCombos.has(d.rad === 0 ? r + other : other + r));
+  const chosen = [rad, ...shuffle(radOpts).slice(0, 3)];
+  return { kind: "rad2", target: ch, say: ch.word, optStyle: "rad",
+    prompt: rev => `<div class="eq">${d.rad === 0 ? part(rad, rev, true) + `<span class="sign">＋</span>` + part(other) : part(other) + `<span class="sign">＋</span>` + part(rad, rev, true)}
+        <span class="sign">＝</span>${rev ? `<span class="part" style="color:#2A9D5C">${esc(ch.word)}</span>` : ""}
+        <span class="mean">${picHTML(ch.pic, "bigpic mid")}<span class="bigen mid">${esc(ch.english)}</span></span></div>
+        <div class="py">${rev ? esc(ch.pinyin) : ""}</div>`,
+    opts: shuffle(chosen).map(r => ({ hz: r, en: DATA.radicals[r].english, sub: DATA.radicals[r].name, right: r === rad })),
+    info: `<span class="hz">${esc(ch.word)}</span> = ${esc(d.parts.join(" + "))}　|　偏旁：${radName}` };
+}
+
+function qSentence(s) {             // 句子补缺字
+  const t = byWord.get(s.blank) || null;
+  const parts = s.sentence.split(s.blank);
+  const html = rev => parts.map(esc).join(`<span class="blank ${rev ? "filled" : ""}">${rev ? esc(s.blank) : "口".repeat([...s.blank].length)}</span>`);
+  const opts = shuffle([s.blank, ...s.distractors]).map(x => ({ hz: x, py: byWord.get(x)?.pinyin || "", right: x === s.blank }));
+  return { kind: "sentence", target: t, say: s.sentence, optStyle: "hz",
+    prompt: rev => `<div class="sent">${html(rev)}</div><div class="senten">${esc(s.english)}</div>
+        <div class="py">${rev || S.showPy ? esc(s.pinyin) : ""}</div>`,
+    opts, info: "" };
+}
+
+function buildQuiz() {
+  const pool = shuffle(gamePool());
+  const items = [];
+  while (items.length < S.count && pool.length) {
+    for (const x of shuffle(pool)) {
+      if (items.length >= S.count) break;
+      if (items[items.length - 1] !== x) items.push(x);
+    }
+  }
+  return items.map((x, i) => {
+    if (S.game === "word") return qWord(x);
+    if (S.game === "radical") return qRadical(x);
+    if (S.game === "sentence") return qSentence(x);
+    let type = S.game === "listen" ? "listen" : S.dir === "mix" ? (i % 2 ? "m2c" : "c2m") : S.dir;
+    if (type === "m2c" && !x.pic && x.english.startsWith("(")) type = "c2m";  // 「(measure word)」这类不适合看意思选字
+    return qBasic(x, type);
+  });
+}
+
+/* ---------- 配对翻牌 ---------- */
+function buildMatch() {
+  const chosen = [];
+  for (const e of shuffle(selectedPool())) {
+    if (chosen.length >= S.pairs) break;
+    if (chosen.every(c => !conflict(c, e, "c2m"))) chosen.push(e);
+  }
+  return shuffle(chosen.flatMap(e => [{ e, face: "hz" }, { e, face: "mean" }])).map((c, i) => ({ ...c, n: i + 1, up: false, done: false }));
+}
+
+/* ---------- 游戏状态 ---------- */
+let G = null;
+
+function start() {
+  save();
+  const mode = answerMode();
+  if (S.game === "flash") {
+    const items = selectedPool().slice().sort((a, b) => a.level - b.level || a.group - b.group);
+    G = { mode: "flash", items, i: 0, flipped: false, hardThisRound: new Set() };
+  } else if (S.game === "match") {
+    G = { mode: "match", cards: buildMatch(), open: [], busy: false, turn: 0, flips: 0, last: null,
+          scores: Array(S.teams).fill(0), hardThisRound: new Set(), answer: mode };
+  } else {
+    G = { mode: "quiz", items: buildQuiz(), i: 0, revealed: false, tried: new Set(),
+          scores: Array(S.teams).fill(0), awarded: new Set(), hardThisRound: new Set(), answer: mode };
+  }
+  show("play");
+  render();
+  onQuestionShown();   // 听一听第一题：老师点了「开始」之后浏览器才允许出声
+}
+function show(id) { for (const s of ["setup", "play", "end"]) $(s).classList.toggle("hidden", s !== id); }
+const curTarget = () => G.mode === "flash" ? G.items[G.i] : G.mode === "match" ? G.last : G.items[G.i].target;
+const gameName = () => GAMES.find(g => g.id === S.game).name;
+
+/* ---------- 画面 ---------- */
+function render() {
+  const cur = curTarget();
+  $("playTitle").textContent = G.mode === "flash" ? gameName() : gameName() + " · " + ANSWERS.find(a => a.id === G.answer).name;
+  $("progress").textContent = G.mode === "match"
+    ? `已配对 ${G.cards.filter(c => c.done).length / 2} / ${G.cards.length / 2}`
+    : `${G.i + 1} / ${G.items.length}`;
+  $("hardBtn").disabled = !cur;
+  $("hardBtn").classList.toggle("on", !!cur && hardSet.has(cur.word));
+  renderScores();
+  if (G.mode === "flash") return renderFlash();
+  if (G.mode === "match") return renderMatch();
+  renderQuiz();
+}
+
+function renderScores() {
+  const on = G.mode !== "flash" && G.answer === "team";
+  $("scores").classList.toggle("hidden", !on);
+  if (!on) return;
+  const max = Math.max(...G.scores);
+  $("scores").innerHTML = G.scores.map((p, i) =>
+    `<div class="team ${G.mode === "match" && G.turn === i ? "turn" : p === max && p > 0 ? "lead" : ""}"><span class="em">${TEAM_EMOJI[i]}</span>${esc(S.teamNames[i])}
+       <span class="pts">${p}</span><button data-minus="${i}" title="减一分">−</button></div>`).join("");
+}
+
+function renderFlash() {
+  const e = G.items[G.i];
+  $("stage").className = "stage";
+  $("stage").innerHTML = `
+    <div class="prompt">
+      <div class="bighz">${esc(e.word)}</div>
+      <div class="py">${G.flipped ? esc(e.pinyin) : ""}</div>
+    </div>
+    <div class="prompt" style="min-height:22vh">${G.flipped ? picHTML(e.pic, "bigpic") + `<div class="bigen">${esc(e.english)}</div>` : ""}</div>
+    <div class="info">${G.flipped ? infoLine(e) : ""}</div>`;
+  $("bottom").innerHTML = `
+    <button class="btn ghost" data-act="prev" ${G.i ? "" : "disabled"}>← 上一张</button>
+    <button class="btn ghost" data-act="say">🔊 读音</button>
+    <button class="btn" data-act="${G.flipped ? "next" : "reveal"}">${G.flipped ? (G.i + 1 < G.items.length ? "下一张 →" : "完成 ✓") : "翻面（空格）"}</button>`;
+}
+
+function renderQuiz() {
+  const q = G.items[G.i], rev = G.revealed;
+  const opts = q.opts.map((o, k) => {
+    const cls = rev ? (o.right ? "right" : "dim") : (G.tried.has(k) ? "wrong" : "");
+    const tag = G.answer === "cards" ? `<span class="tag" style="background:var(--${LETTERS[k]})">${LETTERS[k]}</span>` : `<span class="tag">${LETTERS[k]}</span>`;
+    let body;
+    if (q.optStyle === "mean") body = picHTML(o.pic, "pic") + `<div class="en ${o.pic ? "" : "solo"}">${esc(o.en)}</div>`;
+    else if (q.optStyle === "rad") body = `<div class="hz">${esc(o.hz)}</div><div class="en">${esc(o.en)}</div><div class="sub">${rev ? esc(o.sub) : ""}</div>`;
+    else body = `<div class="hz ${[...o.hz].length > 1 ? "long" : ""}">${esc(o.hz)}</div><div class="opy">${rev ? esc(o.py || "") : ""}</div>`;
+    return `<button class="op ${cls}" data-op="${k}">${tag}<div class="opbody">${body}</div></button>`;
+  }).join("");
+  $("stage").className = "stage" + (G.answer === "cards" ? " cardsmode" : "");
+  $("stage").innerHTML = `<div class="prompt">${q.prompt(rev)}</div>
+    <div class="options">${opts}</div>
+    <div class="info">${rev ? q.info : ""}</div>`;
+  const last = G.i + 1 >= G.items.length;
+  let bottom = "";
+  if (!rev) bottom = (q.kind === "sentence" ? `<button class="btn ghost" data-act="say">🔊 读句子</button>` : "") +
+                     `<button class="btn" data-act="reveal">揭晓答案（空格）</button>`;
+  else {
+    if (G.answer === "team") bottom += `<div class="award">哪几队答对了？${G.scores.map((_, i) =>
+      `<button data-award="${i}" class="${G.awarded.has(i) ? "on" : ""}" title="再点一次撤销"><span class="em">${TEAM_EMOJI[i]}</span> ${esc(S.teamNames[i])} ${G.awarded.has(i) ? "✓ 已加分" : "+1"}</button>`).join("")}</div>`;
+    bottom += `<button class="btn" data-act="next">${last ? "看结果 🏁" : "下一题 →"}</button>`;
+  }
+  $("bottom").innerHTML = bottom;
+}
+
+function renderMatch() {
+  const n = G.cards.length, cols = n <= 12 ? 4 : n <= 16 ? 4 : 5, rows = Math.ceil(n / cols);
+  $("stage").className = "stage";
+  $("stage").innerHTML = `<div class="board" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${G.cards.map((c, i) => {
+    const front = c.face === "hz"
+      ? `<div class="hz">${esc(c.e.word)}</div><div class="mpy">${S.showPy || c.done ? esc(c.e.pinyin) : ""}</div>`
+      : picHTML(c.e.pic, "pic") + `<div class="en">${esc(c.e.english)}</div>`;
+    return `<button class="mc ${c.up ? "up" : ""} ${c.done ? "done" : ""} ${c.miss ? "miss" : ""}" data-card="${i}">
+      <div class="in"><div class="face back"><span class="n">${c.n}</span><span class="lf">🍁</span></div><div class="face front">${front}</div></div></button>`;
+  }).join("")}</div>`;
+  $("bottom").innerHTML = G.answer === "team"
+    ? `<div class="turnmsg">轮到 <span class="em">${TEAM_EMOJI[G.turn]}</span> ${esc(S.teamNames[G.turn])} 翻牌</div>`
+    : `<div class="turnmsg">已经翻了 ${G.flips} 次</div>`;
+}
+
+/* ---------- 操作 ---------- */
+function act(a) {
+  if (!G) return;
+  const cur = curTarget();
+  if (a === "say") return say(G.mode === "quiz" ? G.items[G.i].say : cur?.word);
+  if (a === "hard") {
+    if (!cur) return;
+    if (hardSet.has(cur.word)) { hardSet.delete(cur.word); G.hardThisRound.delete(cur.word); }
+    else { hardSet.add(cur.word); G.hardThisRound.add(cur.word); }
+    saveHard(); return render();
+  }
+  if (G.mode === "match") return;
+  if (G.mode === "flash") {
+    if (a === "reveal") { if (!G.flipped) { G.flipped = true; say(cur.word); render(); } else act("next"); }
+    else if (a === "next") { if (!G.flipped) return act("reveal"); if (G.i + 1 >= G.items.length) return finish(); G.i++; G.flipped = false; render(); }
+    else if (a === "prev" && G.i > 0) { G.i--; G.flipped = false; render(); }
+    return;
+  }
+  if (a === "reveal") { if (G.revealed) return act("next"); G.revealed = true; render(); say(G.items[G.i].say); }
+  else if (a === "next") {
+    if (!G.revealed) return act("reveal");
+    if (G.i + 1 >= G.items.length) return finish();
+    G.i++; G.revealed = false; G.tried = new Set(); G.awarded = new Set(); render(); onQuestionShown();
+  }
+}
+function pick(k) {
+  if (!G || G.mode !== "quiz" || G.revealed) return;
+  const q = G.items[G.i]; if (k >= q.opts.length) return;
+  if (q.opts[k].right) act("reveal");
+  else { G.tried.add(k); render(); }
+}
+// 每队每题可以各加一分；再点一次撤销。加完分由老师按「下一题」
+function award(i) {
+  if (!G || G.mode !== "quiz" || G.answer !== "team" || !G.revealed || i >= G.scores.length) return;
+  if (G.awarded.has(i)) { G.awarded.delete(i); G.scores[i] = Math.max(0, G.scores[i] - 1); }
+  else { G.awarded.add(i); G.scores[i]++; }
+  render();
+}
+function onQuestionShown() {
+  if (G.mode === "quiz" && G.items[G.i].autoSay) setTimeout(() => say(G.items[G.i].say), 350);
+}
+// 翻牌：配上了，这一队加分、接着翻；没配上，两张翻回去，轮到下一队
+function flip(i) {
+  const c = G.cards[i];
+  if (G.busy || c.up || c.done) return;
+  c.up = true; G.open.push(c);
+  if (G.open.length < 2) { say(c.e.word); return render(); }
+  G.flips++;
+  const [a, b] = G.open; G.open = [];
+  if (a.e === b.e) {
+    a.done = b.done = true; G.last = a.e; say(a.e.word);
+    if (G.answer === "team") G.scores[G.turn]++;
+    render();
+    if (G.cards.every(x => x.done)) setTimeout(finish, 1400);
+  } else {
+    a.miss = b.miss = true; G.busy = true; render();
+    setTimeout(() => {
+      a.up = b.up = a.miss = b.miss = false; G.busy = false;
+      if (G.answer === "team") G.turn = (G.turn + 1) % G.scores.length;
+      render();
+    }, 1600);
+  }
+}
+
+$("play").addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  const d = b.dataset;
+  if (d.act) act(d.act);
+  else if (d.op) pick(+d.op);
+  else if (d.card) flip(+d.card);
+  else if (d.award) award(+d.award);
+  else if (d.minus) { G.scores[+d.minus] = Math.max(0, G.scores[+d.minus] - 1); renderScores(); }
+  else if (b.id === "hardBtn") act("hard");
+  else if (b.id === "fsBtn") toggleFs();
+  else if (b.id === "homeBtn") { if (G.mode === "flash" || confirm("结束这一轮，回到设置？")) home(); }
+});
+
+function toggleFs() { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); }
+function home() { G = null; if ("speechSynthesis" in window) speechSynthesis.cancel(); show("setup"); renderSetup(); }
+
+function finish() {
+  if (!G) return;
+  const hard = [...G.hardThisRound];
+  let html = "";
+  if (G.mode !== "flash" && G.answer === "team") {
+    const max = Math.max(...G.scores);
+    const winners = G.scores.map((p, i) => p === max ? S.teamNames[i] : null).filter(Boolean);
+    html += `<h1>${max === 0 ? "完成！" : winners.length > 1 ? "平局！" : esc(winners[0]) + " 赢了！"}</h1>
+      <div class="final">${G.scores.map((p, i) => `<div class="team ${p === max && max > 0 ? "win" : ""}">
+        <span class="em">${TEAM_EMOJI[i]}</span>${esc(S.teamNames[i])}<span class="pts">${p}</span></div>`).join("")}</div>`;
+  } else html += `<h1>${G.mode === "flash" ? "认完了！" : "完成！真棒！"}</h1>`;
+  const total = G.mode === "flash" ? `共 ${G.items.length} 个字` : G.mode === "match" ? `${G.cards.length / 2} 对全部配上，翻了 ${G.flips} 次` : `共 ${G.items.length} 题`;
+  html += hard.length ? `<div class="endsub">这一轮标记的难字（下次可选「难字复习」）</div><div class="hardlist">${esc(hard.join(" "))}</div>`
+                      : `<div class="endsub">${total}</div>`;
+  html += `<div class="row"><button class="btn" id="againBtn">再来一轮</button><button class="btn ghost" id="backBtn">回到设置</button></div>`;
+  $("end").innerHTML = html;
+  show("end");
+  for (let k = 0; k < 40; k++) {
+    const s = document.createElement("span");
+    s.className = "leaf"; s.textContent = Math.random() < 0.7 ? "🍁" : "⭐";
+    s.style.left = Math.random() * 100 + "vw"; s.style.fontSize = 3 + Math.random() * 4 + "vh";
+    s.style.animationDuration = 3 + Math.random() * 3 + "s"; s.style.animationDelay = Math.random() * 1.5 + "s";
+    $("end").appendChild(s);
+  }
+  $("againBtn").onclick = start;
+  $("backBtn").onclick = home;
+}
+
+/* ---------- 键盘 ---------- */
+document.addEventListener("keydown", ev => {
+  if (ev.target.tagName === "INPUT") return;
+  const k = ev.key;
+  if (k === "?" || k === "/") { $("help").classList.toggle("hidden"); return; }
+  if (k === "Escape") { $("help").classList.add("hidden"); return; }
+  if (k === "f" || k === "F") { toggleFs(); return; }
+  if ($("play").classList.contains("hidden") || !G) return;
+  if (k === " ") { ev.preventDefault(); act("reveal"); }
+  else if (k === "ArrowRight" || k === "Enter") { ev.preventDefault(); act("next"); }
+  else if (k === "ArrowLeft") act("prev");
+  else if (k === "s" || k === "S") act("say");
+  else if (k === "h" || k === "H") act("hard");
+  else if (/^[a-dA-D]$/.test(k)) pick("abcd".indexOf(k.toLowerCase()));
+  else if (/^[1-4]$/.test(k) && G.revealed) award(+k - 1);
+});
+$("help").addEventListener("click", () => $("help").classList.add("hidden"));
+
+renderSetup();
+</script>
+</body>
+</html>
