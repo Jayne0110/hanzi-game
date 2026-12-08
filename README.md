@@ -14,3 +14,16 @@ python data/build_wordlist.py
 ```
 
 脚本会检查数据，并重新生成 `game/wordlist.js` 和 `data/字库-修正版.xlsx`。推送到 GitHub 后网站会自动更新。
+
+## 录音
+
+`game/audio/` 里是每个字、词、句子的录音（微软自然人声「晓晓」），游戏先放录音，没有录音才用电脑语音。
+加了新字或句子后，给新内容补录音：
+
+```
+pip install edge-tts
+python data/make_audio.py
+```
+
+多音字单独读容易读错，在 `data/make_audio.py` 的 `SPEAK_AS` 里指定用哪个同音字来录。
+想换成自己的录音，用同样的文件名（比如 `好.mp3`）替换即可。
