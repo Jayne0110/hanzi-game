@@ -1,10 +1,10 @@
 {
  "app": "hanzi-game",
  "version": 1,
- "source": "统编版小学语文一年级识字表（2024 修订版）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
+ "source": "统编版小学语文一年级识字表（2024 修订版，人教社）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
  "lists": [
   {
-   "name": "一上 第一单元 识字",
+   "name": "一上 识字1 天地人",
    "items": [
     {
      "word": "天",
@@ -59,7 +59,13 @@
      "example": "他们",
      "example_pinyin": "tāmen",
      "parts": "亻+也"
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 识字2 金木水火土",
+   "items": [
     {
      "word": "一",
      "pinyin": "yī",
@@ -122,7 +128,13 @@
      "example": "下雨",
      "example_pinyin": "xià yǔ",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 识字3 口耳目手足",
+   "items": [
     {
      "word": "口",
      "pinyin": "kǒu",
@@ -185,7 +197,13 @@
      "example": "坐下",
      "example_pinyin": "zuòxia",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 识字4 日月山川",
+   "items": [
     {
      "word": "日",
      "pinyin": "rì",
@@ -257,7 +275,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地一",
+   "items": [
     {
      "word": "六",
      "pinyin": "liù",
@@ -307,7 +331,7 @@
    "sents": []
   },
   {
-   "name": "一上 第二单元 汉语拼音",
+   "name": "一上 拼音3 b p m f",
    "items": [
     {
      "word": "爸",
@@ -326,7 +350,13 @@
      "example": "妈妈",
      "example_pinyin": "māma",
      "parts": "女+马"
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音4 d t n l",
+   "items": [
     {
      "word": "大",
      "pinyin": "dà",
@@ -362,7 +392,13 @@
      "example": "土地",
      "example_pinyin": "tǔdì",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地二",
+   "items": [
     {
      "word": "本",
      "pinyin": "běn",
@@ -439,7 +475,7 @@
    "sents": []
   },
   {
-   "name": "一上 第三单元 汉语拼音",
+   "name": "一上 拼音5 g k h",
    "items": [
     {
      "word": "哥",
@@ -476,7 +512,13 @@
      "example": "红花",
      "example_pinyin": "hóng huā",
      "parts": "艹+化"
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音6 j q x",
+   "items": [
     {
      "word": "打",
      "pinyin": "dǎ",
@@ -512,7 +554,13 @@
      "example": "木头",
      "example_pinyin": "mùtou",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音7 z c s",
+   "items": [
     {
      "word": "字",
      "pinyin": "zì",
@@ -548,7 +596,13 @@
      "example": "孩子",
      "example_pinyin": "háizi",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音8 zh ch sh r",
+   "items": [
     {
      "word": "桌",
      "pinyin": "zhuō",
@@ -584,7 +638,13 @@
      "example": "看书",
      "example_pinyin": "kàn shū",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音9 y w",
+   "items": [
     {
      "word": "鱼",
      "pinyin": "yú",
@@ -620,7 +680,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地三",
+   "items": [
     {
      "word": "午",
      "pinyin": "wǔ",
@@ -697,7 +763,7 @@
    "sents": []
   },
   {
-   "name": "一上 第四单元 汉语拼音",
+   "name": "一上 拼音10 ai ei ui",
    "items": [
     {
      "word": "白",
@@ -743,7 +809,13 @@
      "example": "水果",
      "example_pinyin": "shuǐguǒ",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音11 ao ou iu",
+   "items": [
     {
      "word": "小",
      "pinyin": "xiǎo",
@@ -779,7 +851,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音12 ie üe er",
+   "items": [
     {
      "word": "开",
      "pinyin": "kāi",
@@ -824,7 +902,13 @@
      "example": "很美",
      "example_pinyin": "hěn měi",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音13 an en in un ün",
+   "items": [
     {
      "word": "蓝",
      "pinyin": "lán",
@@ -860,7 +944,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 拼音14 ang eng ing ong",
+   "items": [
     {
      "word": "冰",
      "pinyin": "bīng",
@@ -896,7 +986,13 @@
      "example": "开车",
      "example_pinyin": "kāi chē",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地四",
+   "items": [
     {
      "word": "晚",
      "pinyin": "wǎn",
@@ -973,7 +1069,7 @@
    "sents": []
   },
   {
-   "name": "一上 第五单元 阅读",
+   "name": "一上 阅读1 秋天",
    "items": [
     {
      "word": "秋",
@@ -1064,7 +1160,13 @@
      "example": "飞机",
      "example_pinyin": "fēijī",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读2 江南",
+   "items": [
     {
      "word": "江",
      "pinyin": "jiāng",
@@ -1145,7 +1247,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读3 雪地里的小画家",
+   "items": [
     {
      "word": "的",
      "pinyin": "de",
@@ -1244,7 +1352,13 @@
      "example": "加拿大",
      "example_pinyin": "Jiānádà",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读4 四季",
+   "items": [
     {
      "word": "鸟",
      "pinyin": "niǎo",
@@ -1352,7 +1466,13 @@
      "example": "冬天",
      "example_pinyin": "dōngtiān",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地五",
+   "items": [
     {
      "word": "男",
      "pinyin": "nán",
@@ -1438,7 +1558,7 @@
    "sents": []
   },
   {
-   "name": "一上 第六单元 识字",
+   "name": "一上 识字5 对韵歌",
    "items": [
     {
      "word": "对",
@@ -1520,7 +1640,13 @@
      "example": "红花",
      "example_pinyin": "hóng huā",
      "parts": "纟+工"
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 识字6 日月明",
+   "items": [
     {
      "word": "力",
      "pinyin": "lì",
@@ -1619,7 +1745,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 识字7 小书包",
+   "items": [
     {
      "word": "包",
      "pinyin": "bāo",
@@ -1718,7 +1850,13 @@
      "example": "早上",
      "example_pinyin": "zǎoshang",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 识字8 升国旗",
+   "items": [
     {
      "word": "升",
      "pinyin": "shēng",
@@ -1817,7 +1955,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地六",
+   "items": [
     {
      "word": "老",
      "pinyin": "lǎo",
@@ -1903,7 +2047,7 @@
    "sents": []
   },
   {
-   "name": "一上 第七单元 阅读",
+   "name": "一上 阅读5 小小的船",
    "items": [
     {
      "word": "船",
@@ -1994,7 +2138,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读6 影子",
+   "items": [
     {
      "word": "影",
      "pinyin": "yǐng",
@@ -2093,7 +2243,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读7 两件宝",
+   "items": [
     {
      "word": "件",
      "pinyin": "jiàn",
@@ -2183,7 +2339,13 @@
      "example": "能来",
      "example_pinyin": "néng lái",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地七",
+   "items": [
     {
      "word": "爷",
      "pinyin": "yé",
@@ -2233,7 +2395,7 @@
    "sents": []
   },
   {
-   "name": "一上 第八单元 阅读",
+   "name": "一上 阅读8 比尾巴",
    "items": [
     {
      "word": "比",
@@ -2333,7 +2495,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读9 乌鸦喝水",
+   "items": [
     {
      "word": "喝",
      "pinyin": "hē",
@@ -2441,7 +2609,13 @@
      "example": "高山",
      "example_pinyin": "gāo shān",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 阅读10 雨点儿",
+   "items": [
     {
      "word": "点",
      "pinyin": "diǎn",
@@ -2549,7 +2723,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一上 语文园地八",
+   "items": [
     {
      "word": "牛",
      "pinyin": "niú",

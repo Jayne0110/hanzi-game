@@ -239,6 +239,23 @@ button{font-family:inherit;cursor:pointer}
 .grp.newlist{background:#fff!important;border:3px dashed #9FD3B5;text-align:center}
 .grp.newlist b{font-size:20px;color:var(--green)}
 #editor{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px}
+#picker{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:41;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px}
+#picker .box{background:#fff;border-radius:26px;padding:20px 24px 0;width:min(1100px,100%);position:relative}
+.pk h2{margin:0;color:var(--green-d);font-size:24px}
+.pk .note{margin:4px 0 6px}
+.pk h3{margin:18px 0 6px;font-size:20px;color:#fff;background:var(--green);display:inline-block;border-radius:999px;padding:3px 16px}
+.pk .unit{display:flex;align-items:center;gap:10px;margin:12px 0 6px;font-weight:800;color:var(--green-d)}
+.pk .lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.pk .pkl{display:flex;gap:8px;align-items:flex-start;border:3px solid var(--line);border-radius:14px;padding:8px 10px;cursor:pointer;background:#FFFDF8}
+.pk .pkl:hover{border-color:#9FD3B5}
+.pk .pkl input{width:20px;height:20px;margin-top:2px;accent-color:var(--green);flex:none}
+.pk .pkl.on{border-color:var(--green);background:#E8F8EF}
+.pk .pkl b{display:block;font-size:15px}
+.pk .pkl .chars{font-family:var(--hz);font-size:19px;color:var(--muted);letter-spacing:1px}
+.pk .pkl em{font-style:normal;font-size:12px;color:#fff;background:#B9B2A3;border-radius:999px;padding:0 8px;margin-left:6px}
+.pk .pkfoot{position:sticky;bottom:0;background:rgba(255,255,255,.95);display:flex;gap:12px;align-items:center;justify-content:flex-end;padding:14px 0 18px;margin-top:14px;border-top:2px solid var(--line)}
+.pk .pkfoot .sum{flex:1;color:var(--muted);font-size:16px}
+.pk .btn{font-size:18px;padding:10px 26px}
 #editor .box{background:#fff;border-radius:26px;padding:20px 24px 26px;width:min(1180px,100%)}
 .ed-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .ed-head .em{font-family:var(--emoji);font-size:34px}
@@ -293,6 +310,7 @@ button{font-family:inherit;cursor:pointer}
       <button class="link" id="noGroups">清空</button>
       <span class="sp"></span>
       <span id="customTools" class="hidden">
+        <button class="link" id="textbookBtn" style="font-weight:700">📚 课本字表</button>
         <button class="link" id="exportCustom">导出字表备份</button>
         <button class="link" id="importCustom">导入字表</button>
         <input type="file" id="importFile" accept=".json,application/json" class="hidden">
@@ -352,6 +370,7 @@ button{font-family:inherit;cursor:pointer}
 <section id="end" class="screen hidden"></section>
 
 <div id="editor" class="hidden"><div class="box ed" id="edBox"></div></div>
+<div id="picker" class="hidden"><div class="box pk" id="pkBox"></div></div>
 
 <div id="help" class="hidden">
   <div class="box">
@@ -686,7 +705,8 @@ function renderSetup() {
           <b>${esc(l.name)}</b>
           <span class="chars">${esc(ready.join(" ")) || "还没有字"}</span>${todo ? `<span class="note" style="display:block;margin:0;color:var(--red)">还有 ${todo} 个没填完</span>` : ""}</button>
           <button class="edit" data-edit="${l.id}">✏️ 编辑</button></div>`; }).join("") +
-      `<button class="grp newlist" data-newlist="1"><b>＋ 新建字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">按上课进度加字</span></button>`
+      `<button class="grp newlist" data-newlist="1"><b>＋ 新建字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">按上课进度加字</span></button>` +
+      `<button class="grp newlist" data-textbook="1"><b>📚 课本字表</b><span class="chars" style="font-family:var(--ui);font-size:14px">统编版一年级，按课导入</span></button>`
     : groupsOf(S.level).map(g =>
     `<button class="grp ${S.groups.includes(g.group) ? "on" : ""}" data-group="${g.group}">
        <b>第 ${g.group} 组 · ${esc(g.name.split(" ")[0])}</b>
@@ -742,8 +762,10 @@ $("setup").addEventListener("click", ev => {
     CUSTOM.lists.push(l); saveCustom(); S.groups = [l.id]; save(); return openEditor(l.id);
   }
   else if (d.edit) return openEditor(+d.edit);
+  else if (d.textbook) return openTextbook();
   else if (b.id === "exportCustom") return exportCustom();
   else if (b.id === "importCustom") return $("importFile").click();
+  else if (b.id === "textbookBtn") return openTextbook();
   else if (d.group) { const g = +d.group; S.groups = S.groups.includes(g) ? S.groups.filter(x => x !== g) : [...S.groups, g].sort((a, b) => a - b); }
   else if (d.hard) S.hard = !S.hard;
   else if (d.game) S.game = d.game;
@@ -911,6 +933,18 @@ function exportCustom() {
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
+function importLists(lists) {         // 加在现有字表后面，原来的字表不动；导入的字表直接选上
+  const ids = [];
+  for (const l of lists) {
+    const id = CUSTOM.nextId++;
+    ids.push(id);
+    CUSTOM.lists.push({ id, name: String(l.name || "导入的字表").slice(0, 20),
+      items: (l.items || []).map(it => cleanItem(Object.fromEntries(Object.entries(it).map(([k, v]) => [k, String(v ?? "")])))),
+      sents: (l.sents || []).map(s => ({ sentence: "", blank: "", pinyin: "", english: "", distractors: "", ...s })) });
+  }
+  S.level = CUSTOM_LEVEL; S.groups = ids; S.hard = false;
+  saveCustom(); save(); rebuildCustom(); renderSetup();
+}
 $("importFile").addEventListener("change", async ev => {
   const file = ev.target.files[0]; ev.target.value = "";
   if (!file) return;
@@ -919,11 +953,75 @@ $("importFile").addEventListener("change", async ev => {
   catch { return alert("这个文件不是导出的字表备份。"); }
   lists = lists.filter(l => l && Array.isArray(l.items));
   if (!lists.length) return alert("文件里没有字表。");
-  if (!confirm(`导入 ${lists.length} 个字表？会加在现有字表的后面，原来的字表不会被覆盖。`)) return;
-  for (const l of lists) CUSTOM.lists.push({ id: CUSTOM.nextId++, name: String(l.name || "导入的字表").slice(0, 20),
-    items: l.items.map(it => cleanItem(Object.fromEntries(Object.entries(it).map(([k, v]) => [k, String(v ?? "")])))),
-    sents: (l.sents || []).map(s => ({ sentence: "", blank: "", pinyin: "", english: "", distractors: "", ...s })) });
-  saveCustom(); rebuildCustom(); renderSetup();
+  if (lists.length === 1) { if (confirm(`导入字表「${lists[0].name}」？会加在现有字表的后面。`)) importLists(lists); return; }
+  openPicker({ title: `导入字表：${file.name}`, note: "勾选要导入的字表。会加在现有字表的后面，原来的字表不会被覆盖。",
+               sections: [{ heading: "", units: [{ label: "", lists }] }], checkAll: true });
+});
+
+/* 选择要导入哪些字表（课本字表、备份文件都用这个窗口） */
+let PK = null;
+let tbLoading = null;
+function openTextbook() {
+  if (window.TEXTBOOK) return showTextbook();
+  tbLoading ||= new Promise(res => {
+    const sc = document.createElement("script");
+    sc.src = "lists/textbook_g1.js"; sc.onload = sc.onerror = () => res();
+    document.head.appendChild(sc);
+  });
+  tbLoading.then(() => window.TEXTBOOK ? showTextbook() : alert("课本字表没有加载成功，请检查网络后再试。"));
+}
+function showTextbook() {
+  openPicker({ title: "📚 课本字表 · 统编版语文一年级", checkAll: false,
+    note: "每一课是一个字表，勾选要用的课。导入后在「✏️ 编辑」里还可以自己加字、改意思、加句子。<br>" +
+          "按 2024 修订版统编教材的识字表整理，请以学生手里的课本为准。",
+    sections: TEXTBOOK.books.map(b => ({ heading: b.name, units: b.units.map(u => ({ label: u.name, lists: u.lessons })) })) });
+}
+function openPicker(cfg) {
+  const flat = [], have = new Set(CUSTOM.lists.map(l => l.name));
+  cfg.sections.forEach(sec => sec.units.forEach(u => u.lists.forEach(l => flat.push(l))));
+  PK = { cfg, flat, have, on: new Set(cfg.checkAll ? flat.map((_, i) => i) : []) };
+  renderPicker();
+  $("picker").classList.remove("hidden");
+  $("picker").scrollTop = 0;
+}
+function closePicker() { $("picker").classList.add("hidden"); PK = null; }
+function renderPicker() {
+  const { cfg, flat, have, on } = PK;
+  let k = 0;
+  const lessonHTML = l => {
+    const i = k++, words = l.items.map(it => it.word);
+    return `<label class="pkl ${on.has(i) ? "on" : ""}"><input type="checkbox" data-pk="${i}" ${on.has(i) ? "checked" : ""}>
+      <span><b>${esc(l.name)}${have.has(l.name) ? "<em>已导入</em>" : ""}</b>
+      <span class="chars">${esc(words.slice(0, 14).join(" "))}${words.length > 14 ? " …" : ""}</span></span></label>`;
+  };
+  const body = cfg.sections.map(sec => (sec.heading ? `<h3>${esc(sec.heading)}</h3>` : "") + sec.units.map(u => {
+    const from = k, html = u.lists.map(lessonHTML).join("");
+    return (u.label ? `<div class="unit">${esc(u.label)}<button class="link" data-pkunit="${from}-${k}">全选这个单元</button></div>` : "") +
+           `<div class="lessons">${html}</div>`;
+  }).join("")).join("");
+  const n = on.size, chars = [...on].reduce((s, i) => s + flat[i].items.length, 0);
+  $("pkBox").innerHTML = `<h2>${esc(cfg.title)}</h2><div class="note">${cfg.note}</div>${body}
+    <div class="pkfoot"><span class="sum">${n ? `已选 ${n} 个字表，共 ${chars} 个字` : "还没有选"}</span>
+      <button class="link" data-pkall="1">全选</button><button class="link" data-pknone="1">清空</button>
+      <button class="btn ghost" data-pkclose="1">取消</button>
+      <button class="btn" data-pkgo="1" ${n ? "" : "disabled"}>导入 ${n || ""} 个字表</button></div>`;
+}
+$("picker").addEventListener("click", ev => {
+  if (ev.target.id === "picker") return closePicker();
+  const b = ev.target.closest("button"); if (!b || !PK) return;
+  const d = b.dataset;
+  if (d.pkclose) return closePicker();
+  if (d.pkall) PK.flat.forEach((_, i) => PK.on.add(i));
+  if (d.pknone) PK.on.clear();
+  if (d.pkunit) { const [a, z] = d.pkunit.split("-").map(Number); const all = [...Array(z - a).keys()].every(j => PK.on.has(a + j));
+    for (let j = a; j < z; j++) all ? PK.on.delete(j) : PK.on.add(j); }
+  if (d.pkgo) { const lists = [...PK.on].sort((a, b) => a - b).map(i => PK.flat[i]); closePicker(); return importLists(lists); }
+  renderPicker();
+});
+$("picker").addEventListener("change", ev => {
+  const i = ev.target.dataset.pk; if (i === undefined || !PK) return;
+  ev.target.checked ? PK.on.add(+i) : PK.on.delete(+i);
+  const y = $("picker").scrollTop; renderPicker(); $("picker").scrollTop = y;
 });
 
 /* ---------- 题目来源 ---------- */
@@ -1305,6 +1403,7 @@ function finish() {
 
 /* ---------- 键盘 ---------- */
 document.addEventListener("keydown", ev => {
+  if (!$("picker").classList.contains("hidden")) { if (ev.key === "Escape") closePicker(); return; }
   if (!$("editor").classList.contains("hidden")) { if (ev.key === "Escape") closeEditor(); return; }
   if (/^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName)) return;
   const k = ev.key;

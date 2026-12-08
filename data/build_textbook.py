@@ -1,8 +1,9 @@
 """
 把 data/textbook_g1.txt（统编版一年级上下册识字表）做成「课堂同步」可以直接导入的字表文件：
-    game/lists/统编版一年级上册识字表.json
+    game/lists/textbook_g1.js             （游戏里「📚 课本字表」勾选导入用）
+    game/lists/统编版一年级上册识字表.json （「导入字表」也能直接打开）
     game/lists/统编版一年级下册识字表.json
-每个单元一个字表。拼音用课本上的读音（多音字按课文里的读法），
+每一课一个字表，按单元分组。拼音用课本上的读音（多音字按课文里的读法），
 英文意思、图、例词、拆分优先用游戏字库里的，没有再用 CC-CEDICT 字典（game/dict.js）。
 
 用法：python data/build_textbook.py
@@ -162,58 +163,91 @@ def main():
     decomp = {d["char"]: d for d in data["decomp"]}
     zd = load_dict()
 
-    books = {"上": {}, "下": {}}
+    # 课名（不确定的就不写，只写课号）
+    TITLES = {
+        ("上", "识字", "1"): "天地人", ("上", "识字", "2"): "金木水火土", ("上", "识字", "3"): "口耳目手足", ("上", "识字", "4"): "日月山川",
+        ("上", "识字", "5"): "对韵歌", ("上", "识字", "6"): "日月明", ("上", "识字", "7"): "小书包", ("上", "识字", "8"): "升国旗",
+        ("上", "汉语拼音", "3"): "b p m f", ("上", "汉语拼音", "4"): "d t n l", ("上", "汉语拼音", "5"): "g k h",
+        ("上", "汉语拼音", "6"): "j q x", ("上", "汉语拼音", "7"): "z c s", ("上", "汉语拼音", "8"): "zh ch sh r",
+        ("上", "汉语拼音", "9"): "y w", ("上", "汉语拼音", "10"): "ai ei ui", ("上", "汉语拼音", "11"): "ao ou iu",
+        ("上", "汉语拼音", "12"): "ie üe er", ("上", "汉语拼音", "13"): "an en in un ün", ("上", "汉语拼音", "14"): "ang eng ing ong",
+        ("上", "阅读", "1"): "秋天", ("上", "阅读", "2"): "江南", ("上", "阅读", "3"): "雪地里的小画家", ("上", "阅读", "4"): "四季",
+        ("上", "阅读", "5"): "小小的船", ("上", "阅读", "6"): "影子", ("上", "阅读", "7"): "两件宝", ("上", "阅读", "8"): "比尾巴",
+        ("上", "阅读", "9"): "乌鸦喝水", ("上", "阅读", "10"): "雨点儿",
+        ("下", "识字", "1"): "春夏秋冬", ("下", "识字", "2"): "姓氏歌", ("下", "识字", "3"): "小青蛙", ("下", "识字", "4"): "猜字谜",
+        ("下", "识字", "5"): "动物儿歌", ("下", "识字", "6"): "古对今", ("下", "识字", "7"): "操场上", ("下", "识字", "8"): "人之初",
+        ("下", "阅读", "2"): "吃水不忘挖井人", ("下", "阅读", "3"): "我多想去看看", ("下", "阅读", "4"): "小公鸡和小鸭子",
+        ("下", "阅读", "5"): "树和喜鹊", ("下", "阅读", "6"): "怎么都快乐", ("下", "阅读", "7"): "静夜思", ("下", "阅读", "8"): "夜色",
+        ("下", "阅读", "9"): "端午粽", ("下", "阅读", "10"): "古诗二首", ("下", "阅读", "12"): "荷叶圆圆", ("下", "阅读", "13"): "要下雨了",
+        ("下", "阅读", "14"): "文具的家", ("下", "阅读", "15"): "一分钟", ("下", "阅读", "16"): "动物王国开大会",
+        ("下", "阅读", "17"): "小猴子下山", ("下", "阅读", "18"): "棉花姑娘", ("下", "阅读", "19"): "咕咚", ("下", "阅读", "20"): "小壁虎借尾巴",
+    }
+    books = {"上": {}, "下": {}}       # 册 → 单元 → {parts, lessons:[(课名, [(字, 拼音)])]}
     for line in (ROOT / "data" / "textbook_g1.txt").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
         book, unit, part, lesson, chars = line.split("|")
-        u = books[book].setdefault(int(unit), {"parts": [], "items": []})
+        u = books[book].setdefault(int(unit), {"parts": [], "lessons": []})
         if part not in u["parts"] and not part.startswith("语文园地"):
             u["parts"].append(part)
-        for tok in chars.split():
-            m = re.fullmatch(r"(.)(.+)", tok)
-            u["items"].append((m.group(1), m.group(2)))
+        short = {"汉语拼音": "拼音"}.get(part, part)
+        name = f"一{book} {part}" if lesson == "-" else f"一{book} {short}{lesson}"
+        if (book, part, lesson) in TITLES:
+            name += " " + TITLES[(book, part, lesson)]
+        u["lessons"].append((name, [re.fullmatch(r"(.)(.+)", t).groups() for t in chars.split()]))
 
     global DICT_USED
     DICT_USED = []
     missing, stats = [], {"builtin": 0, "override": 0, "dict": 0}
+
+    def make_item(ch, py):
+        it = {"word": ch, "pinyin": py, "english": "", "pic": "", "example": "", "example_pinyin": "", "parts": ""}
+        b = builtin.get(ch)
+        same = b and b["pinyin"] == py
+        if (ch, py) in OVERRIDE:
+            it["english"] = OVERRIDE[(ch, py)]; stats["override"] += 1
+        elif same:
+            it["english"] = b["english"]; stats["builtin"] += 1
+        elif ch in zd["c"] and zd["c"][ch][0] == py and zd["c"][ch][1]:
+            it["english"] = zd["c"][ch][1]; stats["dict"] += 1; DICT_USED.append(f"{ch}{py} {it['english']}")
+        else:
+            missing.append(f"{ch}{py}")
+        if same:
+            it["pic"] = b.get("pic") or ""
+            if b.get("example") and b["example"] != ch:
+                it["example"], it["example_pinyin"] = b["example"], b.get("example_pinyin", "")
+        if not it["example"]:                  # 字库组词表里找一个含这个字的词
+            w = next((w for w in words if ch in w["word"] and w["word"] != ch), None)
+            if w:
+                it["example"], it["example_pinyin"] = w["word"], w["pinyin"]
+        if ch in decomp:
+            it["parts"] = "+".join(decomp[ch]["parts"])
+        return it
+
+    SOURCE = "统编版小学语文一年级识字表（2024 修订版，人教社）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）"
+    out_dir = ROOT / "game" / "lists"
+    out_dir.mkdir(exist_ok=True)
+    for old in out_dir.glob("*.json"):
+        old.unlink()
+    tb = {"source": SOURCE, "books": []}
     for book, units in books.items():
-        lists = []
+        bk = {"name": f"一年级{book}册", "units": []}
         for n in sorted(units):
             u = units[n]
-            items = []
-            for ch, py in u["items"]:
-                it = {"word": ch, "pinyin": py, "english": "", "pic": "", "example": "", "example_pinyin": "", "parts": ""}
-                b = builtin.get(ch)
-                same = b and b["pinyin"] == py
-                if (ch, py) in OVERRIDE:
-                    it["english"] = OVERRIDE[(ch, py)]; stats["override"] += 1
-                elif same:
-                    it["english"] = b["english"]; stats["builtin"] += 1
-                elif ch in zd["c"] and zd["c"][ch][0] == py and zd["c"][ch][1]:
-                    it["english"] = zd["c"][ch][1]; stats["dict"] += 1; DICT_USED.append(f"{ch}{py} {it['english']}")
-                else:
-                    missing.append(f"{ch}{py}")
-                if same:
-                    it["pic"] = b.get("pic") or ""
-                    if b.get("example") and b["example"] != ch:
-                        it["example"], it["example_pinyin"] = b["example"], b.get("example_pinyin", "")
-                if not it["example"] and len(ch) == 1:      # 字库组词表里找一个含这个字的词
-                    w = next((w for w in words if ch in w["word"] and w["word"] != ch), None)
-                    if w:
-                        it["example"], it["example_pinyin"] = w["word"], w["pinyin"]
-                if ch in decomp:
-                    it["parts"] = "+".join(decomp[ch]["parts"])
-                items.append(it)
-            name = f"一{book} 第{CN[n - 1]}单元 {'·'.join(u['parts'])}"
-            lists.append({"name": name, "items": items, "sents": []})
-        out = ROOT / "game" / "lists" / f"统编版一年级{book}册识字表.json"
-        out.parent.mkdir(exist_ok=True)
-        out.write_text(json.dumps({"app": "hanzi-game", "version": 1,
-                                   "source": "统编版小学语文一年级识字表（2024 修订版）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
-                                   "lists": lists}, ensure_ascii=False, indent=1), encoding="utf-8")
-        total = sum(len(l["items"]) for l in lists)
-        print(f"{out.name}: {len(lists)} 个单元，{total} 个字 —— " + "，".join(f"{l['name']} {len(l['items'])}" for l in lists))
+            bk["units"].append({"name": f"第{CN[n - 1]}单元 {'·'.join(u['parts'])}",
+                                "lessons": [{"name": nm, "items": [make_item(c, p) for c, p in chars], "sents": []}
+                                            for nm, chars in u["lessons"]]})
+        tb["books"].append(bk)
+        lists = [l for u in bk["units"] for l in u["lessons"]]
+        # 也存一份「导入字表」能直接打开的文件（每课一个字表）
+        out = out_dir / f"统编版一年级{book}册识字表.json"
+        out.write_text(json.dumps({"app": "hanzi-game", "version": 1, "source": SOURCE, "lists": lists},
+                                  ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"{out.name}: {len(lists)} 课，{sum(len(l['items']) for l in lists)} 个字")
+    # 游戏里「📚 课本字表」用这个（.js，双击打开 index.html 也能加载）
+    (out_dir / "textbook_g1.js").write_text(
+        "// 由 data/build_textbook.py 生成，不要手改\nwindow.TEXTBOOK = " +
+        json.dumps(tb, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     print("意思来源：", stats)
     print("没有英文意思：", " ".join(missing) or "无")
     print("字典给的意思：", " | ".join(DICT_USED))

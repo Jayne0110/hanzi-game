@@ -1,10 +1,10 @@
 {
  "app": "hanzi-game",
  "version": 1,
- "source": "统编版小学语文一年级识字表（2024 修订版）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
+ "source": "统编版小学语文一年级识字表（2024 修订版，人教社）；英文意思部分来自 CC-CEDICT（CC BY-SA 4.0）",
  "lists": [
   {
-   "name": "一下 第一单元 识字",
+   "name": "一下 识字1 春夏秋冬",
    "items": [
     {
      "word": "霜",
@@ -77,7 +77,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 识字2 姓氏歌",
+   "items": [
     {
      "word": "氏",
      "pinyin": "shì",
@@ -167,7 +173,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 识字3 小青蛙",
+   "items": [
     {
      "word": "河",
      "pinyin": "hé",
@@ -275,7 +287,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 识字4 猜字谜",
+   "items": [
     {
      "word": "猜",
      "pinyin": "cāi",
@@ -392,7 +410,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地一",
+   "items": [
     {
      "word": "识",
      "pinyin": "shí",
@@ -505,7 +529,7 @@
    "sents": []
   },
   {
-   "name": "一下 第二单元 阅读",
+   "name": "一下 阅读1",
    "items": [
     {
      "word": "热",
@@ -623,7 +647,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读2 吃水不忘挖井人",
+   "items": [
     {
      "word": "井",
      "pinyin": "jǐng",
@@ -740,7 +770,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读3 我多想去看看",
+   "items": [
     {
      "word": "告",
      "pinyin": "gào",
@@ -848,7 +884,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地二",
+   "items": [
     {
      "word": "认",
      "pinyin": "rèn",
@@ -925,7 +967,7 @@
    "sents": []
   },
   {
-   "name": "一下 第三单元 阅读",
+   "name": "一下 阅读4 小公鸡和小鸭子",
    "items": [
     {
      "word": "玩",
@@ -1043,7 +1085,13 @@
      "example": "后背",
      "example_pinyin": "hòubèi",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读5 树和喜鹊",
+   "items": [
     {
      "word": "只",
      "pinyin": "zhǐ",
@@ -1160,7 +1208,13 @@
      "example": "快乐",
      "example_pinyin": "kuàilè",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读6 怎么都快乐",
+   "items": [
     {
      "word": "怎",
      "pinyin": "zěn",
@@ -1277,7 +1331,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地三",
+   "items": [
     {
      "word": "母",
      "pinyin": "mǔ",
@@ -1363,7 +1423,7 @@
    "sents": []
   },
   {
-   "name": "一下 第四单元 阅读",
+   "name": "一下 阅读7 静夜思",
    "items": [
     {
      "word": "静",
@@ -1436,7 +1496,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读8 夜色",
+   "items": [
     {
      "word": "胆",
      "pinyin": "dǎn",
@@ -1544,7 +1610,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读9 端午粽",
+   "items": [
     {
      "word": "端",
      "pinyin": "duān",
@@ -1661,7 +1733,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地四",
+   "items": [
     {
      "word": "册",
      "pinyin": "cè",
@@ -1756,7 +1834,7 @@
    "sents": []
   },
   {
-   "name": "一下 第五单元 识字",
+   "name": "一下 识字5 动物儿歌",
    "items": [
     {
      "word": "物",
@@ -1874,7 +1952,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 识字6 古对今",
+   "items": [
     {
      "word": "圆",
      "pinyin": "yuán",
@@ -1991,7 +2075,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 识字7 操场上",
+   "items": [
     {
      "word": "操",
      "pinyin": "cāo",
@@ -2099,7 +2189,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 识字8 人之初",
+   "items": [
     {
      "word": "之",
      "pinyin": "zhī",
@@ -2216,7 +2312,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地五",
+   "items": [
     {
      "word": "饭",
      "pinyin": "fàn",
@@ -2302,7 +2404,7 @@
    "sents": []
   },
   {
-   "name": "一下 第六单元 阅读",
+   "name": "一下 阅读10 古诗二首",
    "items": [
     {
      "word": "诗",
@@ -2411,7 +2513,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读11",
+   "items": [
     {
      "word": "浪",
      "pinyin": "làng",
@@ -2519,7 +2627,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读12 荷叶圆圆",
+   "items": [
     {
      "word": "珠",
      "pinyin": "zhū",
@@ -2627,7 +2741,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读13 要下雨了",
+   "items": [
     {
      "word": "要",
      "pinyin": "yào",
@@ -2753,7 +2873,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地六",
+   "items": [
     {
      "word": "棍",
      "pinyin": "gùn",
@@ -2839,7 +2965,7 @@
    "sents": []
   },
   {
-   "name": "一下 第七单元 阅读",
+   "name": "一下 阅读14 文具的家",
    "items": [
     {
      "word": "具",
@@ -2957,7 +3083,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读15 一分钟",
+   "items": [
     {
      "word": "钟",
      "pinyin": "zhōng",
@@ -3065,7 +3197,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读16 动物王国开大会",
+   "items": [
     {
      "word": "虎",
      "pinyin": "hǔ",
@@ -3191,7 +3329,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读17 小猴子下山",
+   "items": [
     {
      "word": "猴",
      "pinyin": "hóu",
@@ -3308,7 +3452,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地七",
+   "items": [
     {
      "word": "刷",
      "pinyin": "shuā",
@@ -3385,7 +3535,7 @@
    "sents": []
   },
   {
-   "name": "一下 第八单元 阅读",
+   "name": "一下 阅读18 棉花姑娘",
    "items": [
     {
      "word": "棉",
@@ -3503,7 +3653,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读19 咕咚",
+   "items": [
     {
      "word": "咕",
      "pinyin": "gū",
@@ -3629,7 +3785,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 阅读20 小壁虎借尾巴",
+   "items": [
     {
      "word": "壁",
      "pinyin": "bì",
@@ -3746,7 +3908,13 @@
      "example": "",
      "example_pinyin": "",
      "parts": ""
-    },
+    }
+   ],
+   "sents": []
+  },
+  {
+   "name": "一下 语文园地八",
+   "items": [
     {
      "word": "吵",
      "pinyin": "chǎo",
