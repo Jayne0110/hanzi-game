@@ -360,11 +360,11 @@ const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; 
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 const SKEY = "hanzi.settings.v1", HKEY = "hanzi.hard.v1";
 const DEFAULT = { level: 1, groups: [1], game: "choose", dir: "mix", answer: "shout", teams: 2,
-  teamNames: ["Maple", "Bears", "Caribou", "Wolves"], count: 10, pairs: 6, showPy: true, hard: false };
+  teamNames: ["Maple", "Bears", "Elk", "Wolves"], count: 10, pairs: 6, showPy: true, hard: false };
 const TEAM_EMOJI = ["🍁", "🐻", "🦌", "🐺"];
 let S = Object.assign({}, DEFAULT, load(SKEY, {}));
 // 旧版本存的中文默认队名换成英文；老师自己改过的名字不动
-const OLD_NAMES = ["枫叶队", "黑熊队", "驯鹿队", "雪狼队"];
+const OLD_NAMES = ["枫叶队", "黑熊队", "驯鹿队", "雪狼队", "Caribou"];
 S.teamNames = DEFAULT.teamNames.map((d, i) => { const n = (S.teamNames || [])[i]; return !n || OLD_NAMES.includes(n) || /^第\d队$/.test(n) ? d : n; });
 const save = () => store(SKEY, S);
 let hardSet = new Set(load(HKEY, []).filter(w => byWord.has(w)));
